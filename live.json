@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:01:03 PM 22-12-2026",
+  "last_update_time": "09:10:35 PM 22-12-2026",
   "total_matches": 69,
-  "live_match": 14,
+  "live_match": 13,
   "upcoming_match": 42,
-  "ended_match": 13,
+  "ended_match": 14,
   "matches": [
     {
       "status": "LIVE",
@@ -39,46 +39,6 @@
       ],
       "isHot": false,
       "id": "evt_654e4225ef5a"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Sporting Braga Vs Académico Viseu FC",
-      "eventInfo": {
-        "teamA": "Sporting Braga",
-        "teamB": "Académico Viseu FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2999/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3022/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "22/12/2026 06:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live.vivo155.com/live/sd-1-4578278.m3u8?txSecret=9e21eba60cdf403715cf29845a68b9bb&txTime=6B2ADA4E",
-          "referer": "https://player.on7z.com/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel15.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "Arabic HD",
-          "stream_url": "https://culzz.publicvm.com/my/6/index.m3u8",
-          "referer": "https://culz.publicvm.com/"
-        },
-        {
-          "channel_name": "LOW",
-          "stream_url": "http://193.47.62.50/hls/QYYYAAAAQ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_628f3bbf5802"
     },
     {
       "status": "LIVE",
@@ -2400,6 +2360,46 @@
       ],
       "isHot": false,
       "id": "evt_76baf77ddec0"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Sporting Braga Vs Académico Viseu FC",
+      "eventInfo": {
+        "teamA": "Sporting Braga",
+        "teamB": "Académico Viseu FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2999/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3022/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "22/12/2026 06:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.vivo155.com/live/sd-1-4578278.m3u8?txSecret=9e21eba60cdf403715cf29845a68b9bb&txTime=6B2ADA4E",
+          "referer": "https://player.on7z.com/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel15.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "Arabic HD",
+          "stream_url": "https://culzz.publicvm.com/my/6/index.m3u8",
+          "referer": "https://culz.publicvm.com/"
+        },
+        {
+          "channel_name": "LOW",
+          "stream_url": "http://193.47.62.50/hls/QYYYAAAAQ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_628f3bbf5802"
     }
   ]
 }
