@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:40:36 PM 22-12-2026",
+  "last_update_time": "08:50:32 PM 22-12-2026",
   "total_matches": 69,
-  "live_match": 13,
-  "upcoming_match": 43,
+  "live_match": 14,
+  "upcoming_match": 42,
   "ended_match": 13,
   "matches": [
     {
@@ -485,7 +485,7 @@
       "id": "evt_5ae5916b05ac"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Sporting CP Vs Estoril Praia",
       "eventInfo": {
@@ -798,12 +798,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
         "startTime": "23/12/2026 01:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_a6cee475b808"
     },
