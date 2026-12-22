@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:10:36 PM 22-12-2026",
-  "total_matches": 64,
-  "live_match": 4,
-  "upcoming_match": 48,
+  "last_update_time": "05:20:35 PM 22-12-2026",
+  "total_matches": 63,
+  "live_match": 2,
+  "upcoming_match": 49,
   "ended_match": 12,
   "matches": [
     {
@@ -47,115 +47,6 @@
       ],
       "isHot": false,
       "id": "evt_af37d38c0ae0"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "India Vs Sri Lanka",
-      "eventInfo": {
-        "teamA": "India",
-        "teamB": "Sri Lanka",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-        "eventName": "T20 International",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
-        "startTime": "22/12/2026 01:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd",
-          "drm_key": "e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd",
-          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        },
-        {
-          "channel_name": "TAPMAD S2 - AQ ",
-          "stream_url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
-          "referer": "https://tapmad.com/"
-        },
-        {
-          "channel_name": "HOTSTAR EN - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a"
-        },
-        {
-          "channel_name": "HOTSTAR HINDI - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
-        },
-        {
-          "channel_name": "HOTSTAR KAN - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065"
-        },
-        {
-          "channel_name": "HOTSTAR TAM - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf"
-        },
-        {
-          "channel_name": "HOTSTAR TEL - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc"
-        },
-        {
-          "channel_name": "SKY SPORT NZ FHD",
-          "stream_url": "https://testleaf.papacito.cfd/m3u/696473/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiNjk2NDczIiwiaWF0IjoxNzk3OTUwNjU4LCJleHAiOjE3OTc5Nzk0NTgsImlwIjoiMTU3LjQ4Ljc1LjYxIiwidWlkIjoiMzRmNzk5MGQtMmJjYi00YzMyLTg5Y2ItOTQyYzNhOTJkMTNmIn0.SV9NlJJRQRdQOwtR5LCvPPXjG3FBfPNYu-9fMs4BZWY"
-        },
-        {
-          "channel_name": "STAR SPORTS FHD",
-          "stream_url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8"
-        }
-      ],
-      "isHot": true,
-      "id": "evt_df4bae5aa0f1"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Adana 01 FK Vs Amedspor",
-      "eventInfo": {
-        "teamA": "Adana 01 FK",
-        "teamB": "Amedspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/485451/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/207011/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "22/12/2026 03:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/CRRRAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_df395e454f3b"
     },
     {
       "status": "LIVE",
@@ -936,6 +827,30 @@
       ],
       "isHot": false,
       "id": "evt_8cb2196d27a9"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "India Vs Sri Lanka",
+      "eventInfo": {
+        "teamA": "India",
+        "teamB": "Sri Lanka",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+        "eventName": "T20 International",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
+        "startTime": "24/12/2026 01:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "http://193.47.62.41/hls/WWWWWAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a12b037160fd"
     },
     {
       "status": "UPCOMING",
