@@ -1,63 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:30:43 PM 22-12-2026",
-  "total_matches": 71,
-  "live_match": 13,
+  "last_update_time": "07:40:37 PM 22-12-2026",
+  "total_matches": 69,
+  "live_match": 11,
   "upcoming_match": 45,
   "ended_match": 13,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Beşiktaş JK Vs Fenerbahçe Tarfin",
-      "eventInfo": {
-        "teamA": "Beşiktaş JK",
-        "teamB": "Fenerbahçe Tarfin",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6678/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3514/image",
-        "eventName": "Euroleague",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "22/12/2026 05:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PRIME VIDEO - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
-          "drm_key": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fcd949998788"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Fenerbahçe Vs Erzincan Spor Kulübü",
-      "eventInfo": {
-        "teamA": "Fenerbahçe",
-        "teamB": "Erzincan Spor Kulübü",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3052/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/297101/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "22/12/2026 05:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ed8fa37a502c"
-    },
     {
       "status": "LIVE",
       "Category": "American football",
@@ -82,6 +30,11 @@
           "channel_name": "SERVER 2",
           "stream_url": "https://chatgpt.hereisman.net/playlist/63248/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel6/playlist.m3u8?wsSecret=80aa6f5a11769ef91358f0b6459d22d1&wsABSTime=1798008814",
+          "referer": "https://xlz.domainkqt.cc/"
         }
       ],
       "isHot": false,
@@ -101,6 +54,11 @@
         "startTime": "22/12/2026 06:45:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.vivo155.com/live/sd-1-4578278.m3u8?txSecret=9e21eba60cdf403715cf29845a68b9bb&txTime=6B2ADA4E",
+          "referer": "https://player.on7z.com/"
+        },
         {
           "channel_name": "HD SERVER",
           "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel15.flv",
@@ -136,6 +94,11 @@
         "startTime": "22/12/2026 06:45:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.vivo155.com/live/sd-2-3926488.m3u8?txSecret=196a9b59108427989ed7e2f180c730f4&txTime=6B2ADA78",
+          "referer": "https://player.on7z.com/"
+        },
         {
           "channel_name": "HD SERVER",
           "stream_url": "https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=8cc09d55f3df8352e7658e87206a202d&wsABSTime=1798005631",
@@ -201,14 +164,15 @@
       },
       "streams": [
         {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.vivo155.com/live/sd-2-3926720.m3u8?txSecret=c5bfb2aa166aa3152c9f64d84369b042&txTime=6B2ADC9C",
+          "referer": "https://player.on7z.com/"
+        },
+        {
           "channel_name": "HD SERVER",
           "stream_url": "https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=da8fd3ae20a8f189f7bcc7685bc289c6&wsABSTime=1798007729",
           "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         },
         {
           "channel_name": "SD STREAM",
@@ -235,10 +199,9 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.44/hls/AJJJ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "channel_name": "HD STREAM ",
+          "stream_url": "https://live.vivo155.com/live/sd-2-3926569.m3u8?txSecret=c5d1a95c1ed081deb4ced36bfa4d48e0&txTime=6B2ADC92",
+          "referer": "https://player.on7z.com/"
         },
         {
           "channel_name": "SD STREAM",
@@ -264,6 +227,11 @@
         "startTime": "22/12/2026 07:00:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.vivo155.com/live/sd-1-4675749.m3u8?txSecret=4e89878ac7fdb1d23ea558f5b0dcfe14&txTime=6B2ADB0F",
+          "referer": "https://player.on7z.com/"
+        },
         {
           "channel_name": "HD SERVER",
           "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel14.flv",
@@ -301,7 +269,18 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel6/playlist.m3u8?wsSecret=80aa6f5a11769ef91358f0b6459d22d1&wsABSTime=1798008814",
+          "referer": "https://xlz.domainkqt.cc/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=d74fea1e2cfa18641b1e99fb701e043c&wsABSTime=1798007727",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.59/hls/DUUUA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
@@ -325,7 +304,13 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=e375ee6b19d5522b978cfd5d1c33f74e&wsABSTime=1798007950",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.59/hls/DUUUAAA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
@@ -349,7 +334,13 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=7e9d8bc24f1f636b1f8404cdebf2a210&wsABSTime=1798007784",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.59/hls/DUUUAA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
@@ -373,7 +364,19 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "YAHHO SPORTS",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=7d493e4fbf41946b4ae99546d767647e&wsABSTime=1798007939",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.41/hls/sssss.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
@@ -398,6 +401,11 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.vivo155.com/live/sd-1-4562465.m3u8?txSecret=5d3d6f255544c2cc17c79218f3321daf&txTime=6B2AE348",
+          "referer": "https://player.on7z.com/"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.41/hls/AJJJAAA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
@@ -570,7 +578,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=d9c4a8493cad3bb011ed95fa57fdfc86022f9f4d-81-1797993022-1797939022",
+          "stream_url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=71e5929858fa33b09b333bef24096f66318f01ee-bd-1798012822-1797958822",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=espn3"
         }
@@ -682,7 +690,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=c02042ef0ed74307b01d9ee1e0c5d8df010176dc-fb-1797993019-1797939019",
+          "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=cd3d3f8a73975088b152e309132ff1958a7913f1-a8-1798012819-1797958819",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba1"
         }
@@ -807,7 +815,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=370f496da75c59eae8858f679e60393a8e4e6736-c9-1797993020-1797939020",
+          "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=3e283e941f8294d0ed3f75f6516dc850a7f70793-48-1798012820-1797958820",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba2"
         }
@@ -853,7 +861,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=4d6d3914b71ab168f15969ace80480d31602c04b-ba-1797993022-1797939022",
+          "stream_url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=fa46c1fbea488ffd3d076af30e8ddaabb193d363-80-1798012821-1797958821",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=espn3"
         }
@@ -899,7 +907,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=06d5faaafe6946c175008e2a707cf5c1e16bcd57-31-1797993021-1797939021",
+          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=3aa8ac7e33f07f8e144e30c55b62e77452da5cdf-5e-1798012821-1797958821",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba3"
         }
@@ -1078,7 +1086,7 @@
         {
           "channel_name": "PlayZ TV Live",
           "stream_url": "http://193.47.62.44/hls/gooo.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
       ],
