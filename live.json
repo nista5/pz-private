@@ -1,53 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:50:36 PM 22-12-2026",
-  "total_matches": 64,
-  "live_match": 4,
-  "upcoming_match": 48,
-  "ended_match": 12,
+  "last_update_time": "06:00:49 PM 22-12-2026",
+  "total_matches": 68,
+  "live_match": 3,
+  "upcoming_match": 52,
+  "ended_match": 13,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "South Africa Women Vs India Women",
-      "eventInfo": {
-        "teamA": "South Africa Women",
-        "teamB": "India Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-        "eventName": "ICC Women's Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",
-        "startTime": "22/12/2026 12:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
-          "drm_key": "445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5"
-        },
-        {
-          "channel_name": "SKY CRICKET AQ ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
-          "drm_key": "445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5"
-        },
-        {
-          "channel_name": "A SPORTS - AQ",
-          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
-        },
-        {
-          "channel_name": "HOTSTAR -IN",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_af37d38c0ae0"
-    },
     {
       "status": "LIVE",
       "Category": "Sailing",
@@ -189,6 +147,30 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Hapoel Tel-Aviv Vs KK Partizan Mozzart Bet",
+      "eventInfo": {
+        "teamA": "Hapoel Tel-Aviv",
+        "teamB": "KK Partizan Mozzart Bet",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/82179/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6637/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "22/12/2026 06:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "http://193.47.62.50/hls/QYYYAAAAQQ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f7489ef7dadf"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Barnet Vs Leicester City",
       "eventInfo": {
@@ -208,6 +190,74 @@
       ],
       "isHot": false,
       "id": "evt_ff9b85e41447"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "LDLC ASVEL Lyon-Villeurbanne Vs Barça Basket",
+      "eventInfo": {
+        "teamA": "LDLC ASVEL Lyon-Villeurbanne",
+        "teamB": "Barça Basket",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3536/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3543/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "22/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_812f9c5c21c0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Bayern München Vs Olympiacos BC",
+      "eventInfo": {
+        "teamA": "Bayern München",
+        "teamB": "Olympiacos BC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/26071/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3501/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "22/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7de83056a963"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Virtus Bologna Vs Real Madrid",
+      "eventInfo": {
+        "teamA": "Virtus Bologna",
+        "teamB": "Real Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5621/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3540/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "22/12/2026 07:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=c37db9af9c9535af637c6eaf421f9632661c1ca4-85-1797993009-1797939009",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=dsportsplus"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ab6c36ea0f9e"
     },
     {
       "status": "UPCOMING",
@@ -2032,6 +2082,48 @@
       ],
       "isHot": false,
       "id": "evt_a01aa2fd9594"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Cricket",
+      "event_name": "South Africa Women Vs India Women",
+      "eventInfo": {
+        "teamA": "South Africa Women",
+        "teamB": "India Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+        "eventName": "ICC Women's Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",
+        "startTime": "22/12/2026 12:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
+          "drm_key": "445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5"
+        },
+        {
+          "channel_name": "SKY CRICKET AQ ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
+          "drm_key": "445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5"
+        },
+        {
+          "channel_name": "A SPORTS - AQ",
+          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
+        },
+        {
+          "channel_name": "HOTSTAR -IN",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd",
+          "referer": "https://www.hotstar.com/",
+          "drm_key": "f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_af37d38c0ae0"
     },
     {
       "status": "ENDED",
