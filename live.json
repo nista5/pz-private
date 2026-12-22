@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:20:37 PM 22-12-2026",
+  "last_update_time": "07:30:43 PM 22-12-2026",
   "total_matches": 71,
-  "live_match": 12,
-  "upcoming_match": 46,
+  "live_match": 13,
+  "upcoming_match": 45,
   "ended_match": 13,
   "matches": [
     {
@@ -359,7 +359,7 @@
       "id": "evt_fd6fbdaed23f"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Virtus Bologna Vs Real Madrid",
       "eventInfo": {
@@ -374,9 +374,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=c37db9af9c9535af637c6eaf421f9632661c1ca4-85-1797993009-1797939009",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=dsportsplus"
+          "stream_url": "http://193.47.62.41/hls/sssss.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
