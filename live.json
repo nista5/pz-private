@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:20:35 PM 22-12-2026",
+  "last_update_time": "05:30:41 PM 22-12-2026",
   "total_matches": 63,
-  "live_match": 2,
-  "upcoming_match": 49,
+  "live_match": 3,
+  "upcoming_match": 48,
   "ended_match": 12,
   "matches": [
     {
@@ -92,7 +92,7 @@
       "id": "evt_76baf77ddec0"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Fenerbahçe Vs Erzincan Spor Kulübü",
       "eventInfo": {
