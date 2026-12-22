@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:50:35 PM 22-12-2026",
+  "last_update_time": "10:00:50 PM 22-12-2026",
   "total_matches": 67,
   "live_match": 7,
-  "upcoming_match": 42,
-  "ended_match": 18,
+  "upcoming_match": 40,
+  "ended_match": 20,
   "matches": [
     {
       "status": "LIVE",
@@ -39,70 +39,6 @@
       ],
       "isHot": false,
       "id": "evt_3fa333908e1d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "LDLC ASVEL Lyon-Villeurbanne Vs Barça Basket",
-      "eventInfo": {
-        "teamA": "LDLC ASVEL Lyon-Villeurbanne",
-        "teamB": "Barça Basket",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3536/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3543/image",
-        "eventName": "Euroleague",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "22/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live.vivo155.com/live/sd-2-3926720.m3u8?txSecret=c5bfb2aa166aa3152c9f64d84369b042&txTime=6B2ADC9C",
-          "referer": "https://player.on7z.com/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=da8fd3ae20a8f189f7bcc7685bc289c6&wsABSTime=1798007729",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/AJJJAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_812f9c5c21c0"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Bayern München Vs Olympiacos BC",
-      "eventInfo": {
-        "teamA": "Bayern München",
-        "teamB": "Olympiacos BC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/26071/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3501/image",
-        "eventName": "Euroleague",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "22/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD STREAM ",
-          "stream_url": "https://live.vivo155.com/live/sd-2-3926569.m3u8?txSecret=c5d1a95c1ed081deb4ced36bfa4d48e0&txTime=6B2ADC92",
-          "referer": "https://player.on7z.com/"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/AJJJ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7de83056a963"
     },
     {
       "status": "LIVE",
@@ -275,7 +211,7 @@
       "id": "evt_c17a53889870"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "New Zealand Women Vs Bangladesh Women",
       "eventInfo": {
@@ -298,7 +234,7 @@
       "id": "evt_6b2a0fbe4cc3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Georgia Southern Eagles Vs Toledo Rockets",
       "eventInfo": {
@@ -2257,6 +2193,70 @@
       ],
       "isHot": false,
       "id": "evt_628f3bbf5802"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "LDLC ASVEL Lyon-Villeurbanne Vs Barça Basket",
+      "eventInfo": {
+        "teamA": "LDLC ASVEL Lyon-Villeurbanne",
+        "teamB": "Barça Basket",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3536/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3543/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "22/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.vivo155.com/live/sd-2-3926720.m3u8?txSecret=c5bfb2aa166aa3152c9f64d84369b042&txTime=6B2ADC9C",
+          "referer": "https://player.on7z.com/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=da8fd3ae20a8f189f7bcc7685bc289c6&wsABSTime=1798007729",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/AJJJAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_812f9c5c21c0"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Bayern München Vs Olympiacos BC",
+      "eventInfo": {
+        "teamA": "Bayern München",
+        "teamB": "Olympiacos BC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/26071/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3501/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "22/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD STREAM ",
+          "stream_url": "https://live.vivo155.com/live/sd-2-3926569.m3u8?txSecret=c5d1a95c1ed081deb4ced36bfa4d48e0&txTime=6B2ADC92",
+          "referer": "https://player.on7z.com/"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/AJJJ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7de83056a963"
     },
     {
       "status": "ENDED",
