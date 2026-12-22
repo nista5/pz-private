@@ -1,54 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:50:38 PM 22-12-2026",
+  "last_update_time": "07:00:48 PM 22-12-2026",
   "total_matches": 71,
-  "live_match": 6,
-  "upcoming_match": 52,
-  "ended_match": 13,
+  "live_match": 11,
+  "upcoming_match": 46,
+  "ended_match": 14,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Sailing",
-      "event_name": "SailGP Vs SailGP",
-      "eventInfo": {
-        "teamA": "SailGP",
-        "teamB": "SailGP",
-        "teamAFlag": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
-        "teamBFlag": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
-        "eventName": "Rolex SailGP Championship",
-        "event_logo": "https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo",
-        "startTime": "22/12/2026 04:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SONYLIV PPV AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/5niwkapwzy/out/v1/c6fd1fd921d848d6baee5355712b460d/cenc.mpd",
-          "drm_key": "f6bfe7e7e20c80cb5593272463a69397:7de70b7e6a4f8b1bef9bbb8f0b5ae7fa"
-        },
-        {
-          "channel_name": "TNT SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
-        },
-        {
-          "channel_name": "TSN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "channel_name": "SPOTV AQ ",
-          "stream_url": "https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd",
-          "drm_key": "ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e"
-        },
-        {
-          "channel_name": "SONYLIV AQ ASIA",
-          "stream_url": "https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_76baf77ddec0"
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -196,7 +153,7 @@
       "id": "evt_f7489ef7dadf"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "LDLC ASVEL Lyon-Villeurbanne Vs Barça Basket",
       "eventInfo": {
@@ -218,7 +175,7 @@
       "id": "evt_812f9c5c21c0"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Bayern München Vs Olympiacos BC",
       "eventInfo": {
@@ -242,7 +199,7 @@
       "id": "evt_7de83056a963"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Barnet Vs Leicester City",
       "eventInfo": {
@@ -266,7 +223,7 @@
       "id": "evt_ff9b85e41447"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Luton Town Vs Crystal Palace U21",
       "eventInfo": {
@@ -290,7 +247,7 @@
       "id": "evt_479935be3856"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Wycombe Wanderers Vs Arsenal U21",
       "eventInfo": {
@@ -314,7 +271,7 @@
       "id": "evt_9ba8c7cb74a2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Notts County Vs Blackpool",
       "eventInfo": {
@@ -2337,6 +2294,49 @@
       ],
       "isHot": false,
       "id": "evt_59a57bc47db4"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Sailing",
+      "event_name": "SailGP Vs SailGP",
+      "eventInfo": {
+        "teamA": "SailGP",
+        "teamB": "SailGP",
+        "teamAFlag": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
+        "teamBFlag": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
+        "eventName": "Rolex SailGP Championship",
+        "event_logo": "https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo",
+        "startTime": "22/12/2026 04:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SONYLIV PPV AQ ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/5niwkapwzy/out/v1/c6fd1fd921d848d6baee5355712b460d/cenc.mpd",
+          "drm_key": "f6bfe7e7e20c80cb5593272463a69397:7de70b7e6a4f8b1bef9bbb8f0b5ae7fa"
+        },
+        {
+          "channel_name": "TNT SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
+        },
+        {
+          "channel_name": "TSN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "SPOTV AQ ",
+          "stream_url": "https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd",
+          "drm_key": "ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e"
+        },
+        {
+          "channel_name": "SONYLIV AQ ASIA",
+          "stream_url": "https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_76baf77ddec0"
     }
   ]
 }
