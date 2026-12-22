@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:10:35 PM 22-12-2026",
+  "last_update_time": "09:20:36 PM 22-12-2026",
   "total_matches": 69,
-  "live_match": 13,
+  "live_match": 9,
   "upcoming_match": 42,
-  "ended_match": 14,
+  "ended_match": 18,
   "matches": [
     {
       "status": "LIVE",
@@ -172,142 +172,6 @@
       ],
       "isHot": false,
       "id": "evt_7de83056a963"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Barnet Vs Leicester City",
-      "eventInfo": {
-        "teamA": "Barnet",
-        "teamB": "Leicester City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/77/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/31/image",
-        "eventName": "Football League Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
-        "startTime": "22/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live.vivo155.com/live/sd-1-4675749.m3u8?txSecret=4e89878ac7fdb1d23ea558f5b0dcfe14&txTime=6B2ADB0F",
-          "referer": "https://player.on7z.com/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel14.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.59/hls/DUUU.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.59/hls/DUUU.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ff9b85e41447"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Luton Town Vs Crystal Palace U21",
-      "eventInfo": {
-        "teamA": "Luton Town",
-        "teamB": "Crystal Palace U21",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/72/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/77869/image",
-        "eventName": "Football League Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
-        "startTime": "22/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel6/playlist.m3u8?wsSecret=80aa6f5a11769ef91358f0b6459d22d1&wsABSTime=1798008814",
-          "referer": "https://xlz.domainkqt.cc/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=d74fea1e2cfa18641b1e99fb701e043c&wsABSTime=1798007727",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.59/hls/DUUUA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_479935be3856"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Wycombe Wanderers Vs Arsenal U21",
-      "eventInfo": {
-        "teamA": "Wycombe Wanderers",
-        "teamB": "Arsenal U21",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/62/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/36554/image",
-        "eventName": "Football League Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
-        "startTime": "22/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=e375ee6b19d5522b978cfd5d1c33f74e&wsABSTime=1798007950",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.59/hls/DUUUAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_9ba8c7cb74a2"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Notts County Vs Blackpool",
-      "eventInfo": {
-        "teamA": "Notts County",
-        "teamB": "Blackpool",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/56/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/67/image",
-        "eventName": "Football League Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
-        "startTime": "22/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=7e9d8bc24f1f636b1f8404cdebf2a210&wsABSTime=1798007784",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.59/hls/DUUUAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fd6fbdaed23f"
     },
     {
       "status": "LIVE",
@@ -494,13 +358,9 @@
       },
       "streams": [
         {
-          "channel_name": "TNT SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "channel_name": "SONYLIV AQ ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce"
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
         }
       ],
       "isHot": false,
@@ -2400,6 +2260,142 @@
       ],
       "isHot": false,
       "id": "evt_628f3bbf5802"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Barnet Vs Leicester City",
+      "eventInfo": {
+        "teamA": "Barnet",
+        "teamB": "Leicester City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/77/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/31/image",
+        "eventName": "Football League Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
+        "startTime": "22/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.vivo155.com/live/sd-1-4675749.m3u8?txSecret=4e89878ac7fdb1d23ea558f5b0dcfe14&txTime=6B2ADB0F",
+          "referer": "https://player.on7z.com/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel14.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "http://193.47.62.59/hls/DUUU.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.59/hls/DUUU.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ff9b85e41447"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Luton Town Vs Crystal Palace U21",
+      "eventInfo": {
+        "teamA": "Luton Town",
+        "teamB": "Crystal Palace U21",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/72/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/77869/image",
+        "eventName": "Football League Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
+        "startTime": "22/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel6/playlist.m3u8?wsSecret=80aa6f5a11769ef91358f0b6459d22d1&wsABSTime=1798008814",
+          "referer": "https://xlz.domainkqt.cc/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=d74fea1e2cfa18641b1e99fb701e043c&wsABSTime=1798007727",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.59/hls/DUUUA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_479935be3856"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Wycombe Wanderers Vs Arsenal U21",
+      "eventInfo": {
+        "teamA": "Wycombe Wanderers",
+        "teamB": "Arsenal U21",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/62/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/36554/image",
+        "eventName": "Football League Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
+        "startTime": "22/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=e375ee6b19d5522b978cfd5d1c33f74e&wsABSTime=1798007950",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.59/hls/DUUUAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9ba8c7cb74a2"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Notts County Vs Blackpool",
+      "eventInfo": {
+        "teamA": "Notts County",
+        "teamB": "Blackpool",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/67/image",
+        "eventName": "Football League Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
+        "startTime": "22/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=7e9d8bc24f1f636b1f8404cdebf2a210&wsABSTime=1798007784",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.59/hls/DUUUAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_fd6fbdaed23f"
     }
   ]
 }
