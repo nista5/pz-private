@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:00:49 PM 22-12-2026",
+  "last_update_time": "06:10:35 PM 22-12-2026",
   "total_matches": 68,
   "live_match": 3,
   "upcoming_match": 52,
@@ -372,7 +372,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63237/load-playlist",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63237?ad=111"
         }
       ],
       "isHot": false,
