@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:20:35 PM 22-12-2026",
+  "last_update_time": "10:30:47 PM 22-12-2026",
   "total_matches": 67,
-  "live_match": 5,
+  "live_match": 4,
   "upcoming_match": 40,
-  "ended_match": 22,
+  "ended_match": 23,
   "matches": [
     {
       "status": "LIVE",
@@ -39,42 +39,6 @@
       ],
       "isHot": false,
       "id": "evt_3fa333908e1d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Virtus Bologna Vs Real Madrid",
-      "eventInfo": {
-        "teamA": "Virtus Bologna",
-        "teamB": "Real Madrid",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5621/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3540/image",
-        "eventName": "Euroleague",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "22/12/2026 07:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "YAHHO SPORTS",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=7d493e4fbf41946b4ae99546d767647e&wsABSTime=1798007939",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/sssss.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ab6c36ea0f9e"
     },
     {
       "status": "LIVE",
@@ -2303,6 +2267,42 @@
       ],
       "isHot": false,
       "id": "evt_fd6fbdaed23f"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Virtus Bologna Vs Real Madrid",
+      "eventInfo": {
+        "teamA": "Virtus Bologna",
+        "teamB": "Real Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5621/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3540/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "22/12/2026 07:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "YAHHO SPORTS",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=7d493e4fbf41946b4ae99546d767647e&wsABSTime=1798007939",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/sssss.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ab6c36ea0f9e"
     },
     {
       "status": "ENDED",
