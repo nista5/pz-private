@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:40:34 PM 23-12-2026",
+  "last_update_time": "06:50:33 PM 23-12-2026",
   "total_matches": 95,
-  "live_match": 4,
-  "upcoming_match": 79,
+  "live_match": 6,
+  "upcoming_match": 77,
   "ended_match": 12,
   "matches": [
     {
@@ -108,7 +108,7 @@
       "id": "evt_601a64bf64f4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Ittihad Kalba Vs Baniyas",
       "eventInfo": {
@@ -130,7 +130,7 @@
       "id": "evt_e1251e6b2a2d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Hatta Vs United",
       "eventInfo": {
