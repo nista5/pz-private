@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:50:36 PM 23-12-2026",
+  "last_update_time": "09:00:53 PM 23-12-2026",
   "total_matches": 98,
   "live_match": 5,
   "upcoming_match": 79,
@@ -246,7 +246,7 @@
         },
         {
           "channel_name": "SETANTA SPORTS RU AQ ",
-          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8"
+          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=setantaprem.m3u8"
         }
       ],
       "isHot": false,
