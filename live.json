@@ -1,34 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:10:37 PM 23-12-2026",
+  "last_update_time": "08:20:37 PM 23-12-2026",
   "total_matches": 98,
-  "live_match": 6,
+  "live_match": 5,
   "upcoming_match": 79,
-  "ended_match": 13,
+  "ended_match": 14,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Sivasspor Vs Samsunspor",
-      "eventInfo": {
-        "teamA": "Sivasspor",
-        "teamB": "Samsunspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3076/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "23/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_117662d6aa99"
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -2917,6 +2894,29 @@
       ],
       "isHot": false,
       "id": "evt_64040fe2d6b0"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Sivasspor Vs Samsunspor",
+      "eventInfo": {
+        "teamA": "Sivasspor",
+        "teamB": "Samsunspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3076/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "23/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_117662d6aa99"
     }
   ]
 }
