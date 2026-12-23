@@ -1,34 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:10:36 PM 23-12-2026",
+  "last_update_time": "06:20:47 PM 23-12-2026",
   "total_matches": 99,
-  "live_match": 5,
+  "live_match": 4,
   "upcoming_match": 80,
-  "ended_match": 14,
+  "ended_match": 15,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Bandırmaspor Vs Gençlerbirliği",
-      "eventInfo": {
-        "teamA": "Bandırmaspor",
-        "teamB": "Gençlerbirliği",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/44320/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7802/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "23/12/2026 04:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c10abf3478eb"
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -191,7 +168,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.55/hls/DPPPAAAA.m3u8",
+          "stream_url": "http://193.47.62.55/hls/FYYYAAAQ.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
@@ -2955,6 +2932,29 @@
       ],
       "isHot": false,
       "id": "evt_34b5616b25d1"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Bandırmaspor Vs Gençlerbirliği",
+      "eventInfo": {
+        "teamA": "Bandırmaspor",
+        "teamB": "Gençlerbirliği",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44320/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7802/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "23/12/2026 04:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c10abf3478eb"
     }
   ]
 }
