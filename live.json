@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:30:43 AM 23-12-2026",
+  "last_update_time": "02:40:43 AM 23-12-2026",
   "total_matches": 67,
-  "live_match": 15,
-  "upcoming_match": 26,
+  "live_match": 16,
+  "upcoming_match": 25,
   "ended_match": 26,
   "matches": [
     {
@@ -435,7 +435,7 @@
       "id": "evt_1f5126627556"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Seattle Kraken Vs San Jose Sharks",
       "eventInfo": {
