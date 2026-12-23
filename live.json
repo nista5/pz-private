@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:30:46 PM 23-12-2026",
+  "last_update_time": "06:40:34 PM 23-12-2026",
   "total_matches": 95,
   "live_match": 4,
   "upcoming_match": 79,
@@ -96,6 +96,12 @@
         {
           "channel_name": "T SPORTS FHD",
           "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8",
+          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+          "referer": "https://fancode.com/"
         }
       ],
       "isHot": false,
