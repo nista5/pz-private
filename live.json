@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:50:38 AM 23-12-2026",
+  "last_update_time": "09:00:42 AM 23-12-2026",
   "total_matches": 96,
-  "live_match": 1,
-  "upcoming_match": 81,
+  "live_match": 2,
+  "upcoming_match": 80,
   "ended_match": 14,
   "matches": [
     {
@@ -78,7 +78,7 @@
       "id": "evt_fd68e34b8d59"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Melbourne United Vs Cairns Taipans",
       "eventInfo": {
