@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:50:50 PM 23-12-2026",
+  "last_update_time": "10:00:53 PM 23-12-2026",
   "total_matches": 93,
-  "live_match": 3,
-  "upcoming_match": 78,
+  "live_match": 5,
+  "upcoming_match": 76,
   "ended_match": 12,
   "matches": [
     {
@@ -113,7 +113,7 @@
       "id": "evt_91268c086878"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Ahli Vs Al-Nassr",
       "eventInfo": {
@@ -158,7 +158,7 @@
       "id": "evt_aaef571e93db"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "BC Dubai Vs Panathinaikos BC",
       "eventInfo": {
