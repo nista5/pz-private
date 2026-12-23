@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:20:59 AM 24-12-2026",
+  "last_update_time": "01:30:57 AM 24-12-2026",
   "total_matches": 92,
-  "live_match": 3,
-  "upcoming_match": 74,
+  "live_match": 4,
+  "upcoming_match": 73,
   "ended_match": 15,
   "matches": [
     {
@@ -111,7 +111,7 @@
       "id": "evt_a16352304dbf"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "EA7 Emporio Armani Milano Vs Paris Basketball",
       "eventInfo": {
