@@ -7,7 +7,7 @@ Usage:
   python pz.py watch [seconds]
   python pz.py streams <event_id>
   python pz.py play <event_id> [--stream N] [--player ffplay]
-  python pz.py export [-o live.json]     
+  python pz.py export [-o live.json]
 
 Key/IV are for the current APK signing certificate:
   key = cz14RStkN01PVE5w
@@ -27,6 +27,7 @@ import time
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from datetime import timezone, timedelta
 
 from Crypto.Cipher import AES
 
@@ -36,6 +37,25 @@ KEY = b"cz14RStkN01PVE5w"
 IV = b"WTlEvckd2UR41sdk"
 
 STATUS_ORDER = {"LIVE": 0, "UPCOMING": 1, "ENDED": 2}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# TIMEZONE CONFIG
+# API এর event date/time যে timezone এ আছে সেটা এখানে সেট করুন।
+#
+#   UTC তে হলে:          EVENT_TZ = timezone.utc
+#   বাংলাদেশ (UTC+6):    EVENT_TZ = timezone(timedelta(hours=6))
+#   India (UTC+5:30):    EVENT_TZ = timezone(timedelta(hours=5, minutes=30))
+#
+# যদি সন্দেহ থাকে, নিচের যাচাই কমান্ড চালিয়ে দেখুন:
+#   python pz.py debug-tz
+# ─────────────────────────────────────────────────────────────────────────────
+EVENT_TZ = timezone.utc          # <-- এখানে দরকার হলে বদলান
+
+# ডিফল্ট end time (ঘণ্টা) যখন API end_date/end_time না দেয়
+DEFAULT_EVENT_HOURS = 6
+
+# ডিসপ্লে/export এ সময় কোন TZ তে দেখাবেন (None = সিস্টেম লোকাল)
+DISPLAY_TZ = None                # যেমন: timezone(timedelta(hours=6))
 
 
 def http_get(url, timeout=30):
@@ -101,14 +121,33 @@ def fetch_events():
     return events
 
 
+# ─────────────────────────────────────────────────────────────────────────────
+# TIME HELPERS (timezone-aware)
+# ─────────────────────────────────────────────────────────────────────────────
 def parse_event_dt(d, tm=None):
+    """Event এর date/time কে timezone-aware datetime এ রূপান্তর করে।
+    API এর সময় EVENT_TZ অনুযায়ী ধরা হয়।"""
     dd, mm, yy = d.split("/")
     hh, mi, ss = (tm or "00:00:00").split(":")
-    return dt.datetime(int(yy), int(mm), int(dd), int(hh), int(mi), int(ss))
+    return dt.datetime(int(yy), int(mm), int(dd),
+                       int(hh), int(mi), int(ss), tzinfo=EVENT_TZ)
 
 
-def event_status(ev, now=None, default_hours=6):
-    now = now or dt.datetime.now()
+def now_utc():
+    return dt.datetime.now(timezone.utc)
+
+
+def to_display(dt_obj):
+    """Event time কে DISPLAY_TZ (বা সিস্টেম লোকাল) এ দেখায়।"""
+    if dt_obj is None:
+        return None
+    if DISPLAY_TZ is not None:
+        return dt_obj.astimezone(DISPLAY_TZ)
+    return dt_obj.astimezone()  # সিস্টেম লোকাল
+
+
+def event_status(ev, now=None, default_hours=DEFAULT_EVENT_HOURS):
+    now = now or now_utc()
     start = parse_event_dt(ev["date"], ev.get("time"))
     if ev.get("end_date") and ev.get("end_time"):
         end = parse_event_dt(ev["end_date"], ev["end_time"])
@@ -220,7 +259,7 @@ def visible_events(events):
 
 
 def print_events(events, only_status=None):
-    now = dt.datetime.now()
+    now = now_utc()
     visible = visible_events(events)
     rows = []
     for i, e in enumerate(visible, 1):
@@ -229,11 +268,14 @@ def print_events(events, only_status=None):
             continue
         rows.append((i, st, e, start, end))
     rows.sort(key=lambda r: (STATUS_ORDER.get(r[1], 99), r[3]))
-    print(f"Now: {now:%Y-%m-%d %H:%M:%S} | visible events: {len(visible)}")
+    disp_now = to_display(now)
+    print(f"Now: {disp_now:%Y-%m-%d %H:%M:%S %Z} | visible events: {len(visible)}")
     for i, st, e, start, end in rows:
         mark = {"LIVE": "[LIVE]", "UPCOMING": "[UPCOMING]", "ENDED": "[ENDED]"}[st]
-        print(f"{i:>3} {mark:<10} {e.get('date')} {str(e.get('time'))[:5]} | {e.get('category')} | "
-              f"{e.get('eventName')} | {e.get('teamAName')} vs {e.get('teamBName')} | streams={len(e.get('link_names') or [])}")
+        disp_start = to_display(start)
+        print(f"{i:>3} {mark:<10} {disp_start:%d/%m/%Y %H:%M} | {e.get('category')} | "
+              f"{e.get('eventName')} | {e.get('teamAName')} vs {e.get('teamBName')} | "
+              f"streams={len(e.get('link_names') or [])}")
 
 
 def get_event_by_id(events, idx):
@@ -261,7 +303,8 @@ def launch_player(player, url, headers):
     elif player == "vlc":
         cmd = [exe]
         if headers:
-            cmd += ["--http-referrer", headers.get("Referer", ""), "--http-user-agent", headers.get("User-Agent", "")]
+            cmd += ["--http-referrer", headers.get("Referer", ""),
+                    "--http-user-agent", headers.get("User-Agent", "")]
         cmd.append(url)
     else:
         cmd = [exe, url]
@@ -271,8 +314,10 @@ def launch_player(player, url, headers):
 
 def cmd_streams(events, idx):
     ev = get_event_by_id(events, idx)
+    st, start, end = event_status(ev)
     print(f"Event: {ev.get('category')} | {ev.get('eventName')} | "
-          f"{ev.get('teamAName')} vs {ev.get('teamBName')} | {ev.get('date')} {ev.get('time')}")
+          f"{ev.get('teamAName')} vs {ev.get('teamBName')} | "
+          f"{to_display(start):%d/%m/%Y %H:%M} -> {to_display(end):%d/%m/%Y %H:%M} | {st}")
     streams = resolve_streams(ev)
     if not streams:
         print("No stream links.")
@@ -309,12 +354,11 @@ def cmd_play(events, idx, stream_no, player):
     print("No directly playable non-DRM stream resolved. Use `streams` to inspect resolvers/DRM.")
 
 
-
 def _fmt_start(ev):
-    """dd/mm/yyyy HH:MM:SS AM/PM"""
+    """Display format: dd/mm/yyyy HH:MM:SS AM/PM (in DISPLAY_TZ / system local)"""
     try:
         dt_obj = parse_event_dt(ev.get("date", "01/01/1900"), ev.get("time"))
-        return dt_obj.strftime("%d/%m/%Y %I:%M:%S %p")
+        return to_display(dt_obj).strftime("%d/%m/%Y %I:%M:%S %p")
     except Exception:
         return f"{ev.get('date', '')} {ev.get('time', '')}".strip()
 
@@ -322,7 +366,8 @@ def _fmt_start(ev):
 def _stable_id(ev):
     if ev.get("id"):
         return str(ev["id"])
-    key = "|".join(str(ev.get(k, "")) for k in ("eventName", "teamAName", "teamBName", "date", "time"))
+    key = "|".join(str(ev.get(k, "")) for k in
+                   ("eventName", "teamAName", "teamBName", "date", "time"))
     return "evt_" + hashlib.md5(key.encode("utf-8")).hexdigest()[:12]
 
 
@@ -347,7 +392,7 @@ def _to_livezone_match(ev, streams):
         if not url and str(s.get("link", "")).startswith("http"):
             url = str(s["link"]).split("|", 1)[0]
         if not url:
-            continue  # resolver failed, skip
+            continue
         hdr = s.get("_headers") or {}
         st = {
             "channel_name": s.get("name", "") or "",
@@ -409,7 +454,7 @@ def build_export(max_workers=6):
     upcoming = sum(1 for m in matches if m["status"] == "UPCOMING")
     ended = sum(1 for m in matches if m["status"] == "ENDED")
 
-    now = dt.datetime.now()
+    now = to_display(now_utc())
     return {
         "name": "Live and Upcoming Sports Data",
         "last_update_time": now.strftime("%I:%M:%S %p %d-%m-%Y"),
@@ -430,6 +475,23 @@ def cmd_export(output_path):
           file=sys.stderr)
 
 
+def cmd_debug_tz():
+    """API এর time কোন TZ তে তা যাচাই করতে সাহায্য করে।"""
+    events = fetch_events()
+    visible = visible_events(events)
+    print(f"EVENT_TZ   : {EVENT_TZ} (offset {EVENT_TZ.utcoffset(None)})")
+    print(f"Now UTC    : {dt.datetime.now(timezone.utc):%Y-%m-%d %H:%M:%S}")
+    print(f"Now LOCAL  : {dt.datetime.now():%Y-%m-%d %H:%M:%S}")
+    print(f"Visible    : {len(visible)} events")
+    print("-" * 70)
+    for e in visible[:10]:
+        raw = f"{e.get('date')} {e.get('time')}"
+        st, start, end = event_status(e)
+        print(f"raw={raw:<22} parsed={start:%Y-%m-%d %H:%M %Z} -> {st}")
+    print("-" * 70)
+    print("যদি LIVE/UPCOMING ভুল দেখায়, EVENT_TZ বদলে আবার চালান।")
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -446,6 +508,7 @@ def main():
     p.add_argument("--player", default="ffplay")
     e = sub.add_parser("export")
     e.add_argument("-o", "--output", default="live.json")
+    sub.add_parser("debug-tz")
     args = ap.parse_args()
 
     if args.cmd == "watch":
@@ -457,6 +520,8 @@ def main():
             time.sleep(args.seconds)
     elif args.cmd == "export":
         cmd_export(args.output)
+    elif args.cmd == "debug-tz":
+        cmd_debug_tz()
     else:
         events = fetch_events()
         if args.cmd == "live":
