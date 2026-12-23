@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:20:42 AM 23-12-2026",
+  "last_update_time": "02:30:43 AM 23-12-2026",
   "total_matches": 67,
-  "live_match": 14,
-  "upcoming_match": 27,
+  "live_match": 15,
+  "upcoming_match": 26,
   "ended_match": 26,
   "matches": [
     {
@@ -406,7 +406,7 @@
       "id": "evt_279010c2b1b8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Anaheim Ducks Vs Vegas Golden Knights",
       "eventInfo": {
@@ -2124,9 +2124,7 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.59/hls/DUUU.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         },
         {
           "channel_name": "SD STREAM",
