@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:30:43 PM 23-12-2026",
+  "last_update_time": "09:40:51 PM 23-12-2026",
   "total_matches": 93,
-  "live_match": 2,
-  "upcoming_match": 79,
+  "live_match": 3,
+  "upcoming_match": 78,
   "ended_match": 12,
   "matches": [
     {
@@ -83,7 +83,7 @@
       "id": "evt_8c22053807c4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Ajman Vs Al Wasl",
       "eventInfo": {
