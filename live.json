@@ -1,13 +1,13 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:10:34 AM 23-12-2026",
+  "last_update_time": "08:20:38 AM 23-12-2026",
   "total_matches": 96,
-  "live_match": 0,
-  "upcoming_match": 82,
+  "live_match": 1,
+  "upcoming_match": 81,
   "ended_match": 14,
   "matches": [
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Adelaide Strikers Vs Sydney Thunder",
       "eventInfo": {
