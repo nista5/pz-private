@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:00:47 PM 23-12-2026",
+  "last_update_time": "07:10:33 PM 23-12-2026",
   "total_matches": 95,
   "live_match": 7,
   "upcoming_match": 76,
@@ -122,8 +122,34 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=257abaa975b652765a9b8497cf1dc04a&wsABSTime=1798072472",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
         }
       ],
       "isHot": false,
@@ -144,7 +170,13 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=4d26e58d497738234700d552534abfe4&wsABSTime=1798072466",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.55/hls/FYYYAAAQ.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
