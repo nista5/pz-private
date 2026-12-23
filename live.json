@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:20:37 PM 23-12-2026",
+  "last_update_time": "11:30:41 PM 23-12-2026",
   "total_matches": 93,
-  "live_match": 4,
-  "upcoming_match": 76,
+  "live_match": 5,
+  "upcoming_match": 75,
   "ended_match": 13,
   "matches": [
     {
@@ -182,7 +182,7 @@
       "id": "evt_f34baf8aa33a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Galatasaray Vs Muş Spor Kulübü",
       "eventInfo": {
