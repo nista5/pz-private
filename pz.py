@@ -8,6 +8,7 @@ Usage:
   python pz.py streams <event_id>
   python pz.py play <event_id> [--stream N] [--player ffplay]
   python pz.py export [-o live.json]
+  python pz.py debug-tz
 
 Key/IV are for the current APK signing certificate:
   key = cz14RStkN01PVE5w
@@ -40,22 +41,15 @@ STATUS_ORDER = {"LIVE": 0, "UPCOMING": 1, "ENDED": 2}
 
 # ─────────────────────────────────────────────────────────────────────────────
 # TIMEZONE CONFIG
-# API এর event date/time যে timezone এ আছে সেটা এখানে সেট করুন।
-#
-#   UTC তে হলে:          EVENT_TZ = timezone.utc
-#   বাংলাদেশ (UTC+6):    EVENT_TZ = timezone(timedelta(hours=6))
-#   India (UTC+5:30):    EVENT_TZ = timezone(timedelta(hours=5, minutes=30))
-#
-# যদি সন্দেহ থাকে, নিচের যাচাই কমান্ড চালিয়ে দেখুন:
-#   python pz.py debug-tz
+# API এর event date/time বাংলাদেশ সময় (UTC+6) এ আছে।
+# (যাচাই করা হয়েছে: Adelaide Strikers vs Sydney Thunder startTime 08:15 AM
+#  = আসল ম্যাচ 02:15 UTC = 08:15 AM বাংলাদেশ সময়)
 # ─────────────────────────────────────────────────────────────────────────────
-EVENT_TZ = timezone.utc          # <-- এখানে দরকার হলে বদলান
+EVENT_TZ = timezone(timedelta(hours=6))     # API time = BD time (UTC+6)
+DISPLAY_TZ = timezone(timedelta(hours=6))   # display/export ও BD time এ
 
 # ডিফল্ট end time (ঘণ্টা) যখন API end_date/end_time না দেয়
 DEFAULT_EVENT_HOURS = 6
-
-# ডিসপ্লে/export এ সময় কোন TZ তে দেখাবেন (None = সিস্টেম লোকাল)
-DISPLAY_TZ = None                # যেমন: timezone(timedelta(hours=6))
 
 
 def http_get(url, timeout=30):
@@ -126,7 +120,7 @@ def fetch_events():
 # ─────────────────────────────────────────────────────────────────────────────
 def parse_event_dt(d, tm=None):
     """Event এর date/time কে timezone-aware datetime এ রূপান্তর করে।
-    API এর সময় EVENT_TZ অনুযায়ী ধরা হয়।"""
+    API এর সময় EVENT_TZ (BD, UTC+6) অনুযায়ী ধরা হয়।"""
     dd, mm, yy = d.split("/")
     hh, mi, ss = (tm or "00:00:00").split(":")
     return dt.datetime(int(yy), int(mm), int(dd),
@@ -138,12 +132,10 @@ def now_utc():
 
 
 def to_display(dt_obj):
-    """Event time কে DISPLAY_TZ (বা সিস্টেম লোকাল) এ দেখায়।"""
+    """Event time কে DISPLAY_TZ (BD, UTC+6) এ দেখায়।"""
     if dt_obj is None:
         return None
-    if DISPLAY_TZ is not None:
-        return dt_obj.astimezone(DISPLAY_TZ)
-    return dt_obj.astimezone()  # সিস্টেম লোকাল
+    return dt_obj.astimezone(DISPLAY_TZ)
 
 
 def event_status(ev, now=None, default_hours=DEFAULT_EVENT_HOURS):
@@ -355,7 +347,7 @@ def cmd_play(events, idx, stream_no, player):
 
 
 def _fmt_start(ev):
-    """Display format: dd/mm/yyyy HH:MM:SS AM/PM (in DISPLAY_TZ / system local)"""
+    """Display format: dd/mm/yyyy HH:MM:SS AM/PM (in DISPLAY_TZ = BD time)"""
     try:
         dt_obj = parse_event_dt(ev.get("date", "01/01/1900"), ev.get("time"))
         return to_display(dt_obj).strftime("%d/%m/%Y %I:%M:%S %p")
@@ -480,6 +472,7 @@ def cmd_debug_tz():
     events = fetch_events()
     visible = visible_events(events)
     print(f"EVENT_TZ   : {EVENT_TZ} (offset {EVENT_TZ.utcoffset(None)})")
+    print(f"DISPLAY_TZ : {DISPLAY_TZ} (offset {DISPLAY_TZ.utcoffset(None)})")
     print(f"Now UTC    : {dt.datetime.now(timezone.utc):%Y-%m-%d %H:%M:%S}")
     print(f"Now LOCAL  : {dt.datetime.now():%Y-%m-%d %H:%M:%S}")
     print(f"Visible    : {len(visible)} events")
