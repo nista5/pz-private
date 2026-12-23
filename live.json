@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:40:37 PM 23-12-2026",
+  "last_update_time": "05:50:37 PM 23-12-2026",
   "total_matches": 99,
   "live_match": 5,
   "upcoming_match": 82,
@@ -347,7 +347,12 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
         "startTime": "23/12/2026 09:35:00 PM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
       "isHot": false,
       "id": "evt_91268c086878"
     },
