@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:00:47 PM 23-12-2026",
+  "last_update_time": "06:10:36 PM 23-12-2026",
   "total_matches": 99,
-  "live_match": 4,
-  "upcoming_match": 81,
+  "live_match": 5,
+  "upcoming_match": 80,
   "ended_match": 14,
   "matches": [
     {
@@ -105,7 +105,7 @@
       "id": "evt_117662d6aa99"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Hong Kong Eastern Long Lions Vs Ryukyu Golden Kings",
       "eventInfo": {
