@@ -1,55 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:30:42 AM 23-12-2026",
-  "total_matches": 95,
-  "live_match": 2,
+  "last_update_time": "07:40:33 AM 23-12-2026",
+  "total_matches": 93,
+  "live_match": 0,
   "upcoming_match": 78,
   "ended_match": 15,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "Thailand Vs Uzbekistan",
-      "eventInfo": {
-        "teamA": "Thailand",
-        "teamB": "Uzbekistan",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/419423/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1239031/image",
-        "eventName": "T20 International",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
-        "startTime": "23/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f5f3c66427b2"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "Azad Jammu & Kashmir Region Vs Lahore Eagles",
-      "eventInfo": {
-        "teamA": "Azad Jammu & Kashmir Region",
-        "teamB": "Lahore Eagles",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187798/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187803/image",
-        "eventName": "National T20 Silver League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/41201/image/dark",
-        "startTime": "23/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7c34071a025d"
-    },
     {
       "status": "UPCOMING",
       "Category": "Cricket",
@@ -1724,15 +1680,15 @@
     {
       "status": "UPCOMING",
       "Category": "Cricket",
-      "event_name": "Team Balkh Vs Nangarhar Cosmic",
+      "event_name": "Akcel United Kabul Vs Kandahar Warriors",
       "eventInfo": {
-        "teamA": "Team Balkh",
-        "teamB": "Nangarhar Cosmic",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1321879/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1321880/image",
+        "teamA": "Akcel United Kabul",
+        "teamB": "Kandahar Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1321877/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1321878/image",
         "eventName": "Afghanistan Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11485/image/dark",
-        "startTime": "08/01/2027 11:00:00 AM"
+        "startTime": "07/01/2027 03:30:00 PM"
       },
       "streams": [
         {
@@ -1741,7 +1697,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_a8705f43eeb8"
+      "id": "evt_deb547b4a26f"
     },
     {
       "status": "UPCOMING",
