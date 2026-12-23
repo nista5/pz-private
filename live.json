@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:20:37 AM 23-12-2026",
+  "last_update_time": "01:30:47 AM 23-12-2026",
   "total_matches": 67,
   "live_match": 14,
-  "upcoming_match": 28,
-  "ended_match": 25,
+  "upcoming_match": 27,
+  "ended_match": 26,
   "matches": [
     {
       "status": "LIVE",
@@ -37,45 +37,6 @@
       ],
       "isHot": false,
       "id": "evt_6b2a0fbe4cc3"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Georgia Southern Eagles Vs Toledo Rockets",
-      "eventInfo": {
-        "teamA": "Georgia Southern Eagles",
-        "teamB": "Toledo Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/46394/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4362/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "22/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63271/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/sssssa.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1675810a6696"
     },
     {
       "status": "LIVE",
@@ -421,7 +382,7 @@
       "id": "evt_c020ea29058c"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Washington Huskies Vs Arizona State Sun Devils",
       "eventInfo": {
@@ -2441,6 +2402,45 @@
       ],
       "isHot": false,
       "id": "evt_c17a53889870"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Georgia Southern Eagles Vs Toledo Rockets",
+      "eventInfo": {
+        "teamA": "Georgia Southern Eagles",
+        "teamB": "Toledo Rockets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/46394/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4362/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "22/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63271/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.41/hls/sssssa.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1675810a6696"
     }
   ]
 }
