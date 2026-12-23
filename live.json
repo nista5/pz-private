@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:50:39 AM 23-12-2026",
+  "last_update_time": "01:00:49 AM 23-12-2026",
   "total_matches": 67,
-  "live_match": 9,
-  "upcoming_match": 33,
+  "live_match": 14,
+  "upcoming_match": 28,
   "ended_match": 25,
   "matches": [
     {
@@ -274,7 +274,7 @@
       "id": "evt_a79697126f1d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "WWE",
       "event_name": "WWE NXT Vs WWE NXT",
       "eventInfo": {
@@ -309,7 +309,7 @@
       "id": "evt_7860e0ecad58"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Minnesota Wild Vs Los Angeles Kings",
       "eventInfo": {
@@ -333,7 +333,7 @@
       "id": "evt_fa00d780a8df"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Nashville Predators Vs Winnipeg Jets",
       "eventInfo": {
@@ -362,7 +362,7 @@
       "id": "evt_a6cee475b808"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Dallas Stars Vs Calgary Flames",
       "eventInfo": {
@@ -386,7 +386,7 @@
       "id": "evt_762d0ebba085"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Oklahoma City Thunder Vs Detroit Pistons",
       "eventInfo": {
