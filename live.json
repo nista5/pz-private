@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:10:37 PM 23-12-2026",
-  "total_matches": 98,
+  "last_update_time": "09:20:40 PM 23-12-2026",
+  "total_matches": 93,
   "live_match": 2,
   "upcoming_match": 79,
-  "ended_match": 17,
+  "ended_match": 12,
   "matches": [
     {
       "status": "LIVE",
@@ -21,16 +21,16 @@
       },
       "streams": [
         {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
+        },
+        {
           "channel_name": "T SPORTS - AQ",
           "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8"
         },
         {
           "channel_name": "T SPORTS FHD",
           "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
         },
         {
           "channel_name": "FANCODE [IND]",
@@ -97,7 +97,13 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=bc8584e3f91258b773103ace0f9b8d98&wsABSTime=1798072327",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.55/hls/CCCCAAAA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
@@ -148,7 +154,7 @@
           "stream_url": "https://hoast-plm.shop/playztv/links.php?id=setantaprem.m3u8"
         }
       ],
-      "isHot": false,
+      "isHot": true,
       "id": "evt_aaef571e93db"
     },
     {
@@ -1193,12 +1199,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
         "startTime": "26/12/2026 09:00:00 PM"
       },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_ffccf4f88723"
     },
@@ -2776,153 +2777,6 @@
       ],
       "isHot": false,
       "id": "evt_fd68e34b8d59"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Khasin Khuleguud Vs Alvark Tokyo",
-      "eventInfo": {
-        "teamA": "Khasin Khuleguud",
-        "teamB": "Alvark Tokyo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1077216/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/123560/image",
-        "eventName": "East Asia Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
-        "startTime": "23/12/2026 05:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BEIN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_64040fe2d6b0"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Sivasspor Vs Samsunspor",
-      "eventInfo": {
-        "teamA": "Sivasspor",
-        "teamB": "Samsunspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3076/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "23/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_117662d6aa99"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Hong Kong Eastern Long Lions Vs Ryukyu Golden Kings",
-      "eventInfo": {
-        "teamA": "Hong Kong Eastern Long Lions",
-        "teamB": "Ryukyu Golden Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/124608/image",
-        "eventName": "East Asia Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
-        "startTime": "23/12/2026 06:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BEIN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_94ef514f6442"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Al-Ittihad Kalba Vs Baniyas",
-      "eventInfo": {
-        "teamA": "Al-Ittihad Kalba",
-        "teamB": "Baniyas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/55705/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/58689/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "23/12/2026 06:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=257abaa975b652765a9b8497cf1dc04a&wsABSTime=1798072472",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e1251e6b2a2d"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Hatta Vs United",
-      "eventInfo": {
-        "teamA": "Hatta",
-        "teamB": "United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/227791/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/477045/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "23/12/2026 06:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=4d26e58d497738234700d552534abfe4&wsABSTime=1798072466",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/FYYYAAAQ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ce3fdaccb480"
     }
   ]
 }
