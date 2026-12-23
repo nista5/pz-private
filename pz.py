@@ -41,12 +41,11 @@ STATUS_ORDER = {"LIVE": 0, "UPCOMING": 1, "ENDED": 2}
 
 # ─────────────────────────────────────────────────────────────────────────────
 # TIMEZONE CONFIG
-# API এর event date/time বাংলাদেশ সময় (UTC+6) এ আছে।
-# (যাচাই করা হয়েছে: Adelaide Strikers vs Sydney Thunder startTime 08:15 AM
-#  = আসল ম্যাচ 02:15 UTC = 08:15 AM বাংলাদেশ সময়)
+# API এর event date/time UTC তে আছে।
+# প্রমাণ: D3 Trophy T20 — API time 12:30 -> আসল ম্যাচ 6:30 PM BD (12:30 UTC = 18:30 BD)
 # ─────────────────────────────────────────────────────────────────────────────
-EVENT_TZ = timezone(timedelta(hours=6))     # API time = BD time (UTC+6)
-DISPLAY_TZ = timezone(timedelta(hours=6))   # display/export ও BD time এ
+EVENT_TZ = timezone.utc                    # API time = UTC
+DISPLAY_TZ = timezone(timedelta(hours=6))  # display/export = বাংলাদেশ সময় (UTC+6)
 
 # ডিফল্ট end time (ঘণ্টা) যখন API end_date/end_time না দেয়
 DEFAULT_EVENT_HOURS = 6
@@ -120,7 +119,7 @@ def fetch_events():
 # ─────────────────────────────────────────────────────────────────────────────
 def parse_event_dt(d, tm=None):
     """Event এর date/time কে timezone-aware datetime এ রূপান্তর করে।
-    API এর সময় EVENT_TZ (BD, UTC+6) অনুযায়ী ধরা হয়।"""
+    API এর সময় EVENT_TZ (UTC) অনুযায়ী ধরা হয়।"""
     dd, mm, yy = d.split("/")
     hh, mi, ss = (tm or "00:00:00").split(":")
     return dt.datetime(int(yy), int(mm), int(dd),
