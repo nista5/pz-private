@@ -1,34 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:00:53 PM 23-12-2026",
+  "last_update_time": "09:10:37 PM 23-12-2026",
   "total_matches": 98,
-  "live_match": 5,
+  "live_match": 2,
   "upcoming_match": 79,
-  "ended_match": 14,
+  "ended_match": 17,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Hong Kong Eastern Long Lions Vs Ryukyu Golden Kings",
-      "eventInfo": {
-        "teamA": "Hong Kong Eastern Long Lions",
-        "teamB": "Ryukyu Golden Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/124608/image",
-        "eventName": "East Asia Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
-        "startTime": "23/12/2026 06:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BEIN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_94ef514f6442"
-    },
     {
       "status": "LIVE",
       "Category": "Cricket",
@@ -64,84 +41,6 @@
       ],
       "isHot": false,
       "id": "evt_601a64bf64f4"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al-Ittihad Kalba Vs Baniyas",
-      "eventInfo": {
-        "teamA": "Al-Ittihad Kalba",
-        "teamB": "Baniyas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/55705/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/58689/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "23/12/2026 06:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=257abaa975b652765a9b8497cf1dc04a&wsABSTime=1798072472",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e1251e6b2a2d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Hatta Vs United",
-      "eventInfo": {
-        "teamA": "Hatta",
-        "teamB": "United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/227791/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/477045/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "23/12/2026 06:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=4d26e58d497738234700d552534abfe4&wsABSTime=1798072466",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/FYYYAAAQ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ce3fdaccb480"
     },
     {
       "status": "LIVE",
@@ -2923,6 +2822,107 @@
       ],
       "isHot": false,
       "id": "evt_117662d6aa99"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Hong Kong Eastern Long Lions Vs Ryukyu Golden Kings",
+      "eventInfo": {
+        "teamA": "Hong Kong Eastern Long Lions",
+        "teamB": "Ryukyu Golden Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/124608/image",
+        "eventName": "East Asia Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+        "startTime": "23/12/2026 06:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BEIN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_94ef514f6442"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Al-Ittihad Kalba Vs Baniyas",
+      "eventInfo": {
+        "teamA": "Al-Ittihad Kalba",
+        "teamB": "Baniyas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/55705/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/58689/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "23/12/2026 06:50:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=257abaa975b652765a9b8497cf1dc04a&wsABSTime=1798072472",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/795819.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e1251e6b2a2d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Hatta Vs United",
+      "eventInfo": {
+        "teamA": "Hatta",
+        "teamB": "United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/227791/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/477045/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "23/12/2026 06:50:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=4d26e58d497738234700d552534abfe4&wsABSTime=1798072466",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/FYYYAAAQ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ce3fdaccb480"
     }
   ]
 }
