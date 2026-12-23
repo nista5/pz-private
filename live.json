@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:20:35 AM 23-12-2026",
+  "last_update_time": "03:30:47 AM 23-12-2026",
   "total_matches": 67,
-  "live_match": 14,
-  "upcoming_match": 25,
+  "live_match": 15,
+  "upcoming_match": 24,
   "ended_match": 28,
   "matches": [
     {
@@ -394,7 +394,7 @@
       "id": "evt_62f8ba7d5110"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Golden State Warriors Vs Dallas Mavericks",
       "eventInfo": {
