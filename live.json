@@ -1,13 +1,160 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:40:54 PM 23-12-2026",
+  "last_update_time": "04:46:02 PM 23-12-2026",
   "total_matches": 96,
   "live_match": 3,
-  "upcoming_match": 74,
-  "ended_match": 19,
+  "upcoming_match": 81,
+  "ended_match": 12,
   "matches": [
     {
       "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "Adelaide Strikers Vs Sydney Thunder",
+      "eventInfo": {
+        "teamA": "Adelaide Strikers",
+        "teamB": "Sydney Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "23/12/2026 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd",
+          "drm_key": "97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "user_agent": "Mozilla"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd",
+          "drm_key": "97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        },
+        {
+          "channel_name": "EUROSPORT EN AQ ",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "SandBrix - HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/WWWWWAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_h264/index.m3u8",
+          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+          "referer": "https://fancode.com/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_fd68e34b8d59"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Melbourne United Vs Cairns Taipans",
+      "eventInfo": {
+        "teamA": "Melbourne United",
+        "teamB": "Cairns Taipans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3608/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3604/image",
+        "eventName": "NBL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
+        "startTime": "23/12/2026 03:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/FFFFA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_34b5616b25d1"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "Bandırmaspor Vs Gençlerbirliği",
+      "eventInfo": {
+        "teamA": "Bandırmaspor",
+        "teamB": "Gençlerbirliği",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44320/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7802/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "23/12/2026 04:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c10abf3478eb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Sivasspor Vs Samsunspor",
+      "eventInfo": {
+        "teamA": "Sivasspor",
+        "teamB": "Samsunspor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3076/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "23/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_117662d6aa99"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "D3 Trophy T20 Vs D3 Trophy T20",
       "eventInfo": {
@@ -17,7 +164,7 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "eventName": "D3 Trophy T20 2026",
         "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-        "startTime": "23/12/2026 12:30:00 PM"
+        "startTime": "23/12/2026 06:30:00 PM"
       },
       "streams": [
         {
@@ -29,7 +176,87 @@
       "id": "evt_601a64bf64f4"
     },
     {
-      "status": "LIVE",
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Ittihad Kalba Vs Baniyas",
+      "eventInfo": {
+        "teamA": "Al-Ittihad Kalba",
+        "teamB": "Baniyas",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/55705/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/58689/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "23/12/2026 06:50:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e1251e6b2a2d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Hatta Vs United",
+      "eventInfo": {
+        "teamA": "Hatta",
+        "teamB": "United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/227791/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/477045/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "23/12/2026 06:50:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "http://193.47.62.55/hls/DPPPAAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ce3fdaccb480"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Darts",
+      "event_name": "Darts Vs Darts",
+      "eventInfo": {
+        "teamA": "Darts",
+        "teamB": "Darts",
+        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "eventName": "Darts Live - WM",
+        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "startTime": "23/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORT 1 DE AQ ",
+          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
+        },
+        {
+          "channel_name": "NOVA SPORT CZ AQ ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.59/hls/ycccaaa.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8c22053807c4"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Ajman Vs Al Wasl",
       "eventInfo": {
@@ -39,7 +266,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/47674/image",
         "eventName": "UAE Pro League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "23/12/2026 03:35:00 PM"
+        "startTime": "23/12/2026 09:35:00 PM"
       },
       "streams": [
         {
@@ -51,7 +278,7 @@
       "id": "evt_91268c086878"
     },
     {
-      "status": "LIVE",
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Al-Ahli Vs Al-Nassr",
       "eventInfo": {
@@ -61,7 +288,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
         "eventName": "Saudi Super Cup",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
-        "startTime": "23/12/2026 04:00:00 PM"
+        "startTime": "23/12/2026 10:00:00 PM"
       },
       "streams": [
         {
@@ -85,7 +312,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/422063/image",
         "eventName": "Türkiye Kupası",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "23/12/2026 05:30:00 PM"
+        "startTime": "23/12/2026 11:30:00 PM"
       },
       "streams": [
         {
@@ -108,7 +335,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/4364/image",
         "eventName": "NCAA Division FBS",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "23/12/2026 07:00:00 PM"
+        "startTime": "24/12/2026 01:00:00 AM"
       },
       "streams": [
         {
@@ -130,7 +357,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/188116/image",
         "eventName": "NCAA Division FBS",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "23/12/2026 10:30:00 PM"
+        "startTime": "24/12/2026 04:30:00 AM"
       },
       "streams": [
         {
@@ -152,7 +379,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3430/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 12:00:00 AM"
+        "startTime": "24/12/2026 06:00:00 AM"
       },
       "streams": [
         {
@@ -176,7 +403,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 12:00:00 AM"
+        "startTime": "24/12/2026 06:00:00 AM"
       },
       "streams": [
         {
@@ -200,7 +427,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3424/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 12:00:00 AM"
+        "startTime": "24/12/2026 06:00:00 AM"
       },
       "streams": [
         {
@@ -224,7 +451,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 12:30:00 AM"
+        "startTime": "24/12/2026 06:30:00 AM"
       },
       "streams": [
         {
@@ -248,7 +475,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3412/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 12:30:00 AM"
+        "startTime": "24/12/2026 06:30:00 AM"
       },
       "streams": [
         {
@@ -272,7 +499,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 12:30:00 AM"
+        "startTime": "24/12/2026 06:30:00 AM"
       },
       "streams": [
         {
@@ -296,7 +523,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 12:30:00 AM"
+        "startTime": "24/12/2026 06:30:00 AM"
       },
       "streams": [
         {
@@ -320,7 +547,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 12:30:00 AM"
+        "startTime": "24/12/2026 06:30:00 AM"
       },
       "streams": [
         {
@@ -344,7 +571,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/4379/image",
         "eventName": "NCAA Division FBS",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "24/12/2026 12:30:00 AM"
+        "startTime": "24/12/2026 06:30:00 AM"
       },
       "streams": [
         {
@@ -366,7 +593,7 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
         "eventName": "AEW Dynamite",
         "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
-        "startTime": "24/12/2026 01:00:00 AM"
+        "startTime": "24/12/2026 07:00:00 AM"
       },
       "streams": [
         {
@@ -408,7 +635,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 01:00:00 AM"
+        "startTime": "24/12/2026 07:00:00 AM"
       },
       "streams": [
         {
@@ -432,7 +659,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3433/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 01:00:00 AM"
+        "startTime": "24/12/2026 07:00:00 AM"
       },
       "streams": [
         {
@@ -456,7 +683,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 01:00:00 AM"
+        "startTime": "24/12/2026 07:00:00 AM"
       },
       "streams": [
         {
@@ -480,7 +707,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 02:00:00 AM"
+        "startTime": "24/12/2026 08:00:00 AM"
       },
       "streams": [
         {
@@ -504,7 +731,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/290824/image",
         "eventName": "NCAA Division FBS",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "24/12/2026 02:00:00 AM"
+        "startTime": "24/12/2026 08:00:00 AM"
       },
       "streams": [
         {
@@ -526,7 +753,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 03:00:00 AM"
+        "startTime": "24/12/2026 09:00:00 AM"
       },
       "streams": [
         {
@@ -550,7 +777,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 03:00:00 AM"
+        "startTime": "24/12/2026 09:00:00 AM"
       },
       "streams": [
         {
@@ -574,7 +801,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3428/image",
         "eventName": "NBA",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "24/12/2026 03:30:00 AM"
+        "startTime": "24/12/2026 09:30:00 AM"
       },
       "streams": [
         {
@@ -598,7 +825,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
         "eventName": "T20 International",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
-        "startTime": "24/12/2026 01:30:00 PM"
+        "startTime": "24/12/2026 07:30:00 PM"
       },
       "streams": [
         {
@@ -622,7 +849,7 @@
         "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
         "eventName": "MVP",
         "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
-        "startTime": "24/12/2026 02:00:00 PM"
+        "startTime": "24/12/2026 08:00:00 PM"
       },
       "streams": [
         {
@@ -645,7 +872,7 @@
         "teamBFlag": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
         "eventName": "ONE FRIDAY FIGHTS 184",
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",
-        "startTime": "25/12/2026 01:30:00 PM"
+        "startTime": "25/12/2026 07:30:00 PM"
       },
       "streams": [
         {
@@ -679,7 +906,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
         "eventName": "Trans-Tasman Trophy",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-        "startTime": "25/12/2026 11:30:00 PM"
+        "startTime": "26/12/2026 05:30:00 AM"
       },
       "streams": [
         {
@@ -736,7 +963,7 @@
         "teamBFlag": "https://d2thvodm3xyo6j.cloudfront.net/media/2021/05/485dcbc111ecb0b1-600x338.jpg",
         "eventName": "Friday Night SmackDown",
         "event_logo": "https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",
-        "startTime": "26/12/2026 01:00:00 AM"
+        "startTime": "26/12/2026 07:00:00 AM"
       },
       "streams": [
         {
@@ -803,7 +1030,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
         "eventName": "Basil D'Oliveira Trophy",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-        "startTime": "26/12/2026 08:00:00 AM"
+        "startTime": "26/12/2026 02:00:00 PM"
       },
       "streams": [
         {
@@ -850,7 +1077,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/6/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 12:30:00 PM"
+        "startTime": "26/12/2026 06:30:00 PM"
       },
       "streams": [
         {
@@ -872,7 +1099,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/36/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 12:30:00 PM"
+        "startTime": "26/12/2026 06:30:00 PM"
       },
       "streams": [
         {
@@ -894,7 +1121,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/34/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "26/12/2026 12:30:00 PM"
+        "startTime": "26/12/2026 06:30:00 PM"
       },
       "streams": [
         {
@@ -916,7 +1143,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/25/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -938,7 +1165,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/58/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -960,7 +1187,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/263/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -982,7 +1209,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/8/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -1004,7 +1231,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/45/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -1026,7 +1253,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/27/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -1048,7 +1275,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/74/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -1070,7 +1297,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/9/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -1092,7 +1319,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/24/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -1114,7 +1341,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/64/image",
         "eventName": "Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -1136,7 +1363,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -1158,7 +1385,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/60/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -1180,7 +1407,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/50/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -1202,7 +1429,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "26/12/2026 03:00:00 PM"
+        "startTime": "26/12/2026 09:00:00 PM"
       },
       "streams": [
         {
@@ -1224,7 +1451,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
         "eventName": "Twenty20 International Women",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-        "startTime": "26/12/2026 04:00:00 PM"
+        "startTime": "26/12/2026 10:00:00 PM"
       },
       "streams": [
         {
@@ -1246,7 +1473,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/44/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "26/12/2026 05:30:00 PM"
+        "startTime": "26/12/2026 11:30:00 PM"
       },
       "streams": [
         {
@@ -1268,7 +1495,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "26/12/2026 08:00:00 PM"
+        "startTime": "27/12/2026 02:00:00 AM"
       },
       "streams": [
         {
@@ -1290,7 +1517,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/414008/image",
         "eventName": "Women's Super Smash",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",
-        "startTime": "26/12/2026 11:00:00 PM"
+        "startTime": "27/12/2026 05:00:00 AM"
       },
       "streams": [
         {
@@ -1312,7 +1539,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/414006/image",
         "eventName": "Women's Super Smash",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",
-        "startTime": "26/12/2026 11:30:00 PM"
+        "startTime": "27/12/2026 05:30:00 AM"
       },
       "streams": [
         {
@@ -1334,7 +1561,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/447948/image",
         "eventName": "Women's Super Smash",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",
-        "startTime": "26/12/2026 11:30:00 PM"
+        "startTime": "27/12/2026 05:30:00 AM"
       },
       "streams": [
         {
@@ -1356,7 +1583,7 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
         "eventName": "AEW COLLISION ",
         "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
-        "startTime": "27/12/2026 01:00:00 AM"
+        "startTime": "27/12/2026 07:00:00 AM"
       },
       "streams": [
         {
@@ -1409,7 +1636,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/241847/image",
         "eventName": "Super Smash",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",
-        "startTime": "27/12/2026 02:45:00 AM"
+        "startTime": "27/12/2026 08:45:00 AM"
       },
       "streams": [
         {
@@ -1431,7 +1658,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187778/image",
         "eventName": "Super Smash",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",
-        "startTime": "27/12/2026 03:15:00 AM"
+        "startTime": "27/12/2026 09:15:00 AM"
       },
       "streams": [
         {
@@ -1453,7 +1680,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/241846/image",
         "eventName": "Super Smash",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",
-        "startTime": "27/12/2026 03:20:00 AM"
+        "startTime": "27/12/2026 09:20:00 AM"
       },
       "streams": [
         {
@@ -1475,7 +1702,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
         "eventName": "T20 International",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
-        "startTime": "27/12/2026 01:30:00 PM"
+        "startTime": "27/12/2026 07:30:00 PM"
       },
       "streams": [
         {
@@ -1499,7 +1726,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "27/12/2026 02:00:00 PM"
+        "startTime": "27/12/2026 08:00:00 PM"
       },
       "streams": [
         {
@@ -1521,7 +1748,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/14/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "27/12/2026 04:30:00 PM"
+        "startTime": "27/12/2026 10:30:00 PM"
       },
       "streams": [
         {
@@ -1543,7 +1770,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image",
         "eventName": "Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "27/12/2026 07:00:00 PM"
+        "startTime": "28/12/2026 01:00:00 AM"
       },
       "streams": [
         {
@@ -1565,7 +1792,7 @@
         "teamBFlag": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1920,h_1080/c_fill,w_720,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/wrestling_on_fannation/01j7cr769n5sz41833rh.jpg",
         "eventName": "WWE Monday Night RAW",
         "event_logo": "https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",
-        "startTime": "29/12/2026 01:00:00 AM"
+        "startTime": "29/12/2026 07:00:00 AM"
       },
       "streams": [
         {
@@ -1601,7 +1828,7 @@
         "teamBFlag": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
         "eventName": "OKTAGON 100",
         "event_logo": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
-        "startTime": "29/12/2026 05:00:00 PM"
+        "startTime": "29/12/2026 11:00:00 PM"
       },
       "streams": [],
       "isHot": false,
@@ -1618,7 +1845,7 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd_ocMoLmX6ct3RO9vXjOxUOLp0rVKTMaUBojv_hvt7ar9Z2lG2jZkTpI&s=10",
         "eventName": "NXT",
         "event_logo": "https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",
-        "startTime": "30/12/2026 01:00:00 AM"
+        "startTime": "30/12/2026 07:00:00 AM"
       },
       "streams": [
         {
@@ -1653,7 +1880,7 @@
         "teamBFlag": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
         "eventName": "Hype Dubai",
         "event_logo": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-        "startTime": "30/12/2026 05:00:00 AM"
+        "startTime": "30/12/2026 11:00:00 AM"
       },
       "streams": [
         {
@@ -1676,7 +1903,7 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
         "eventName": "Afghanistan Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11485/image/dark",
-        "startTime": "07/01/2027 03:30:00 PM"
+        "startTime": "07/01/2027 09:30:00 PM"
       },
       "streams": [
         {
@@ -1698,7 +1925,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/463894/image",
         "eventName": "Women's Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19974/image/dark",
-        "startTime": "14/01/2027 02:00:00 PM"
+        "startTime": "14/01/2027 08:00:00 PM"
       },
       "streams": [
         {
@@ -1720,7 +1947,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/463895/image",
         "eventName": "Women's Premier League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19974/image/dark",
-        "startTime": "16/01/2027 02:00:00 PM"
+        "startTime": "16/01/2027 08:00:00 PM"
       },
       "streams": [
         {
@@ -1742,7 +1969,7 @@
         "teamBFlag": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
         "eventName": "GLORY RIVALS 7",
         "event_logo": "https://upload.wikimedia.org/wikipedia/en/3/3a/Glory_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "startTime": "16/01/2027 05:00:00 PM"
+        "startTime": "16/01/2027 11:00:00 PM"
       },
       "streams": [
         {
@@ -1776,7 +2003,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/470057/image",
         "eventName": "UFC",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",
-        "startTime": "17/01/2027 12:00:00 AM"
+        "startTime": "17/01/2027 06:00:00 AM"
       },
       "streams": [
         {
@@ -1798,7 +2025,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/456851/image",
         "eventName": "SA20 league",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19635/image/dark",
-        "startTime": "17/01/2027 01:30:00 PM"
+        "startTime": "17/01/2027 07:30:00 PM"
       },
       "streams": [
         {
@@ -1820,7 +2047,7 @@
         "teamBFlag": "https://pbs.twimg.com/profile_images/1524910562164998162/aPSdO8zt_400x400.jpg",
         "eventName": "MISFITS",
         "event_logo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Misfits_Boxing_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "startTime": "23/01/2027 07:00:00 PM"
+        "startTime": "24/01/2027 01:00:00 AM"
       },
       "streams": [
         {
@@ -1848,7 +2075,7 @@
         "teamBFlag": "https://rafinsider.com/wp-content/uploads/2026/06/cropped-raf-logo.png",
         "eventName": "RAF 17",
         "event_logo": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Real_American_Freestyle_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "startTime": "24/01/2027 01:00:00 AM"
+        "startTime": "24/01/2027 07:00:00 AM"
       },
       "streams": [
         {
@@ -1882,7 +2109,7 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSrCV3GrmHUXSGDmU8Tr8RxNOSDnAYcHW6L7rHDYYNbScc9A7xDP-qEvG&s=10",
         "eventName": "BKFSEA BRUISE CRUISE",
         "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSrCV3GrmHUXSGDmU8Tr8RxNOSDnAYcHW6L7rHDYYNbScc9A7xDP-qEvG&s=10",
-        "startTime": "24/01/2027 02:00:00 AM"
+        "startTime": "24/01/2027 08:00:00 AM"
       },
       "streams": [
         {
@@ -1921,7 +2148,7 @@
         "teamBFlag": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
         "eventName": "Zuffa Boxing 15",
         "event_logo": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
-        "startTime": "30/01/2027 02:00:00 AM"
+        "startTime": "30/01/2027 08:00:00 AM"
       },
       "streams": [
         {
@@ -1967,7 +2194,7 @@
         "teamBFlag": "https://yt3.googleusercontent.com/ZDxjZ8h2wr4lmRcY5_BAnGobfigOkms214VijvBGpgp_7Pds3Jf2yPQm5BbuEdczp6woAbsxSA=s900-c-k-c0x00ffffff-no-rj",
         "eventName": "QUEENSBERRY",
         "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
-        "startTime": "30/01/2027 07:00:00 PM"
+        "startTime": "31/01/2027 01:00:00 AM"
       },
       "streams": [
         {
@@ -2016,7 +2243,7 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",
         "eventName": "MatchRoom Boxing ",
         "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",
-        "startTime": "28/02/2027 01:00:00 AM"
+        "startTime": "28/02/2027 07:00:00 AM"
       },
       "streams": [
         {
@@ -2050,7 +2277,7 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf0OgZU9w1HJQZAizR01jaXii00guX9UNv-QR5cveBhQ&s=10",
         "eventName": "The - Golazo Show",
         "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf0OgZU9w1HJQZAizR01jaXii00guX9UNv-QR5cveBhQ&s=10",
-        "startTime": "26/11/2026 05:40:00 PM"
+        "startTime": "26/11/2026 11:40:00 PM"
       },
       "streams": [
         {
@@ -2079,7 +2306,7 @@
         "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHudrhyphenhyphenOGNuEpCmd8k8vfTaJ7hTqEb6GemloDedieYFrvM5MJz639vioDvQnlHGBhvxsNBHSLg2ICSGot7LWGA2PDZqoc3W_A3Yu002I5JGUeQgTCG_UFhDRPSJr2E1blnBokZvTYkB6B2nJVeeUy6s28sW-XHRZzCW_J6SOGpaoXx0LB-CH-9iTf1ebc/s1600/1000009837.jpg",
         "eventName": "MotoGP",
         "event_logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiy9chJNhw1XEU4gM-u6aLV0OGAHC38TO344gN3HFWqeOk5068zqJsQOYTyud9BoDV44JPX0pT2Jr7iVFa-IHUrB80G5N76Q_jUG9qiKNF5Wehb0-DqS6tQ46OpeQFfPfq_K-6icHx6-EZxHj-9cTG5WaqhPNQcqeIOba-XGnMg7ybLyKfEIkFUH5iUg8/s1600/1000009835.png",
-        "startTime": "01/12/2026 01:20:00 PM"
+        "startTime": "01/12/2026 07:20:00 PM"
       },
       "streams": [
         {
@@ -2137,7 +2364,7 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaUIVWXAnm1ANXZZKjCXqoFyoZsftoMdlUOU2WAXKhzQ&s=10",
         "eventName": "Formula 1",
         "event_logo": "https://logodownload.org/wp-content/uploads/2016/11/formula-1-logo-0.png",
-        "startTime": "06/12/2026 01:00:00 PM"
+        "startTime": "06/12/2026 07:00:00 PM"
       },
       "streams": [
         {
@@ -2220,7 +2447,7 @@
         "teamBFlag": "https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png",
         "eventName": "Next Gen ATP Finals",
         "event_logo": "https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png",
-        "startTime": "13/12/2026 04:00:00 PM"
+        "startTime": "13/12/2026 10:00:00 PM"
       },
       "streams": [
         {
@@ -2275,7 +2502,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
         "eventName": "One Day International Women",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-        "startTime": "15/12/2026 04:30:00 AM"
+        "startTime": "15/12/2026 10:30:00 AM"
       },
       "streams": [
         {
@@ -2298,7 +2525,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
         "eventName": "One Day International",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-        "startTime": "19/12/2026 08:30:00 AM"
+        "startTime": "19/12/2026 02:30:00 PM"
       },
       "streams": [
         {
@@ -2394,7 +2621,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/1087211/image",
         "eventName": "ASIA RUGBY ",
         "event_logo": "https://r2.thesportsdb.com/images/media/league/badge/ojcb2d1773685766.png",
-        "startTime": "19/12/2026 09:30:00 AM"
+        "startTime": "19/12/2026 03:30:00 PM"
       },
       "streams": [
         {
@@ -2417,7 +2644,7 @@
         "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
         "eventName": "PFL LYON",
         "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
-        "startTime": "19/12/2026 04:00:00 PM"
+        "startTime": "19/12/2026 10:00:00 PM"
       },
       "streams": [
         {
@@ -2466,7 +2693,7 @@
         "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
         "eventName": "Ultimate Pool",
         "event_logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-        "startTime": "21/12/2026 06:00:00 PM"
+        "startTime": "22/12/2026 12:00:00 AM"
       },
       "streams": [
         {
@@ -2489,7 +2716,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
         "eventName": "Big Bash League",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "22/12/2026 08:15:00 AM"
+        "startTime": "22/12/2026 02:15:00 PM"
       },
       "streams": [
         {
@@ -2559,7 +2786,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
         "eventName": "ICC Women's Championship",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",
-        "startTime": "22/12/2026 12:00:00 PM"
+        "startTime": "22/12/2026 06:00:00 PM"
       },
       "streams": [
         {
@@ -2601,7 +2828,7 @@
         "teamBFlag": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
         "eventName": "Rolex SailGP Championship",
         "event_logo": "https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo",
-        "startTime": "22/12/2026 04:30:00 PM"
+        "startTime": "22/12/2026 10:30:00 PM"
       },
       "streams": [
         {
@@ -2632,233 +2859,6 @@
       ],
       "isHot": false,
       "id": "evt_76baf77ddec0"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "Adelaide Strikers Vs Sydney Thunder",
-      "eventInfo": {
-        "teamA": "Adelaide Strikers",
-        "teamB": "Sydney Thunder",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "23/12/2026 08:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd",
-          "drm_key": "97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "user_agent": "Mozilla"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd",
-          "drm_key": "97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        },
-        {
-          "channel_name": "EUROSPORT EN AQ ",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "SandBrix - HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/WWWWWAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_h264/index.m3u8",
-          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-          "referer": "https://fancode.com/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fd68e34b8d59"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Melbourne United Vs Cairns Taipans",
-      "eventInfo": {
-        "teamA": "Melbourne United",
-        "teamB": "Cairns Taipans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3608/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3604/image",
-        "eventName": "NBL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
-        "startTime": "23/12/2026 09:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/FFFFA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_34b5616b25d1"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Bandırmaspor Vs Gençlerbirliği",
-      "eventInfo": {
-        "teamA": "Bandırmaspor",
-        "teamB": "Gençlerbirliği",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/44320/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7802/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "23/12/2026 10:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c10abf3478eb"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Sivasspor Vs Samsunspor",
-      "eventInfo": {
-        "teamA": "Sivasspor",
-        "teamB": "Samsunspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3076/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "23/12/2026 12:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_117662d6aa99"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Al-Ittihad Kalba Vs Baniyas",
-      "eventInfo": {
-        "teamA": "Al-Ittihad Kalba",
-        "teamB": "Baniyas",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/55705/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/58689/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "23/12/2026 12:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e1251e6b2a2d"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Hatta Vs United",
-      "eventInfo": {
-        "teamA": "Hatta",
-        "teamB": "United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/227791/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/477045/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "23/12/2026 12:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.55/hls/DPPPAAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ce3fdaccb480"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Darts",
-      "event_name": "Darts Vs Darts",
-      "eventInfo": {
-        "teamA": "Darts",
-        "teamB": "Darts",
-        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "eventName": "Darts Live - WM",
-        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "startTime": "23/12/2026 01:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORT 1 DE AQ ",
-          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
-          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
-        },
-        {
-          "channel_name": "NOVA SPORT CZ AQ ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.59/hls/ycccaaa.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8c22053807c4"
     }
   ]
 }
