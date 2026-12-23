@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:50:36 PM 22-12-2026",
+  "last_update_time": "12:00:53 AM 23-12-2026",
   "total_matches": 67,
-  "live_match": 2,
-  "upcoming_match": 40,
+  "live_match": 9,
+  "upcoming_match": 33,
   "ended_match": 25,
   "matches": [
     {
@@ -78,7 +78,7 @@
       "id": "evt_1675810a6696"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "New York Rangers Vs New Jersey Devils",
       "eventInfo": {
@@ -102,7 +102,7 @@
       "id": "evt_dd5e18b9dffa"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Detroit Red Wings Vs Toronto Maple Leafs",
       "eventInfo": {
@@ -137,7 +137,7 @@
       "id": "evt_41104449a484"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "New York Islanders Vs Boston Bruins",
       "eventInfo": {
@@ -161,7 +161,7 @@
       "id": "evt_01c67b3f7489"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Pittsburgh Penguins Vs Buffalo Sabres",
       "eventInfo": {
@@ -185,7 +185,7 @@
       "id": "evt_312d5519c077"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Tampa Bay Lightning Vs St. Louis Blues",
       "eventInfo": {
@@ -215,7 +215,7 @@
       "id": "evt_7c90aaada171"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Columbus Blue Jackets Vs Montréal Canadiens",
       "eventInfo": {
@@ -244,7 +244,7 @@
       "id": "evt_0f54391481ef"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Washington Wizards Vs Toronto Raptors",
       "eventInfo": {
