@@ -1,33 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:50:33 AM 24-12-2026",
+  "last_update_time": "08:00:47 AM 24-12-2026",
   "total_matches": 94,
-  "live_match": 14,
-  "upcoming_match": 65,
-  "ended_match": 15,
+  "live_match": 15,
+  "upcoming_match": 63,
+  "ended_match": 16,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Air Force Falcons Vs UTSA Roadrunners",
-      "eventInfo": {
-        "teamA": "Air Force Falcons",
-        "teamB": "UTSA Roadrunners",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4334/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/188116/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "24/12/2026 04:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d6db7132196c"
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -440,7 +418,7 @@
       "id": "evt_5e186c0ce0b2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Phoenix Suns Vs Indiana Pacers",
       "eventInfo": {
@@ -470,7 +448,7 @@
       "id": "evt_3f6b208bc0f8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "New Mexico Lobos Vs Liberty Flames",
       "eventInfo": {
@@ -2901,6 +2879,28 @@
       ],
       "isHot": false,
       "id": "evt_6962b1ad674d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Air Force Falcons Vs UTSA Roadrunners",
+      "eventInfo": {
+        "teamA": "Air Force Falcons",
+        "teamB": "UTSA Roadrunners",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4334/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/188116/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "24/12/2026 04:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d6db7132196c"
     }
   ]
 }
