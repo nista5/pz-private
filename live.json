@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:10:36 AM 25-12-2026",
+  "last_update_time": "12:20:37 AM 25-12-2026",
   "total_matches": 99,
-  "live_match": 3,
+  "live_match": 2,
   "upcoming_match": 58,
-  "ended_match": 38,
+  "ended_match": 39,
   "matches": [
     {
       "status": "LIVE",
@@ -100,35 +100,6 @@
       ],
       "isHot": true,
       "id": "evt_a12b037160fd"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Trabzonspor Vs Sebat Spor Kulübü",
-      "eventInfo": {
-        "teamA": "Trabzonspor",
-        "teamB": "Sebat Spor Kulübü",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/485453/image",
-        "eventName": "Türkiye Kupası",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-        "startTime": "24/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "Sportdigital FUSSBALL",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a0d3593775b4"
     },
     {
       "status": "LIVE",
@@ -3190,6 +3161,35 @@
       ],
       "isHot": false,
       "id": "evt_e42d39976986"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Trabzonspor Vs Sebat Spor Kulübü",
+      "eventInfo": {
+        "teamA": "Trabzonspor",
+        "teamB": "Sebat Spor Kulübü",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/485453/image",
+        "eventName": "Türkiye Kupası",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+        "startTime": "24/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "Sportdigital FUSSBALL",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a0d3593775b4"
     }
   ]
 }
