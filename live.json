@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:10:35 PM 24-12-2026",
+  "last_update_time": "07:20:39 PM 24-12-2026",
   "total_matches": 96,
   "live_match": 2,
   "upcoming_match": 59,
@@ -96,19 +96,24 @@
       },
       "streams": [
         {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
+          "drm_key": "dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5"
+        },
+        {
           "channel_name": "TNT SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
         },
         {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd",
-          "drm_key": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24"
-        },
-        {
           "channel_name": "TAPMAD - AQ ",
           "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "referer": "https://tapmad.com/"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd",
+          "drm_key": "0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f"
         },
         {
           "channel_name": "HOTSTAR EN - [IND]",
@@ -139,6 +144,15 @@
           "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?",
           "referer": "https://www.hotstar.com/",
           "drm_key": "4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc"
+        },
+        {
+          "channel_name": "SS SPORTS HINDI - [IND]",
+          "stream_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?",
+          "drm_key": "11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f,a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9"
+        },
+        {
+          "channel_name": "HOTSTAR EN FHD [IND]",
+          "stream_url": "https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_ap.m3u8?a=ns&hdnea=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7"
         },
         {
           "channel_name": "STAR SPORTS FHD",
