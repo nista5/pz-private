@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:50:56 AM 25-12-2026",
+  "last_update_time": "01:00:49 AM 25-12-2026",
   "total_matches": 99,
-  "live_match": 2,
-  "upcoming_match": 58,
+  "live_match": 3,
+  "upcoming_match": 57,
   "ended_match": 39,
   "matches": [
     {
@@ -136,7 +136,7 @@
       "id": "evt_93c3dbcfcf8f"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "Jack Paul Vs Cedric Doumbe",
       "eventInfo": {
