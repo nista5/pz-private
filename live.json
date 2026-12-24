@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:10:35 PM 24-12-2026",
+  "last_update_time": "02:20:38 PM 24-12-2026",
   "total_matches": 93,
-  "live_match": 1,
-  "upcoming_match": 58,
+  "live_match": 2,
+  "upcoming_match": 57,
   "ended_match": 34,
   "matches": [
     {
@@ -47,7 +47,7 @@
       "id": "evt_84fecb2958fe"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Melbourne Renegades Vs Hobart Hurricanes",
       "eventInfo": {
