@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:40:38 AM 24-12-2026",
-  "total_matches": 94,
+  "last_update_time": "11:50:40 AM 24-12-2026",
+  "total_matches": 93,
   "live_match": 3,
-  "upcoming_match": 60,
+  "upcoming_match": 59,
   "ended_match": 31,
   "matches": [
     {
@@ -20,6 +20,11 @@
         "startTime": "24/12/2026 09:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "PlayZTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63379\\/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
         {
           "channel_name": "PlayZ TV Live",
           "stream_url": "http://193.47.62.59/hls/DEDEDEAA.m3u8",
@@ -51,10 +56,14 @@
       },
       "streams": [
         {
+          "channel_name": "PlayZTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63377\\/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.50/hls/POPOPOAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://live-en.aisports.cc/moviebox/5794353377215762240_1_7614829592666588416/playlist.m3u8?sign=da0be2c915e62734e929904033b0a2d2&t=1798084300",
+          "referer": "https://sportslivenow.top/"
         },
         {
           "channel_name": "HD SERVER",
@@ -80,6 +89,16 @@
         "startTime": "24/12/2026 09:30:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "PlayZTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63378\\/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live-en.aisports.cc/moviebox/2912049615698644800_1_2072534524675638528/playlist.m3u8?sign=2bf49dd844416fed40a972e26b8b963f&t=1798084314",
+          "referer": "https://sportslivenow.top/"
+        },
         {
           "channel_name": "PlayZ TV Live",
           "stream_url": "http://193.47.62.55/hls/RRRR.m3u8",
@@ -223,7 +242,7 @@
           "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
         }
       ],
-      "isHot": false,
+      "isHot": true,
       "id": "evt_a12b037160fd"
     },
     {
@@ -336,28 +355,6 @@
       ],
       "isHot": false,
       "id": "evt_a6a7c8e40cc8"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "FATA Cheetas Vs Peshawar Markhors",
-      "eventInfo": {
-        "teamA": "FATA Cheetas",
-        "teamB": "Peshawar Markhors",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187784/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1326866/image",
-        "eventName": "National T20 Silver League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/41201/image/dark",
-        "startTime": "25/12/2026 12:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2e262c51ba13"
     },
     {
       "status": "UPCOMING",
