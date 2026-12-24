@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:50:39 PM 24-12-2026",
+  "last_update_time": "01:01:02 PM 24-12-2026",
   "total_matches": 93,
   "live_match": 1,
   "upcoming_match": 58,
@@ -2371,7 +2371,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live-en.aisports.cc/moviebox/6749116498218307392_1_8141816719766708928/playlist.m3u8?sign=86e6e28b9b4ca4476307afcb8d228657&t=1798072495"
+          "stream_url": "https://edge.candyshop.st/live3/tv401910174/index.m3u8?st=w2excuoSzSAx9y7k25djQQ&e=1798090207",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://xstream.st/livetv.php?stream=tv401910174"
         },
         {
           "channel_name": "HD SERVER",
@@ -2405,7 +2407,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live-en.aisports.cc/moviebox/3866812736701189952_1_255732297264160792/playlist.m3u8?sign=4bc3d0f9f66f0a503da89bf6276b0f61&t=1798072495"
+          "stream_url": "https://candyshop.st/live3/tv401910172/index.m3u8?st=-UgK9pTTWO7WBlcpfV0psQ&e=1798090206",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://xstream.st/livetv.php?stream=tv401910172"
         },
         {
           "channel_name": "HD SERVER",
@@ -2433,7 +2437,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live-en.aisports.cc/moviebox/840393787108216640_1_5572055735514686144/playlist.m3u8?sign=63231331bb62c498b89d2dad89212947&t=1798072494"
+          "stream_url": "https://edge2.candyshop.st/live3/tv401910177/index.m3u8?st=awgJDjvJE9WrnbZrSyIX-g&e=1798092007",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://xstream.st/livetv.php?stream=tv401910177"
         },
         {
           "channel_name": "HD SERVER",
@@ -2461,7 +2467,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live-en.aisports.cc/moviebox/8910844319356145472_1_246039002753687576/playlist.m3u8?sign=7b2c733b02b6bd43345982225f19f27d&t=1798072494"
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-28f682bd6f9740962cee.m3u8?cdn=1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://sportsbite.org"
         },
         {
           "channel_name": "HD SERVER",
@@ -2489,7 +2497,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live-en.aisports.cc/moviebox/7757922814749298496_1_8249727188963156672/playlist.m3u8?sign=4d99fdfaf6d5423e726bf4e0f032d042&t=1798072494"
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-300a08bda3c7ba2c384e.m3u8?cdn=1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://sportsbite.org"
         },
         {
           "channel_name": "HD SERVER",
@@ -2517,7 +2527,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live-en.aisports.cc/moviebox/7181462062445875008_1_3572457500962086936/playlist.m3u8?sign=dfbe7bd0fb4b87d1f5b9beff5c1fc501&t=1798072494"
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-14f83b916575b9ba6604.m3u8?cdn=1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://sportsbite.org"
         },
         {
           "channel_name": "HD SERVER",
@@ -2545,7 +2557,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live-en.aisports.cc/moviebox/263933034804793152_1_5301839757872456384/playlist.m3u8?sign=5350c7c0b56af1b5d24d6737ca8f8a6e&t=1798072494"
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-856446671acb69242e82.m3u8?cdn=1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://sportsbite.org"
         },
         {
           "channel_name": "HD SERVER",
