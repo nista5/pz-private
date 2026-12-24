@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:50:39 AM 24-12-2026",
+  "last_update_time": "07:00:46 AM 24-12-2026",
   "total_matches": 94,
-  "live_match": 10,
-  "upcoming_match": 69,
+  "live_match": 14,
+  "upcoming_match": 65,
   "ended_match": 15,
   "matches": [
     {
@@ -297,7 +297,7 @@
       "id": "evt_39cac672000b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "WWE",
       "event_name": "DYNAMITE Vs DYNAMITE ",
       "eventInfo": {
@@ -339,7 +339,7 @@
       "id": "evt_8cb2196d27a9"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Milwaukee Bucks Vs Minnesota Timberwolves",
       "eventInfo": {
@@ -369,7 +369,7 @@
       "id": "evt_f4af48a933cd"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Memphis Grizzlies Vs Toronto Raptors",
       "eventInfo": {
@@ -410,7 +410,7 @@
       "id": "evt_a99774bab1ef"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "New Orleans Pelicans Vs Oklahoma City Thunder",
       "eventInfo": {
