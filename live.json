@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:20:35 PM 24-12-2026",
+  "last_update_time": "01:30:44 PM 24-12-2026",
   "total_matches": 93,
   "live_match": 1,
   "upcoming_match": 58,
@@ -34,7 +34,7 @@
         },
         {
           "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251686_english_hls_e31599890766587_1ta-di_h264/index.m3u8",
           "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
           "referer": "https://fancode.com/"
         }
