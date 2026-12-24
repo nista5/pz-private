@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:50:35 AM 24-12-2026",
+  "last_update_time": "06:00:52 AM 24-12-2026",
   "total_matches": 94,
-  "live_match": 1,
-  "upcoming_match": 78,
+  "live_match": 4,
+  "upcoming_match": 75,
   "ended_match": 15,
   "matches": [
     {
@@ -29,7 +29,7 @@
       "id": "evt_d6db7132196c"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Orlando Magic Vs Charlotte Hornets",
       "eventInfo": {
@@ -59,7 +59,7 @@
       "id": "evt_3a64e35abbba"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Washington Wizards Vs Cleveland Cavaliers",
       "eventInfo": {
@@ -95,7 +95,7 @@
       "id": "evt_5fed3bc474ac"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Atlanta Hawks Vs Detroit Pistons",
       "eventInfo": {
