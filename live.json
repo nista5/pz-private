@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:31:07 PM 24-12-2026",
+  "last_update_time": "09:40:41 PM 24-12-2026",
   "total_matches": 96,
-  "live_match": 3,
-  "upcoming_match": 57,
+  "live_match": 4,
+  "upcoming_match": 56,
   "ended_match": 36,
   "matches": [
     {
@@ -180,7 +180,7 @@
       "id": "evt_aa5a8ec3db90"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Sharjah Vs Al-Ain",
       "eventInfo": {
@@ -218,7 +218,12 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "Sportdigital FUSSBALL",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
