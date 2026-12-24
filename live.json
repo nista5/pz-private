@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:50:46 PM 24-12-2026",
+  "last_update_time": "10:00:56 PM 24-12-2026",
   "total_matches": 96,
-  "live_match": 4,
-  "upcoming_match": 56,
+  "live_match": 5,
+  "upcoming_match": 55,
   "ended_match": 36,
   "matches": [
     {
@@ -204,7 +204,7 @@
       "id": "evt_e42d39976986"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Trabzonspor Vs Sebat Spor Kulübü",
       "eventInfo": {
@@ -269,9 +269,31 @@
       },
       "streams": [
         {
-          "channel_name": "SKY SPORTS NZ - AQ ",
-          "stream_url": "https://skygo-playz-links.vercel.app/skynz7.mpd",
-          "drm_key": "df2d9b6fca9b4f3697bda9614398b991:d10a74b6649741bf8e2687c03f955c90"
+          "channel_name": "DAZN AQ ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zmepnd4czt/out/v1/2455e72e9cc742eea0288afee0621677/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "drm_key": "134ffafa95c01e892acb9f3375add7b0:b3376385597b8b5e1b194aed8c8899d7"
+        },
+        {
+          "channel_name": "DAZN PPV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/LLLL.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
