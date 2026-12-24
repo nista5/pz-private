@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:50:59 PM 24-12-2026",
-  "total_matches": 96,
+  "last_update_time": "11:00:51 PM 24-12-2026",
+  "total_matches": 99,
   "live_match": 3,
-  "upcoming_match": 56,
+  "upcoming_match": 59,
   "ended_match": 37,
   "matches": [
     {
@@ -180,7 +180,9 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.41/hls/MMMM.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -273,7 +275,25 @@
           "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
         },
         {
-          "channel_name": "Sky Top Event- AQ",
+          "channel_name": "TSN 3 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "TSN 4 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "TSN 5 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "SKY TOP EVENT",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
@@ -287,6 +307,72 @@
       ],
       "isHot": false,
       "id": "evt_a6a7c8e40cc8"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Mohammedan SC Vs Chattogram City FC",
+      "eventInfo": {
+        "teamA": "Mohammedan SC",
+        "teamB": "Chattogram City FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/233643/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1150986/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "25/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_48b83c03b311"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "PWD SC Vs Bashundhara Kings",
+      "eventInfo": {
+        "teamA": "PWD SC",
+        "teamB": "Bashundhara Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/509474/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/264278/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "25/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f54340a591d5"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Dhaka Wanderers Club Vs Bangladesh Police FC",
+      "eventInfo": {
+        "teamA": "Dhaka Wanderers Club",
+        "teamB": "Bangladesh Police FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/375011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/241598/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "25/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b54294c38f4c"
     },
     {
       "status": "UPCOMING",
