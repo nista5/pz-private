@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:30:44 AM 24-12-2026",
+  "last_update_time": "11:40:38 AM 24-12-2026",
   "total_matches": 94,
-  "live_match": 4,
-  "upcoming_match": 59,
+  "live_match": 3,
+  "upcoming_match": 60,
   "ended_match": 31,
   "matches": [
     {
@@ -97,7 +97,7 @@
       "id": "evt_71972e74873d"
     },
     {
-      "status": "LIVE",
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "D3 Trophy T20 Vs D3 Trophy T20",
       "eventInfo": {
@@ -107,7 +107,7 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "eventName": "D3 Trophy T20 2026",
         "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-        "startTime": "24/12/2026 11:00:00 AM"
+        "startTime": "24/12/2026 12:30:00 PM"
       },
       "streams": [
         {
@@ -130,7 +130,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_35abd2af3c67"
+      "id": "evt_84fecb2958fe"
     },
     {
       "status": "UPCOMING",
