@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:40:39 PM 24-12-2026",
+  "last_update_time": "06:50:36 PM 24-12-2026",
   "total_matches": 96,
-  "live_match": 1,
-  "upcoming_match": 60,
+  "live_match": 2,
+  "upcoming_match": 59,
   "ended_match": 35,
   "matches": [
     {
@@ -43,7 +43,7 @@
       "id": "evt_be57a87eb066"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Nasr Dubai Vs Khor Fakkan",
       "eventInfo": {
@@ -57,8 +57,25 @@
       },
       "streams": [
         {
+          "channel_name": "FHD STREAM",
+          "stream_url": "https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8",
+          "referer": "https://live.chuoichien.tv/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel21.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false"
+        },
+        {
           "channel_name": "PlayZ TV Live",
           "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/YYYYAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -86,29 +103,6 @@
       ],
       "isHot": true,
       "id": "evt_a12b037160fd"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Boxing",
-      "event_name": "Jack Paul Vs Cedric Doumbe",
-      "eventInfo": {
-        "teamA": "Jack Paul",
-        "teamB": "Cedric Doumbe",
-        "teamAFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-        "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-        "eventName": "MVP",
-        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
-        "startTime": "24/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY SPORTS NZ - AQ ",
-          "stream_url": "https://skygo-playz-links.vercel.app/skynz7.mpd",
-          "drm_key": "df2d9b6fca9b4f3697bda9614398b991:d10a74b6649741bf8e2687c03f955c90"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_472faa0643f2"
     },
     {
       "status": "UPCOMING",
@@ -201,6 +195,29 @@
       ],
       "isHot": false,
       "id": "evt_93c3dbcfcf8f"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Boxing",
+      "event_name": "Jack Paul Vs Cedric Doumbe",
+      "eventInfo": {
+        "teamA": "Jack Paul",
+        "teamB": "Cedric Doumbe",
+        "teamAFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+        "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+        "eventName": "MVP",
+        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
+        "startTime": "25/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SKY SPORTS NZ - AQ ",
+          "stream_url": "https://skygo-playz-links.vercel.app/skynz7.mpd",
+          "drm_key": "df2d9b6fca9b4f3697bda9614398b991:d10a74b6649741bf8e2687c03f955c90"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2cf04353a95f"
     },
     {
       "status": "UPCOMING",
