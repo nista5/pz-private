@@ -1,13 +1,13 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:20:31 PM 25-12-2026",
+  "last_update_time": "02:30:39 PM 25-12-2026",
   "total_matches": 88,
-  "live_match": 0,
-  "upcoming_match": 72,
+  "live_match": 3,
+  "upcoming_match": 69,
   "ended_match": 16,
   "matches": [
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Mohammedan SC Vs Chattogram City FC",
       "eventInfo": {
@@ -29,7 +29,7 @@
       "id": "evt_48b83c03b311"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "PWD SC Vs Bashundhara Kings",
       "eventInfo": {
@@ -51,7 +51,7 @@
       "id": "evt_f54340a591d5"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Dhaka Wanderers Club Vs Bangladesh Police FC",
       "eventInfo": {
