@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:00:49 AM 26-12-2026",
+  "last_update_time": "03:10:41 AM 26-12-2026",
   "total_matches": 81,
   "live_match": 2,
   "upcoming_match": 64,
@@ -326,9 +326,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=75cdb805293bdef50e997b8ce9f5bc42f03033ce-5a-1798275609-1798221609",
+          "stream_url": "https://9.ftlly.com:443/disney5/mono.m3u8?token=1a69556056d5c4148b8a25e5f6773537c7236405-47-1798249510-1798231510",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba4"
+          "referer": "https://tvf90.com/1.php?stream=disney5"
         },
         {
           "channel_name": "HD SERVER",
