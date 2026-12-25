@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:50:35 PM 25-12-2026",
+  "last_update_time": "12:00:46 AM 26-12-2026",
   "total_matches": 81,
-  "live_match": 1,
-  "upcoming_match": 63,
+  "live_match": 2,
+  "upcoming_match": 62,
   "ended_match": 17,
   "matches": [
     {
@@ -85,7 +85,7 @@
       "id": "evt_f615d826f1a5"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Chicago Bears Vs Green Bay Packers",
       "eventInfo": {
