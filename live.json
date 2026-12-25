@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:10:46 PM 25-12-2026",
+  "last_update_time": "11:20:51 PM 25-12-2026",
   "total_matches": 88,
-  "live_match": 5,
+  "live_match": 3,
   "upcoming_match": 62,
-  "ended_match": 21,
+  "ended_match": 23,
   "matches": [
     {
       "status": "LIVE",
@@ -41,70 +41,6 @@
       ],
       "isHot": false,
       "id": "evt_2d3a7ef2297f"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al Ittifaq Vs A'ali",
-      "eventInfo": {
-        "teamA": "Al Ittifaq",
-        "teamB": "A'ali",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213603/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/448068/image",
-        "eventName": "Bahraini Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
-        "startTime": "25/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BAHRAIN SPORTS",
-          "stream_url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/NJNJNJ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a2ae2aa36161"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Manama Vs Al Najma",
-      "eventInfo": {
-        "teamA": "Manama",
-        "teamB": "Al Najma",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/45478/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/45475/image",
-        "eventName": "Bahraini Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
-        "startTime": "25/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel13.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/NJNJNJA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a46b211956a4"
     },
     {
       "status": "LIVE",
@@ -2850,6 +2786,70 @@
       ],
       "isHot": false,
       "id": "evt_596925e523d4"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Al Ittifaq Vs A'ali",
+      "eventInfo": {
+        "teamA": "Al Ittifaq",
+        "teamB": "A'ali",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213603/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/448068/image",
+        "eventName": "Bahraini Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
+        "startTime": "25/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BAHRAIN SPORTS",
+          "stream_url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/NJNJNJ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a2ae2aa36161"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Manama Vs Al Najma",
+      "eventInfo": {
+        "teamA": "Manama",
+        "teamB": "Al Najma",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/45478/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/45475/image",
+        "eventName": "Bahraini Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
+        "startTime": "25/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel13.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/NJNJNJA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a46b211956a4"
     }
   ]
 }
