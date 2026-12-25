@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:50:34 PM 25-12-2026",
+  "last_update_time": "09:00:50 PM 25-12-2026",
   "total_matches": 88,
-  "live_match": 3,
-  "upcoming_match": 66,
+  "live_match": 5,
+  "upcoming_match": 64,
   "ended_match": 19,
   "matches": [
     {
@@ -118,7 +118,7 @@
       "id": "evt_596925e523d4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al Ittifaq Vs A'ali",
       "eventInfo": {
@@ -148,7 +148,7 @@
       "id": "evt_a2ae2aa36161"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Manama Vs Al Najma",
       "eventInfo": {
