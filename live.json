@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:00:44 AM 25-12-2026",
-  "total_matches": 80,
+  "last_update_time": "11:10:34 AM 25-12-2026",
+  "total_matches": 86,
   "live_match": 0,
-  "upcoming_match": 64,
+  "upcoming_match": 70,
   "ended_match": 16,
   "matches": [
     {
@@ -110,6 +110,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Jazira Vs Al-Dhafra",
+      "eventInfo": {
+        "teamA": "Al-Jazira",
+        "teamB": "Al-Dhafra",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/8090/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/81305/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "25/12/2026 06:50:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_53e77d174bb5"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Mixed Martial Arts",
       "event_name": "ONE  Vs ONE",
       "eventInfo": {
@@ -141,6 +163,28 @@
       ],
       "isHot": false,
       "id": "evt_596925e523d4"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Shabab Al-Ahli Dubai Vs Al-Wahda FC",
+      "eventInfo": {
+        "teamA": "Shabab Al-Ahli Dubai",
+        "teamB": "Al-Wahda FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/264111/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/264115/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "25/12/2026 09:35:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_10ccc3389b4c"
     },
     {
       "status": "UPCOMING",
@@ -498,6 +542,94 @@
       ],
       "isHot": false,
       "id": "evt_3d575a806c95"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Rahmatganj MFS Vs Fortis FC",
+      "eventInfo": {
+        "teamA": "Rahmatganj MFS",
+        "teamB": "Fortis FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/230294/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/375005/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "26/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f8c9b78b2c88"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Fakirerpool Young Men's Club Vs Brothers Union",
+      "eventInfo": {
+        "teamA": "Fakirerpool Young Men's Club",
+        "teamB": "Brothers Union",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/238724/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/254080/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "26/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1c392c64c805"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "City Club Dhaka Vs Abahani Limited Dhaka",
+      "eventInfo": {
+        "teamA": "City Club Dhaka",
+        "teamB": "Abahani Limited Dhaka",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1079783/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/246836/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "26/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c213462bba37"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Western Sydney Wanderers Vs Newcastle Jets",
+      "eventInfo": {
+        "teamA": "Western Sydney Wanderers",
+        "teamB": "Newcastle Jets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/72926/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2934/image",
+        "eventName": "A-League Men",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "26/12/2026 02:40:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_dfab06934ab1"
     },
     {
       "status": "UPCOMING",
