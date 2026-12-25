@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:50:34 AM 26-12-2026",
+  "last_update_time": "04:00:44 AM 26-12-2026",
   "total_matches": 80,
-  "live_match": 2,
-  "upcoming_match": 63,
+  "live_match": 3,
+  "upcoming_match": 62,
   "ended_match": 15,
   "matches": [
     {
@@ -137,7 +137,7 @@
       "id": "evt_402b8c3576a2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Los Angeles Lakers Vs Philadelphia 76ers",
       "eventInfo": {
