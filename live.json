@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:20:36 AM 26-12-2026",
+  "last_update_time": "05:30:45 AM 26-12-2026",
   "total_matches": 80,
-  "live_match": 2,
-  "upcoming_match": 62,
+  "live_match": 3,
+  "upcoming_match": 61,
   "ended_match": 16,
   "matches": [
     {
@@ -131,7 +131,7 @@
       "id": "evt_b05cfd2220e3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Australia Vs New Zealand",
       "eventInfo": {
