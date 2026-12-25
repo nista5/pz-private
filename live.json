@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:30:44 PM 25-12-2026",
+  "last_update_time": "09:40:31 PM 25-12-2026",
   "total_matches": 88,
-  "live_match": 4,
-  "upcoming_match": 64,
+  "live_match": 5,
+  "upcoming_match": 63,
   "ended_match": 20,
   "matches": [
     {
@@ -91,6 +91,10 @@
       },
       "streams": [
         {
+          "channel_name": "BAHRAIN SPORTS",
+          "stream_url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
+        },
+        {
           "channel_name": "HD SERVER",
           "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
           "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
@@ -137,7 +141,7 @@
       "id": "evt_a46b211956a4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Shabab Al-Ahli Dubai Vs Al-Wahda FC",
       "eventInfo": {
@@ -151,7 +155,13 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.41/hls/JUJUJUA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
