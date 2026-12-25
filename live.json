@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:41:31 PM 25-12-2026",
+  "last_update_time": "06:50:38 PM 25-12-2026",
   "total_matches": 88,
-  "live_match": 1,
-  "upcoming_match": 68,
+  "live_match": 2,
+  "upcoming_match": 67,
   "ended_match": 19,
   "matches": [
     {
@@ -43,7 +43,7 @@
       "id": "evt_2d3a7ef2297f"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Jazira Vs Al-Dhafra",
       "eventInfo": {
