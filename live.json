@@ -1,95 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:40:37 PM 25-12-2026",
+  "last_update_time": "04:50:32 PM 25-12-2026",
   "total_matches": 88,
-  "live_match": 3,
+  "live_match": 0,
   "upcoming_match": 69,
-  "ended_match": 16,
+  "ended_match": 19,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Mohammedan SC Vs Chattogram City FC",
-      "eventInfo": {
-        "teamA": "Mohammedan SC",
-        "teamB": "Chattogram City FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/233643/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1150986/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "25/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=7d7a6cd048245b413e2fd0e7240e42ba&wsABSTime=1798229157",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_48b83c03b311"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "PWD SC Vs Bashundhara Kings",
-      "eventInfo": {
-        "teamA": "PWD SC",
-        "teamB": "Bashundhara Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/509474/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/264278/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "25/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f54340a591d5"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Dhaka Wanderers Club Vs Bangladesh Police FC",
-      "eventInfo": {
-        "teamA": "Dhaka Wanderers Club",
-        "teamB": "Bangladesh Police FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/375011/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/241598/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "25/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=fd63949be818c4477209be43412744b1&wsABSTime=1798229046",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b54294c38f4c"
-    },
     {
       "status": "UPCOMING",
       "Category": "Cricket",
@@ -142,7 +58,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.41/hls/JUJUJUA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -198,7 +116,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.41/hls/NJNJNJ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -220,7 +140,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.41/hls/NJNJNJA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -242,7 +164,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.41/hls/JUJUJUA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -264,9 +188,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=ee27c0963294ce19268ed9729fd685d8c09998e0-86-1798162211-1798108211",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream04.xyz/libre/live1.php?stream=nba7"
+          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -310,9 +234,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=b84c51756521e7e000e9bd248e595a2babd47453-c8-1798162209-1798108209",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream04.xyz/libre/live1.php?stream=nba5"
+          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -356,9 +280,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba13/index.m3u8?token=bd1eca7266698cb3e236530dd6954b8d3cffa543-1d-1798162216-1798108216",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream04.xyz/libre/live1.php?stream=nba13"
+          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -2721,6 +2645,90 @@
       ],
       "isHot": false,
       "id": "evt_2cf04353a95f"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Mohammedan SC Vs Chattogram City FC",
+      "eventInfo": {
+        "teamA": "Mohammedan SC",
+        "teamB": "Chattogram City FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/233643/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1150986/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "25/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=7d7a6cd048245b413e2fd0e7240e42ba&wsABSTime=1798229157",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_48b83c03b311"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "PWD SC Vs Bashundhara Kings",
+      "eventInfo": {
+        "teamA": "PWD SC",
+        "teamB": "Bashundhara Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/509474/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/264278/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "25/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f54340a591d5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Dhaka Wanderers Club Vs Bangladesh Police FC",
+      "eventInfo": {
+        "teamA": "Dhaka Wanderers Club",
+        "teamB": "Bangladesh Police FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/375011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/241598/image",
+        "eventName": "Bangladesh Football League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
+        "startTime": "25/12/2026 02:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=fd63949be818c4477209be43412744b1&wsABSTime=1798229046",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b54294c38f4c"
     }
   ]
 }
