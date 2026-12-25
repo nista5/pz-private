@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:20:36 PM 25-12-2026",
+  "last_update_time": "07:30:42 PM 25-12-2026",
   "total_matches": 88,
-  "live_match": 2,
-  "upcoming_match": 67,
+  "live_match": 3,
+  "upcoming_match": 66,
   "ended_match": 19,
   "matches": [
     {
@@ -84,7 +84,7 @@
       "id": "evt_53e77d174bb5"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Mixed Martial Arts",
       "event_name": "ONE  Vs ONE",
       "eventInfo": {
