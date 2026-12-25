@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:50:34 PM 25-12-2026",
+  "last_update_time": "03:00:43 PM 25-12-2026",
   "total_matches": 88,
   "live_match": 3,
   "upcoming_match": 69,
@@ -21,8 +21,14 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=7d7a6cd048245b413e2fd0e7240e42ba&wsABSTime=1798229157",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
@@ -43,8 +49,14 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
@@ -65,8 +77,14 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=fd63949be818c4477209be43412744b1&wsABSTime=1798229046",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
