@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:40:35 PM 25-12-2026",
-  "total_matches": 87,
+  "last_update_time": "11:50:35 PM 25-12-2026",
+  "total_matches": 81,
   "live_match": 1,
   "upcoming_match": 63,
-  "ended_match": 23,
+  "ended_match": 17,
   "matches": [
     {
       "status": "LIVE",
@@ -111,9 +111,9 @@
           "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
         },
         {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63394/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63394/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
         },
         {
           "channel_name": "SERVER 2 HD",
@@ -129,6 +129,11 @@
           "channel_name": "SERVER 4 HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/63397/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "PlayZTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63394\\/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
         }
       ],
       "isHot": false,
@@ -360,8 +365,39 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "FOX STATION - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834"
+        },
+        {
+          "channel_name": "TSN 3 SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "TSN 4 SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "FOX DEPORTES - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+        },
+        {
+          "channel_name": "SporTV BR - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b"
         }
       ],
       "isHot": false,
@@ -2607,131 +2643,6 @@
     },
     {
       "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Mohammedan SC Vs Chattogram City FC",
-      "eventInfo": {
-        "teamA": "Mohammedan SC",
-        "teamB": "Chattogram City FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/233643/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1150986/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "25/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=7d7a6cd048245b413e2fd0e7240e42ba&wsABSTime=1798229157",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_48b83c03b311"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "PWD SC Vs Bashundhara Kings",
-      "eventInfo": {
-        "teamA": "PWD SC",
-        "teamB": "Bashundhara Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/509474/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/264278/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "25/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f54340a591d5"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Dhaka Wanderers Club Vs Bangladesh Police FC",
-      "eventInfo": {
-        "teamA": "Dhaka Wanderers Club",
-        "teamB": "Bangladesh Police FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/375011/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/241598/image",
-        "eventName": "Bangladesh Football League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark",
-        "startTime": "25/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=fd63949be818c4477209be43412744b1&wsABSTime=1798229046",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b54294c38f4c"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Al-Jazira Vs Al-Dhafra",
-      "eventInfo": {
-        "teamA": "Al-Jazira",
-        "teamB": "Al-Dhafra",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/8090/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/81305/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "25/12/2026 06:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel14.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/JUJUJUA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "FHD STREAM",
-          "stream_url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8",
-          "referer": "https://live.chuoichien.tv/"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/289650.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_53e77d174bb5"
-    },
-    {
-      "status": "ENDED",
       "Category": "Mixed Martial Arts",
       "event_name": "ONE  Vs ONE",
       "eventInfo": {
@@ -2763,70 +2674,6 @@
       ],
       "isHot": false,
       "id": "evt_596925e523d4"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Al Ittifaq Vs A'ali",
-      "eventInfo": {
-        "teamA": "Al Ittifaq",
-        "teamB": "A'ali",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213603/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/448068/image",
-        "eventName": "Bahraini Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
-        "startTime": "25/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BAHRAIN SPORTS",
-          "stream_url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/NJNJNJ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a2ae2aa36161"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Manama Vs Al Najma",
-      "eventInfo": {
-        "teamA": "Manama",
-        "teamB": "Al Najma",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/45478/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/45475/image",
-        "eventName": "Bahraini Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
-        "startTime": "25/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel13.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/NJNJNJA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a46b211956a4"
     }
   ]
 }
