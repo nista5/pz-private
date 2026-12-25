@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:00:49 AM 26-12-2026",
+  "last_update_time": "05:10:33 AM 26-12-2026",
   "total_matches": 80,
   "live_match": 2,
   "upcoming_match": 62,
@@ -243,9 +243,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://9.ftlly.com:443/disney5/mono.m3u8?token=1a69556056d5c4148b8a25e5f6773537c7236405-47-1798249510-1798231510",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://tvf90.com/1.php?stream=disney5"
+          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -326,9 +326,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=ac1aaca3df16918ce2c46c10e49292a1473c0d97-7b-1798275610-1798221610",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba5"
+          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -1482,7 +1482,9 @@
         },
         {
           "channel_name": "SD STREAM BK",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.41/hls/FRFRFR.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
