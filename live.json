@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:00:48 PM 26-12-2026",
-  "total_matches": 79,
+  "last_update_time": "10:10:48 PM 26-12-2026",
+  "total_matches": 84,
   "live_match": 18,
-  "upcoming_match": 37,
+  "upcoming_match": 42,
   "ended_match": 24,
   "matches": [
     {
@@ -700,10 +700,40 @@
           "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd",
           "referer": "https://www.hotstar.com/",
           "drm_key": "f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb"
+        },
+        {
+          "channel_name": "HOTSTAR HIN - IN",
+          "stream_url": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384961~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=SatED4h4fCm5yikVzUz7Ih-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=d94d2de84ea6886e72833fbdd34cbcd66e3aeb68fcb71cb2910051a106cc9050"
+        },
+        {
+          "channel_name": "HOTSTAR ENG - IN",
+          "stream_url": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384893~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=7kRmOrhnKFI3xMJ7ld28zH-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=11cfeb0722398df1491e4b5a771c8705f46194722beafabe10212a14a1aacb49"
         }
       ],
       "isHot": false,
       "id": "evt_bb73771c8a26"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Northwestern Wildcats Vs Virginia Cavaliers",
+      "eventInfo": {
+        "teamA": "Northwestern Wildcats",
+        "teamB": "Virginia Cavaliers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4366/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/61356/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "26/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_de61f5d9e15d"
     },
     {
       "status": "UPCOMING",
@@ -779,6 +809,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Pittsburgh Panthers Vs James Madison Dukes",
+      "eventInfo": {
+        "teamA": "Pittsburgh Panthers",
+        "teamB": "James Madison Dukes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47362/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/296503/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "27/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f7339f2bdd47"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Newcastle United Vs Manchester City",
       "eventInfo": {
@@ -804,6 +856,52 @@
       ],
       "isHot": false,
       "id": "evt_225a1b965ee8"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "North Carolina Tar Heels Vs Illinois Fighting Illini",
+      "eventInfo": {
+        "teamA": "North Carolina Tar Heels",
+        "teamB": "Illinois Fighting Illini",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4307/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4293/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "27/12/2026 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e485fb95b00c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Indianapolis Colts Vs Cincinnati Bengals",
+      "eventInfo": {
+        "teamA": "Indianapolis Colts",
+        "teamB": "Cincinnati Bengals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4421/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "27/12/2026 03:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=0623a0301986d4ea8d672ff16a64872c379bbf79-c3-1798338613-1798284613",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=espn2"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_922ea86f58e0"
     },
     {
       "status": "UPCOMING",
@@ -988,6 +1086,30 @@
       ],
       "isHot": false,
       "id": "evt_cc8434f2b478"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Minnesota Vikings Vs Washington Commanders",
+      "eventInfo": {
+        "teamA": "Minnesota Vikings",
+        "teamB": "Washington Commanders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "27/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=d592d5648342561d5042c43f6e518842f2368ef6-49-1798338615-1798284615",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=espn2"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7aa7a530ca91"
     },
     {
       "status": "UPCOMING",
