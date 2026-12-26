@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:00:42 PM 26-12-2026",
+  "last_update_time": "08:10:34 PM 26-12-2026",
   "total_matches": 84,
   "live_match": 5,
   "upcoming_match": 54,
@@ -495,7 +495,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=754d3d3a742db910a50f595f2f16daa8d488c797-6e-1798302620-1798248620",
+          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=a08c9e50a0015bb2de558a1bf2d3a8cce16f7873-f2-1798338621-1798284621",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=disney3"
         }
@@ -519,7 +519,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=d7ab4ac79c5e7a9a941467efb8b942e252a22ae3-d9-1798302622-1798248622",
+          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=ddcd23daf3cf15e0d8729d4f65d9bcec3d4ab21b-32-1798338624-1798284624",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=disney4"
         }
@@ -543,7 +543,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney6/index.m3u8?token=b12e97e920dfd9d7377ca57626ec46054a5f39c9-03-1798302624-1798248624",
+          "stream_url": "https://khala.futvivosk.com/global/disney6/index.m3u8?token=283879d15341a35ec43415202ccdf8d67659ce97-ae-1798338626-1798284626",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=disney6"
         }
@@ -567,7 +567,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney5/index.m3u8?token=cc04458a6cb97e7861041b89f719858dff090407-94-1798302623-1798248623",
+          "stream_url": "https://khala.futvivosk.com/global/disney5/index.m3u8?token=5a054f9165328f7d084e6b7fe6c1fd74e0c07ee4-1d-1798338625-1798284625",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=disney5"
         }
@@ -681,7 +681,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney8/index.m3u8?token=9da139327409fd4dfb9e9b207b976dbbba51cbd5-7e-1798302625-1798248625",
+          "stream_url": "https://khala.futvivosk.com/global/disney8/index.m3u8?token=04043b76acc4467588714abdc43e12183870f38a-c2-1798338627-1798284627",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=disney8"
         }
@@ -749,7 +749,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney9/index.m3u8?token=8223994d5c183a5ce4e367035df05d749bd03e9c-17-1798302629-1798248629",
+          "stream_url": "https://khala.futvivosk.com/global/disney9/index.m3u8?token=5c6d7eb079d591edfb91c6f2fdcb2b50b4ecff7e-b2-1798338631-1798284631",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=disney9"
         }
@@ -1067,7 +1067,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=96813570f967e26cd149a22c9ca113a7f6c81425-2d-1798302608-1798248608",
+          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=71da734ec6840882af5b8ad6243fc4260820aa1b-e6-1798338608-1798284608",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba3"
         }
@@ -2569,9 +2569,7 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-47bf9aaf0e9fd3ae271e.m3u8?cdn=1",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         },
         {
           "channel_name": "HD SERVER",
