@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:50:35 PM 26-12-2026",
-  "total_matches": 80,
-  "live_match": 17,
-  "upcoming_match": 38,
-  "ended_match": 25,
+  "last_update_time": "10:00:48 PM 26-12-2026",
+  "total_matches": 79,
+  "live_match": 18,
+  "upcoming_match": 37,
+  "ended_match": 24,
   "matches": [
     {
       "status": "LIVE",
@@ -664,7 +664,7 @@
       "id": "evt_c7ac7b448f42"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "South Africa Women Vs India Women",
       "eventInfo": {
@@ -678,8 +678,28 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
+          "drm_key": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630"
+        },
+        {
+          "channel_name": "SKY CRICKET AQ ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
+          "drm_key": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630"
+        },
+        {
+          "channel_name": "A SPORTS - AQ",
+          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
+        },
+        {
+          "channel_name": "HOTSTAR -IN",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd",
+          "referer": "https://www.hotstar.com/",
+          "drm_key": "f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb"
         }
       ],
       "isHot": false,
@@ -1095,9 +1115,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=71da734ec6840882af5b8ad6243fc4260820aa1b-e6-1798338608-1798284608",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba3"
+          "stream_url": "http://193.47.62.41/hls/KFFFAAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -2214,48 +2234,6 @@
       ],
       "isHot": false,
       "id": "evt_e516e9e26e43"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "South Africa Women Vs India Women",
-      "eventInfo": {
-        "teamA": "South Africa Women",
-        "teamB": "India Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-        "eventName": "ICC Women's Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",
-        "startTime": "22/12/2026 06:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
-          "drm_key": "445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5"
-        },
-        {
-          "channel_name": "SKY CRICKET AQ ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
-          "drm_key": "445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5"
-        },
-        {
-          "channel_name": "A SPORTS - AQ",
-          "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
-        },
-        {
-          "channel_name": "HOTSTAR -IN",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_af37d38c0ae0"
     },
     {
       "status": "ENDED",
