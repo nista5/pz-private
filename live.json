@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:10:34 AM 26-12-2026",
+  "last_update_time": "07:20:33 AM 26-12-2026",
   "total_matches": 80,
-  "live_match": 3,
-  "upcoming_match": 59,
+  "live_match": 4,
+  "upcoming_match": 58,
   "ended_match": 18,
   "matches": [
     {
@@ -134,7 +134,7 @@
       "id": "evt_e7679ff6cff4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Seattle Seahawks Vs Los Angeles Rams",
       "eventInfo": {
