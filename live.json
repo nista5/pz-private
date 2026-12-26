@@ -1,8 +1,8 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:30:43 PM 26-12-2026",
-  "total_matches": 86,
-  "live_match": 9,
+  "last_update_time": "04:40:35 PM 26-12-2026",
+  "total_matches": 85,
+  "live_match": 8,
   "upcoming_match": 55,
   "ended_match": 22,
   "matches": [
@@ -151,29 +151,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Hong Kong Eastern Long Lions Vs Taoyuan Pilots",
-      "eventInfo": {
-        "teamA": "Hong Kong Eastern Long Lions",
-        "teamB": "Taoyuan Pilots",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/411504/image",
-        "eventName": "East Asia Super League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
-        "startTime": "26/12/2026 02:10:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BEIN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "drm_key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_365537c8bf28"
-    },
-    {
-      "status": "LIVE",
       "Category": "Football",
       "event_name": "Rahmatganj MFS Vs Fortis FC",
       "eventInfo": {
@@ -300,8 +277,8 @@
       "streams": [
         {
           "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
-          "drm_key": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c"
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd",
+          "drm_key": "c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305"
         },
         {
           "channel_name": "FANCODE - AQ",
@@ -320,8 +297,8 @@
         },
         {
           "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
-          "drm_key": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd",
+          "drm_key": "c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305"
         },
         {
           "channel_name": "TAPMAD - AQ",
