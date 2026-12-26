@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:20:34 PM 26-12-2026",
-  "total_matches": 85,
+  "last_update_time": "05:30:40 PM 26-12-2026",
+  "total_matches": 86,
   "live_match": 2,
-  "upcoming_match": 59,
+  "upcoming_match": 60,
   "ended_match": 24,
   "matches": [
     {
@@ -675,6 +675,28 @@
       ],
       "isHot": false,
       "id": "evt_b446a4e5a600"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Peterborough United Vs Wycombe Wanderers",
+      "eventInfo": {
+        "teamA": "Peterborough United",
+        "teamB": "Wycombe Wanderers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/54/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/62/image",
+        "eventName": "League One",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+        "startTime": "26/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2033f5bc8c40"
     },
     {
       "status": "UPCOMING",
