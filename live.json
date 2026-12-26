@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:20:33 PM 26-12-2026",
+  "last_update_time": "09:30:46 PM 26-12-2026",
   "total_matches": 80,
   "live_match": 17,
   "upcoming_match": 38,
@@ -477,12 +477,6 @@
           "channel_name": "FUBO SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeqazcoofp/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
           "drm_key": "3d43caebbcf1955df3349a72ff957212:19633621b98109c42cdcf82f56ef3b25"
-        },
-        {
-          "channel_name": "SKY SPORT DE",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
         },
         {
           "channel_name": "PlayZTV Live",
