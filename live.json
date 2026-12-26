@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:00:48 AM 27-12-2026",
+  "last_update_time": "12:10:48 AM 27-12-2026",
   "total_matches": 93,
   "live_match": 7,
   "upcoming_match": 62,
@@ -300,6 +300,12 @@
           "channel_name": "SERVER 2 HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/63426/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=f389c3593451a259f865e550ccadca07&wsABSTime=1798347659",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel47/off-tvc?is_off_add=false"
         },
         {
           "channel_name": "LOW QUALITY",
