@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:50:33 AM 27-12-2026",
+  "last_update_time": "05:00:53 AM 27-12-2026",
   "total_matches": 84,
-  "live_match": 5,
-  "upcoming_match": 50,
+  "live_match": 7,
+  "upcoming_match": 48,
   "ended_match": 29,
   "matches": [
     {
@@ -198,7 +198,7 @@
       "id": "evt_9b7e192cf286"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Brooklyn Nets Vs New Orleans Pelicans",
       "eventInfo": {
@@ -228,7 +228,7 @@
       "id": "evt_c8244199b3d7"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Florida Panthers Vs Tampa Bay Lightning",
       "eventInfo": {
