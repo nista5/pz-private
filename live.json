@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:50:30 AM 27-12-2026",
+  "last_update_time": "01:00:59 AM 27-12-2026",
   "total_matches": 93,
-  "live_match": 7,
-  "upcoming_match": 62,
+  "live_match": 8,
+  "upcoming_match": 61,
   "ended_match": 24,
   "matches": [
     {
@@ -318,7 +318,7 @@
       "id": "evt_5b8b1b3d3199"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Pittsburgh Panthers Vs James Madison Dukes",
       "eventInfo": {
