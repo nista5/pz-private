@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:50:36 AM 26-12-2026",
+  "last_update_time": "09:00:48 AM 26-12-2026",
   "total_matches": 80,
   "live_match": 4,
   "upcoming_match": 58,
@@ -85,11 +85,6 @@
         "startTime": "26/12/2026 07:00:00 AM"
       },
       "streams": [
-        {
-          "channel_name": "USA AQ ",
-          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=usahd.mpd",
-          "drm_key": "2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635"
-        },
         {
           "channel_name": "WWE LIVE FHD",
           "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8"
