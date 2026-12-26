@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:20:33 PM 26-12-2026",
+  "last_update_time": "11:30:40 PM 26-12-2026",
   "total_matches": 93,
-  "live_match": 2,
-  "upcoming_match": 67,
+  "live_match": 5,
+  "upcoming_match": 64,
   "ended_match": 24,
   "matches": [
     {
@@ -78,7 +78,7 @@
       "id": "evt_de61f5d9e15d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Hull City Vs Liverpool FC",
       "eventInfo": {
@@ -112,7 +112,7 @@
       "id": "evt_46d8d909695a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Rugby",
       "event_name": "Sale Sharks Vs Gloucester Rugby",
       "eventInfo": {
@@ -156,7 +156,7 @@
       "id": "evt_e2c39f326208"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Rugby",
       "event_name": "Ospreys Vs Scarlets",
       "eventInfo": {
