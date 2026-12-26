@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:20:33 AM 26-12-2026",
+  "last_update_time": "09:30:39 AM 26-12-2026",
   "total_matches": 80,
-  "live_match": 3,
-  "upcoming_match": 58,
+  "live_match": 4,
+  "upcoming_match": 57,
   "ended_match": 19,
   "matches": [
     {
@@ -220,7 +220,7 @@
       "id": "evt_6a1539141c30"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Golden State Warriors Vs Denver Nuggets",
       "eventInfo": {
