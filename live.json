@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:40:31 PM 26-12-2026",
-  "total_matches": 91,
+  "last_update_time": "10:50:32 PM 26-12-2026",
+  "total_matches": 93,
   "live_match": 17,
-  "upcoming_match": 66,
+  "upcoming_match": 68,
   "ended_match": 8,
   "matches": [
     {
@@ -1809,6 +1809,50 @@
       ],
       "isHot": false,
       "id": "evt_5fc582cb6259"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Santa Clara Vs CF Estrela Amadora",
+      "eventInfo": {
+        "teamA": "Santa Clara",
+        "teamB": "CF Estrela Amadora",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3011/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3035/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "27/12/2026 09:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4092b84b48d2"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Nassr Vs Al Wasl",
+      "eventInfo": {
+        "teamA": "Al-Nassr",
+        "teamB": "Al Wasl",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/47674/image",
+        "eventName": "AFC Champions League Elite",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+        "startTime": "27/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a9a175d170a4"
     },
     {
       "status": "UPCOMING",
