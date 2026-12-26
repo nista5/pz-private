@@ -1,117 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:20:34 AM 27-12-2026",
+  "last_update_time": "02:30:40 AM 27-12-2026",
   "total_matches": 91,
   "live_match": 6,
-  "upcoming_match": 61,
-  "ended_match": 24,
+  "upcoming_match": 58,
+  "ended_match": 27,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Northwestern Wildcats Vs Virginia Cavaliers",
-      "eventInfo": {
-        "teamA": "Northwestern Wildcats",
-        "teamB": "Virginia Cavaliers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4366/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/61356/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "26/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
-          "drm_key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63423/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63422/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/C666A.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_de61f5d9e15d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Sale Sharks Vs Gloucester Rugby",
-      "eventInfo": {
-        "teamA": "Sale Sharks",
-        "teamB": "Gloucester Rugby",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4195/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4202/image",
-        "eventName": "Prem Rugby",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
-        "startTime": "26/12/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "FLO SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
-          "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
-        },
-        {
-          "channel_name": "NOVA SPORT CZ AQ ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "STAN SPORTS AQ (AUS) ",
-          "stream_url": "https://akalive.stan.video/out/v1/live/live-7472594B/CENCxALL/timeline.mpd",
-          "drm_key": "5566375f7cb73f81b3163664b8e97309:c9d4e37ca8e47797203ba0ed94fc1bb2"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/KFFFAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e2c39f326208"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Ospreys Vs Scarlets",
-      "eventInfo": {
-        "teamA": "Ospreys",
-        "teamB": "Scarlets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/8082/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4205/image",
-        "eventName": "United Rugby Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-        "startTime": "26/12/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4fb10debed5a"
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -282,7 +176,7 @@
       "id": "evt_225a1b965ee8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "North Carolina Tar Heels Vs Illinois Fighting Illini",
       "eventInfo": {
@@ -306,7 +200,7 @@
       "id": "evt_e485fb95b00c"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Atlanta Hawks Vs Charlotte Hornets",
       "eventInfo": {
@@ -330,7 +224,7 @@
       "id": "evt_07ac2de3f36c"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Sweden U20 Vs Finland U20",
       "eventInfo": {
@@ -2969,6 +2863,112 @@
       ],
       "isHot": false,
       "id": "evt_c7ac7b448f42"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Northwestern Wildcats Vs Virginia Cavaliers",
+      "eventInfo": {
+        "teamA": "Northwestern Wildcats",
+        "teamB": "Virginia Cavaliers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4366/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/61356/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "26/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
+          "drm_key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63423/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63422/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.41/hls/C666A.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_de61f5d9e15d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Rugby",
+      "event_name": "Sale Sharks Vs Gloucester Rugby",
+      "eventInfo": {
+        "teamA": "Sale Sharks",
+        "teamB": "Gloucester Rugby",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4195/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4202/image",
+        "eventName": "Prem Rugby",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
+        "startTime": "26/12/2026 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "FLO SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+          "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
+        },
+        {
+          "channel_name": "NOVA SPORT CZ AQ ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "STAN SPORTS AQ (AUS) ",
+          "stream_url": "https://akalive.stan.video/out/v1/live/live-7472594B/CENCxALL/timeline.mpd",
+          "drm_key": "5566375f7cb73f81b3163664b8e97309:c9d4e37ca8e47797203ba0ed94fc1bb2"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/KFFFAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e2c39f326208"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Rugby",
+      "event_name": "Ospreys Vs Scarlets",
+      "eventInfo": {
+        "teamA": "Ospreys",
+        "teamB": "Scarlets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/8082/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4205/image",
+        "eventName": "United Rugby Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+        "startTime": "26/12/2026 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4fb10debed5a"
     }
   ]
 }
