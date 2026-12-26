@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:30:44 AM 27-12-2026",
-  "total_matches": 87,
+  "last_update_time": "03:40:35 AM 27-12-2026",
+  "total_matches": 84,
   "live_match": 6,
-  "upcoming_match": 54,
+  "upcoming_match": 51,
   "ended_match": 27,
   "matches": [
     {
@@ -745,28 +745,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Central Stags Vs Wellington Firebirds",
-      "eventInfo": {
-        "teamA": "Central Stags",
-        "teamB": "Wellington Firebirds",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/241848/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/241847/image",
-        "eventName": "Super Smash",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",
-        "startTime": "27/12/2026 08:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c39618251cd4"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Hockey",
       "event_name": "Los Angeles Kings Vs Utah Mammoth",
       "eventInfo": {
@@ -830,50 +808,6 @@
       ],
       "isHot": false,
       "id": "evt_c469bf171ee8"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Auckland Aces Vs Northern Districts",
-      "eventInfo": {
-        "teamA": "Auckland Aces",
-        "teamB": "Northern Districts",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/241849/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187778/image",
-        "eventName": "Super Smash",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",
-        "startTime": "27/12/2026 09:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_919da0f18642"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Otago Volts Vs Canterbury",
-      "eventInfo": {
-        "teamA": "Otago Volts",
-        "teamB": "Canterbury",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/189202/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/241846/image",
-        "eventName": "Super Smash",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",
-        "startTime": "27/12/2026 09:20:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_82bc6c81a6c2"
     },
     {
       "status": "UPCOMING",
