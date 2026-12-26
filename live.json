@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:20:32 PM 26-12-2026",
-  "total_matches": 85,
-  "live_match": 3,
-  "upcoming_match": 60,
+  "last_update_time": "02:30:44 PM 26-12-2026",
+  "total_matches": 86,
+  "live_match": 7,
+  "upcoming_match": 57,
   "ended_match": 22,
   "matches": [
     {
@@ -155,7 +155,30 @@
       "id": "evt_3d575a806c95"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
+      "Category": "Basketball",
+      "event_name": "Hong Kong Eastern Long Lions Vs Taoyuan Pilots",
+      "eventInfo": {
+        "teamA": "Hong Kong Eastern Long Lions",
+        "teamB": "Taoyuan Pilots",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/411504/image",
+        "eventName": "East Asia Super League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+        "startTime": "26/12/2026 02:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BEIN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "drm_key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_365537c8bf28"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Rahmatganj MFS Vs Fortis FC",
       "eventInfo": {
@@ -177,7 +200,7 @@
       "id": "evt_f8c9b78b2c88"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Fakirerpool Young Men's Club Vs Brothers Union",
       "eventInfo": {
@@ -199,7 +222,7 @@
       "id": "evt_1c392c64c805"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "City Club Dhaka Vs Abahani Limited Dhaka",
       "eventInfo": {
@@ -1351,9 +1374,7 @@
         },
         {
           "channel_name": "SD STREAM BK",
-          "stream_url": "http://193.47.62.41/hls/FRFRFR.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -2751,9 +2772,9 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-47bf9aaf0e9fd3ae271e.m3u8?cdn=1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://sportsbite.org"
         },
         {
           "channel_name": "HD SERVER",
