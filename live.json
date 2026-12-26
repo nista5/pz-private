@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:20:50 AM 27-12-2026",
-  "total_matches": 91,
-  "live_match": 5,
-  "upcoming_match": 58,
-  "ended_match": 28,
+  "last_update_time": "03:30:44 AM 27-12-2026",
+  "total_matches": 87,
+  "live_match": 6,
+  "upcoming_match": 54,
+  "ended_match": 27,
   "matches": [
     {
       "status": "LIVE",
@@ -233,7 +233,7 @@
       "id": "evt_67a54723d4a0"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Indianapolis Colts Vs Cincinnati Bengals",
       "eventInfo": {
@@ -297,7 +297,19 @@
       },
       "streams": [
         {
+          "channel_name": "SPORTCAAT",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false"
+        },
+        {
           "channel_name": "PlayZ TV Live",
+          "stream_url": "http://193.47.62.41/hls/CZZZAAQQAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.41/hls/CZZZAAQQAA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
@@ -305,28 +317,6 @@
       ],
       "isHot": false,
       "id": "evt_9b7e192cf286"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Central Hinds Vs Wellington Blaze",
-      "eventInfo": {
-        "teamA": "Central Hinds",
-        "teamB": "Wellington Blaze",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/447949/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/414008/image",
-        "eventName": "Women's Super Smash",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",
-        "startTime": "27/12/2026 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_054e9f4507a7"
     },
     {
       "status": "UPCOMING",
@@ -347,6 +337,12 @@
           "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=e247f390ed94b0749f4556fb3a48ae1692aaf958-ae-1798358410-1798304410",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba4"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=d005f08ea5e753f7ef2d00e433156ed1&wsABSTime=1798360341",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
@@ -376,50 +372,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Auckland Hearts Vs Northern Brave Women",
-      "eventInfo": {
-        "teamA": "Auckland Hearts",
-        "teamB": "Northern Brave Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/414007/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/414006/image",
-        "eventName": "Women's Super Smash",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",
-        "startTime": "27/12/2026 05:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_955a7a39eaeb"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Cricket",
-      "event_name": "Otago Sparks Vs Canterbury Magicians",
-      "eventInfo": {
-        "teamA": "Otago Sparks",
-        "teamB": "Canterbury Magicians",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/414009/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/447948/image",
-        "eventName": "Women's Super Smash",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",
-        "startTime": "27/12/2026 05:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_1e68d8e68532"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Basketball",
       "event_name": "Orlando Magic Vs Toronto Raptors",
       "eventInfo": {
@@ -437,6 +389,12 @@
           "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=78cdf3e1064d65cc7a00f1bf691c33ac2f1f6d66-9b-1798358412-1798304412",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba5"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel31.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
@@ -589,23 +547,14 @@
       },
       "streams": [
         {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd",
-          "drm_key": "cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee"
-        },
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
           "channel_name": "FANCODE AQ ",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
           "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
         },
         {
-          "channel_name": "AUSTRALIA TV - AQ",
-          "stream_url": "https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__YRuqWGD2JLNsyJXB4qFbfNi57AFGAp39ADcjLirwX4hd6mPkbWEo6D7DVHfNvdyL3anVRGRNuXi/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjci6Lm16P8uSEuTzRTBgSUekxrsLZXRL3VT7HiW4itjgmaQaxqRrbyJzFzGzyAAKUKBhTJAXuFNQQSicZVyCRAJ3YeRTH7y7g2DVqbZsRDG76G8PTqXKwT5iX9orz5vp1xQynURJaTCyA6wXC4PMQKWmNiKK1ToTzwFuxbPZmoipDraUMwjr78xrLkYt1YBLMMsCiLn37Yjr2eX7or213ppEFCVbzZHWqzfEXWZnj4kWKomut6MgaZTPDy1AMuEvDEBVtzkgGsEqwkfQ2j9Mvg9ZtjSRkSG67kC5ChwKzJYbHshqGbffHsmVkZzpRbBTzjbynCqEeHyBfNW733z7TevGeAKZdpDuPguGkTnqEdvSYxDbKXJrpKfCoknttrPbxC7eqJ1PQyidseZTNdfa6g3S1ABUMeZRvfD6otrR8nhgJquPTkfJk1KeWPuFSL2LKd2CJyZ4aiyyKesL8Wrkvz5yoKZ3RGbsSfEZQY5nBkSgJkpwDErDxV9MA75nTy3NueHSYtgRpjb8v8viyWkq1YgyipDBp3iM3RVw9VTUHTdyBX2R4JbwDRog6ibVskfyCWG8V3fvWrgDm9KC&sid=BC0C454A2E3E"
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
         },
         {
           "channel_name": "TAPMAD - AQ [50 FPS]",
@@ -624,16 +573,6 @@
         {
           "channel_name": "PTV SPORTS HD",
           "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8",
-          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-          "referer": "https://fancode.com/"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/FRFRFRa.m3u8"
         }
       ],
       "isHot": false,
@@ -741,6 +680,12 @@
           "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=b9138defb8d628bea4b30aeb5d2930cdf83c9627-02-1798358413-1798304413",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba6"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
@@ -765,6 +710,12 @@
           "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=e040e06286c1faa48b826fdd45d52f4904b2267c-d0-1798358413-1798304413",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba7"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
@@ -943,6 +894,12 @@
           "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=66396ca88472630f08123dc78e31ed3fb811c3cd-ae-1798358414-1798304414",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba8"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
@@ -2986,54 +2943,6 @@
       ],
       "isHot": false,
       "id": "evt_4fb10debed5a"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Basketball",
-      "event_name": "Washington Wizards Vs Portland Trail Blazers",
-      "eventInfo": {
-        "teamA": "Washington Wizards",
-        "teamB": "Portland Trail Blazers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "27/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBA BLAZER AQ ",
-          "stream_url": "https://digitalstream.nba.com/s/q/iq__zYVpweFQ48ZXrVSNHRypmaoLHPX/rep/playout/default/hls-clear/playlist.m3u8"
-        },
-        {
-          "channel_name": "NBA WIZERDS AQ ",
-          "stream_url": "https://digitalstream.nba.com/s/q/iq__2RrMEQwWWjkMpH2iA3Uew4sYMTAm/rep/playout/default/hls-clear/playlist.m3u8"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63425/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63426/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=f389c3593451a259f865e550ccadca07&wsABSTime=1798347659",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel47/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/CZZZ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_5b8b1b3d3199"
     }
   ]
 }
