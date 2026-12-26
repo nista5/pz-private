@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:30:40 PM 26-12-2026",
-  "total_matches": 93,
+  "last_update_time": "10:40:31 PM 26-12-2026",
+  "total_matches": 91,
   "live_match": 17,
   "upcoming_match": 66,
-  "ended_match": 10,
+  "ended_match": 8,
   "matches": [
     {
       "status": "LIVE",
@@ -663,10 +663,6 @@
           "channel_name": "WILLOW - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
           "drm_key": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630"
-        },
-        {
-          "channel_name": "SKY CRICKET AQ ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
         },
         {
           "channel_name": "WILLOW S2 - AQ",
@@ -2775,89 +2771,6 @@
       ],
       "isHot": false,
       "id": "evt_338d3e399ea4"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Sailing",
-      "event_name": "SailGP Vs SailGP",
-      "eventInfo": {
-        "teamA": "SailGP",
-        "teamB": "SailGP",
-        "teamAFlag": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
-        "teamBFlag": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
-        "eventName": "Rolex SailGP Championship",
-        "event_logo": "https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo",
-        "startTime": "22/12/2026 10:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SONYLIV PPV AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/5niwkapwzy/out/v1/c6fd1fd921d848d6baee5355712b460d/cenc.mpd",
-          "drm_key": "f6bfe7e7e20c80cb5593272463a69397:7de70b7e6a4f8b1bef9bbb8f0b5ae7fa"
-        },
-        {
-          "channel_name": "TNT SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
-        },
-        {
-          "channel_name": "TSN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "channel_name": "SPOTV AQ ",
-          "stream_url": "https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd",
-          "drm_key": "ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e"
-        },
-        {
-          "channel_name": "SONYLIV AQ ASIA",
-          "stream_url": "https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_76baf77ddec0"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Darts",
-      "event_name": "Darts Vs Darts",
-      "eventInfo": {
-        "teamA": "Darts",
-        "teamB": "Darts",
-        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "eventName": "Darts Live - WM",
-        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "startTime": "23/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS FHD",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrqn6ckdu5/out/v1/1af5d9096c754fa389489aa2d3e21efa/cenc.mpd?",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "239e8d7248d79eaecb78af5ce7b563a5:f93f2058ba7ed8a76cbdf07e57fadc59"
-        },
-        {
-          "channel_name": "SPORT 1 DE AQ ",
-          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
-          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
-        },
-        {
-          "channel_name": "NOVA SPORT CZ AQ ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8c22053807c4"
     },
     {
       "status": "ENDED",
