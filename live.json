@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:10:39 AM 27-12-2026",
-  "total_matches": 90,
+  "last_update_time": "02:20:34 AM 27-12-2026",
+  "total_matches": 91,
   "live_match": 6,
-  "upcoming_match": 60,
+  "upcoming_match": 61,
   "ended_match": 24,
   "matches": [
     {
@@ -328,6 +328,30 @@
       ],
       "isHot": false,
       "id": "evt_07ac2de3f36c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Sweden U20 Vs Finland U20",
+      "eventInfo": {
+        "teamA": "Sweden U20",
+        "teamB": "Finland U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39512/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/6391/image",
+        "eventName": "World Junior Ice Hockey Championships",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+        "startTime": "27/12/2026 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "FOCK SPORTSU",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_67a54723d4a0"
     },
     {
       "status": "UPCOMING",
