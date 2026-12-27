@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:20:41 PM 27-12-2026",
+  "last_update_time": "07:30:40 PM 27-12-2026",
   "total_matches": 89,
-  "live_match": 5,
-  "upcoming_match": 74,
+  "live_match": 7,
+  "upcoming_match": 72,
   "ended_match": 10,
   "matches": [
     {
@@ -235,7 +235,7 @@
       "id": "evt_1e166f72a45e"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "India Vs Sri Lanka",
       "eventInfo": {
@@ -265,7 +265,7 @@
         },
         {
           "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         },
         {
           "channel_name": "HOTSTAR EN - [IND]",
@@ -298,10 +298,6 @@
           "drm_key": "4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc"
         },
         {
-          "channel_name": "SKY SPORT NZ FHD",
-          "stream_url": "https://testleaf.papacito.cfd/m3u/696473/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiNjk2NDczIiwiaWF0IjoxNzk3OTUwNjU4LCJleHAiOjE3OTc5Nzk0NTgsImlwIjoiMTU3LjQ4Ljc1LjYxIiwidWlkIjoiMzRmNzk5MGQtMmJjYi00YzMyLTg5Y2ItOTQyYzNhOTJkMTNmIn0.SV9NlJJRQRdQOwtR5LCvPPXjG3FBfPNYu-9fMs4BZWY"
-        },
-        {
           "channel_name": "STAR SPORTS FHD",
           "stream_url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8"
         }
@@ -310,7 +306,7 @@
       "id": "evt_45d513ce3312"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Rugby",
       "event_name": "Benetton Treviso Vs Zebre Rugby",
       "eventInfo": {
@@ -349,9 +345,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=009f73d5c3d1cdc40d4061e537241a2382a94c55-33-1798389026-1798335026",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=disney1"
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798381349-0-0-3d3f8051ea6c9c1c065a685ddec9d591&token=50b32207ba098230&device=4&platform=rrty",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
