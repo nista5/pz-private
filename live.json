@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:20:35 PM 27-12-2026",
+  "last_update_time": "11:31:01 PM 27-12-2026",
   "total_matches": 78,
-  "live_match": 7,
-  "upcoming_match": 59,
+  "live_match": 10,
+  "upcoming_match": 56,
   "ended_match": 12,
   "matches": [
     {
@@ -302,7 +302,7 @@
       "id": "evt_30bbe2877b08"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "KAA Gent Vs Royal Antwerp FC",
       "eventInfo": {
@@ -324,7 +324,7 @@
       "id": "evt_49e1f0f09eeb"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Rugby",
       "event_name": "Bath Rugby Vs Leicester Tigers",
       "eventInfo": {
@@ -347,7 +347,7 @@
       "id": "evt_b66358794b90"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Rugby",
       "event_name": "Ulster Rugby Vs Connacht Rugby",
       "eventInfo": {
