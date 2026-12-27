@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:00:40 PM 27-12-2026",
-  "total_matches": 57,
+  "last_update_time": "01:10:34 PM 27-12-2026",
+  "total_matches": 86,
   "live_match": 2,
-  "upcoming_match": 46,
+  "upcoming_match": 75,
   "ended_match": 9,
   "matches": [
     {
@@ -244,6 +244,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Rugby",
+      "event_name": "Benetton Treviso Vs Zebre Rugby",
+      "eventInfo": {
+        "teamA": "Benetton Treviso",
+        "teamB": "Zebre Rugby",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/21798/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/75331/image",
+        "eventName": "United Rugby Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+        "startTime": "27/12/2026 07:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_cd520b328d52"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Coventry City Vs Chelsea",
       "eventInfo": {
@@ -268,6 +290,52 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Rugby",
+      "event_name": "Ealing Trailfinders Vs Nottingham",
+      "eventInfo": {
+        "teamA": "Ealing Trailfinders",
+        "teamB": "Nottingham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/109791/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/109847/image",
+        "eventName": "Champ Rugby",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1323/image/dark",
+        "startTime": "27/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=2915c709c8a0b23aa9a5b8c997ceb53fe2f737a0-53-1798389029-1798335029",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=disney3"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_55d2c84093fe"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Rugby",
+      "event_name": "Chinnor Vs Rotherham Titans",
+      "eventInfo": {
+        "teamA": "Chinnor",
+        "teamB": "Rotherham Titans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/555861/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/109851/image",
+        "eventName": "Champ Rugby",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/1323/image/dark",
+        "startTime": "27/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e4b4cc7a3d64"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "KRC Genk Vs Lommel SK",
       "eventInfo": {
@@ -287,6 +355,50 @@
       ],
       "isHot": false,
       "id": "evt_e87740e4e37a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Rugby",
+      "event_name": "Edinburgh Rugby Vs Glasgow Warriors",
+      "eventInfo": {
+        "teamA": "Edinburgh Rugby",
+        "teamB": "Glasgow Warriors",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4206/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4214/image",
+        "eventName": "United Rugby Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+        "startTime": "27/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f50a599e7b94"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Rugby",
+      "event_name": "Exeter Chiefs Vs Saracens",
+      "eventInfo": {
+        "teamA": "Exeter Chiefs",
+        "teamB": "Saracens",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43335/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4197/image",
+        "eventName": "Prem Rugby",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
+        "startTime": "27/12/2026 09:05:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ade1d2a68bfa"
     },
     {
       "status": "UPCOMING",
@@ -337,6 +449,50 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Al Khaldiya Vs Sitra",
+      "eventInfo": {
+        "teamA": "Al Khaldiya",
+        "teamB": "Sitra",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/371631/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/117220/image",
+        "eventName": "Bahraini Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
+        "startTime": "27/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_43e1ec59dda5"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Muharraq SC Vs Hidd",
+      "eventInfo": {
+        "teamA": "Al-Muharraq SC",
+        "teamB": "Hidd",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/45474/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/45472/image",
+        "eventName": "Bahraini Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
+        "startTime": "27/12/2026 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_aa561b3c9ed3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "Manchester United Vs Nottingham Forest",
       "eventInfo": {
         "teamA": "Manchester United",
@@ -379,6 +535,50 @@
       ],
       "isHot": false,
       "id": "evt_49e1f0f09eeb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Rugby",
+      "event_name": "Bath Rugby Vs Leicester Tigers",
+      "eventInfo": {
+        "teamA": "Bath Rugby",
+        "teamB": "Leicester Tigers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4196/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4193/image",
+        "eventName": "Prem Rugby",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
+        "startTime": "27/12/2026 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b66358794b90"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Rugby",
+      "event_name": "Ulster Rugby Vs Connacht Rugby",
+      "eventInfo": {
+        "teamA": "Ulster Rugby",
+        "teamB": "Connacht Rugby",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4211/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/8083/image",
+        "eventName": "United Rugby Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+        "startTime": "27/12/2026 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3cd19677d98d"
     },
     {
       "status": "UPCOMING",
@@ -566,6 +766,74 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Rugby",
+      "event_name": "Munster Vs Leinster Rugby",
+      "eventInfo": {
+        "teamA": "Munster",
+        "teamB": "Leinster Rugby",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4203/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4210/image",
+        "eventName": "United Rugby Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+        "startTime": "28/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_76b587da8d8c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Chicago Blackhawks Vs Philadelphia Flyers",
+      "eventInfo": {
+        "teamA": "Chicago Blackhawks",
+        "teamB": "Philadelphia Flyers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3681/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3699/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "28/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d5f552578b83"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Houston Rockets Vs Oklahoma City Thunder",
+      "eventInfo": {
+        "teamA": "Houston Rockets",
+        "teamB": "Oklahoma City Thunder",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=4d33b1e9e0b829aeab26f6df8efa5f46d59b0c43-ae-1798389006-1798335006",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba1"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2bd0cdd9ba31"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "American football",
       "event_name": "Las Vegas Raiders Vs Tennessee Titans",
       "eventInfo": {
@@ -612,6 +880,338 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "St. Louis Blues Vs New York Rangers",
+      "eventInfo": {
+        "teamA": "St. Louis Blues",
+        "teamB": "New York Rangers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3695/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3701/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "28/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_856ebbcd2ba4"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Orlando Magic Vs Milwaukee Bucks",
+      "eventInfo": {
+        "teamA": "Orlando Magic",
+        "teamB": "Milwaukee Bucks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=dc6618c9f2dcf61c7f7996c1e412979fe04a9914-49-1798389009-1798335009",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba4"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_93120d796ca0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Sacramento Kings Vs Utah Jazz",
+      "eventInfo": {
+        "teamA": "Sacramento Kings",
+        "teamB": "Utah Jazz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=980d0ba7fc985a5c3fcaec0c2d5df025acf56083-42-1798389010-1798335010",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba6"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9286b1a2bda1"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Cleveland Cavaliers Vs Washington Wizards",
+      "eventInfo": {
+        "teamA": "Cleveland Cavaliers",
+        "teamB": "Washington Wizards",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=1b8fc06fa5e8a9b374c2872c767e529908620241-e7-1798389010-1798335010",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba5"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5ec32e2d0fa9"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "New York Knicks Vs Brooklyn Nets",
+      "eventInfo": {
+        "teamA": "New York Knicks",
+        "teamB": "Brooklyn Nets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=86b06ab837ab08bf9d3bc84d35a9beb9c2cea6c6-d5-1798389008-1798335008",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba3"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1bee59e38665"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Miami Heat Vs Charlotte Hornets",
+      "eventInfo": {
+        "teamA": "Miami Heat",
+        "teamB": "Charlotte Hornets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=2b8b0da52db8c3094651684f896e8723b9d807a1-ed-1798389007-1798335007",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba2"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_52ec970b1cc2"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Columbus Blue Jackets Vs Edmonton Oilers",
+      "eventInfo": {
+        "teamA": "Columbus Blue Jackets",
+        "teamB": "Edmonton Oilers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3683/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3686/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "28/12/2026 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1b40787a7023"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "San Antonio Spurs Vs Atlanta Hawks",
+      "eventInfo": {
+        "teamA": "San Antonio Spurs",
+        "teamB": "Atlanta Hawks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=9f06f3c722a4180c8c55cfae262c983b2ea360f4-59-1798389012-1798335012",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e87f3ceed3ab"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Detroit Pistons Vs Portland Trail Blazers",
+      "eventInfo": {
+        "teamA": "Detroit Pistons",
+        "teamB": "Portland Trail Blazers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=7d4991fc538fba029dcad9d4dfcc221783a771ba-62-1798389011-1798335011",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f43b88633a54"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Montréal Canadiens Vs Dallas Stars",
+      "eventInfo": {
+        "teamA": "Montréal Canadiens",
+        "teamB": "Dallas Stars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3690/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3684/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "28/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/09a44c05-668e-4de4-9761-ef1427b036f3/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ed6ca42a463f"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "New York Islanders Vs Ottawa Senators",
+      "eventInfo": {
+        "teamA": "New York Islanders",
+        "teamB": "Ottawa Senators",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3703/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3700/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "28/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/739f1918-3cc6-4c85-beec-f7deff59f71e/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c48fb6f3bfd6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "New Jersey Devils Vs Boston Bruins",
+      "eventInfo": {
+        "teamA": "New Jersey Devils",
+        "teamB": "Boston Bruins",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3704/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3677/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "28/12/2026 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100aeed-9f43-4615-a07d-c03f9a8078d7/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ec3d4bbf8a53"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Denver Nuggets Vs Indiana Pacers",
+      "eventInfo": {
+        "teamA": "Denver Nuggets",
+        "teamB": "Indiana Pacers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=fcb1b30de83fdd5cfd0cb354c66c30880c9d8cac-46-1798389013-1798335013",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba9"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ff8a04000820"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Anaheim Ducks Vs Colorado Avalanche",
+      "eventInfo": {
+        "teamA": "Anaheim Ducks",
+        "teamB": "Colorado Avalanche",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3675/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3682/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "28/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_86f3af9c3cfe"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "American football",
       "event_name": "Dallas Cowboys Vs Jacksonville Jaguars",
       "eventInfo": {
@@ -633,6 +1233,78 @@
       ],
       "isHot": false,
       "id": "evt_e83552341cec"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Golden State Warriors Vs Minnesota Timberwolves",
+      "eventInfo": {
+        "teamA": "Golden State Warriors",
+        "teamB": "Minnesota Timberwolves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 07:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=55a60c2a1738262beb96766a87c2110b2013ceae-8f-1798389014-1798335014",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba10"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ce5e3cb040ef"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Lakers Vs Memphis Grizzlies",
+      "eventInfo": {
+        "teamA": "Los Angeles Lakers",
+        "teamB": "Memphis Grizzlies",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "http://193.47.62.59/hls/VRVRVRAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_84d664afcf52"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Los Angeles Clippers Vs Philadelphia 76ers",
+      "eventInfo": {
+        "teamA": "Los Angeles Clippers",
+        "teamB": "Philadelphia 76ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "28/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "http://193.47.62.59/hls/VRVRVRAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_12f2b20052e8"
     },
     {
       "status": "UPCOMING",
