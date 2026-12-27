@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:50:42 AM 28-12-2026",
+  "last_update_time": "04:00:48 AM 28-12-2026",
   "total_matches": 62,
-  "live_match": 7,
-  "upcoming_match": 46,
+  "live_match": 8,
+  "upcoming_match": 45,
   "ended_match": 9,
   "matches": [
     {
@@ -284,7 +284,7 @@
       "id": "evt_2cd05c2e18d2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "St. Louis Blues Vs New York Rangers",
       "eventInfo": {
