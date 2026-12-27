@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:20:38 PM 27-12-2026",
-  "total_matches": 85,
-  "live_match": 9,
-  "upcoming_match": 64,
+  "last_update_time": "09:30:45 PM 27-12-2026",
+  "total_matches": 83,
+  "live_match": 10,
+  "upcoming_match": 61,
   "ended_match": 12,
   "matches": [
     {
@@ -90,6 +90,12 @@
           "drm_key": "a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f"
         },
         {
+          "channel_name": "HOTSTAR HINDI - [IND]",
+          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
+          "referer": "https://www.hotstar.com/",
+          "drm_key": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
+        },
+        {
           "channel_name": "SS EN - [IND]",
           "stream_url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008",
           "user_agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1",
@@ -112,12 +118,6 @@
           "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?",
           "referer": "https://www.hotstar.com/",
           "drm_key": "e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a"
-        },
-        {
-          "channel_name": "HOTSTAR HINDI - [IND]",
-          "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
-          "referer": "https://www.hotstar.com/",
-          "drm_key": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
         },
         {
           "channel_name": "HOTSTAR KAN - [IND]",
@@ -389,7 +389,7 @@
       "id": "evt_ade1d2a68bfa"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Santa Clara Vs CF Estrela Amadora",
       "eventInfo": {
@@ -434,50 +434,6 @@
       ],
       "isHot": false,
       "id": "evt_a9a175d170a4"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al Khaldiya Vs Sitra",
-      "eventInfo": {
-        "teamA": "Al Khaldiya",
-        "teamB": "Sitra",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/371631/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/117220/image",
-        "eventName": "Bahraini Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
-        "startTime": "27/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_43e1ec59dda5"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al-Muharraq SC Vs Hidd",
-      "eventInfo": {
-        "teamA": "Al-Muharraq SC",
-        "teamB": "Hidd",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/45474/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/45472/image",
-        "eventName": "Bahraini Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
-        "startTime": "27/12/2026 10:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_aa561b3c9ed3"
     },
     {
       "status": "UPCOMING",
