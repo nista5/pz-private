@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:00:48 PM 27-12-2026",
+  "last_update_time": "09:10:40 PM 27-12-2026",
   "total_matches": 85,
-  "live_match": 8,
-  "upcoming_match": 65,
+  "live_match": 9,
+  "upcoming_match": 64,
   "ended_match": 12,
   "matches": [
     {
@@ -355,7 +355,7 @@
       "id": "evt_56f564163c1e"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Rugby",
       "event_name": "Exeter Chiefs Vs Saracens",
       "eventInfo": {
