@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:20:41 PM 27-12-2026",
+  "last_update_time": "06:30:43 PM 27-12-2026",
   "total_matches": 89,
-  "live_match": 3,
-  "upcoming_match": 76,
+  "live_match": 4,
+  "upcoming_match": 75,
   "ended_match": 10,
   "matches": [
     {
@@ -155,7 +155,7 @@
       "id": "evt_fa3f271717fa"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "RSC Anderlecht Vs Sint-Truidense VV",
       "eventInfo": {
