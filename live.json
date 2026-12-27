@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:10:41 AM 28-12-2026",
+  "last_update_time": "12:20:49 AM 28-12-2026",
   "total_matches": 74,
   "live_match": 12,
   "upcoming_match": 49,
@@ -254,6 +254,11 @@
           "drm_key": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b"
         },
         {
+          "channel_name": "NFL GAMEPASS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5eutgnvnf/out/v1/14460498fbfa4d3096ae4ad2730c5f39/cenc.mpd",
+          "drm_key": "f39f326349332c7dac504d7fb43cf9aa:b11d359b3f1158e3d4037df7acaffca2"
+        },
+        {
           "channel_name": "PLAYZ TV LIVE ",
           "stream_url": "https://chatgpt.hereisman.net/playlist/63489/load-playlist",
           "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
@@ -307,6 +312,11 @@
           "channel_name": "TSN",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "NFL GAMEPASS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/thk1uysp9g/out/v1/64a3b64ebbf74023b21bec502b736bac/cenc.mpd",
+          "drm_key": "798700a18af95d60b6666837e9626ac3:12c95ba927aba800551b078917fbf4ec"
         },
         {
           "channel_name": "SKY",
@@ -370,15 +380,20 @@
           "drm_key": "6e62565b8ad515bda2276819bb90ca8f:1508cf9581782cabf89d89f8f326653e"
         },
         {
-          "channel_name": "NOVA ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+          "channel_name": "NFL GAMEPASS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/khutjhakmg/out/v1/3d7c1bbb7fb545848b961b3ca9f0e876/cenc.mpd",
+          "drm_key": "e5513bbf04f3e60e8a18cc340bd491d4:d7e057394dcbca1ed48b6727e4c1defb"
         },
         {
           "channel_name": "FOX STATION FHD",
           "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834"
+        },
+        {
+          "channel_name": "NOVA ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
         },
         {
           "channel_name": "PLAYZ TV ",
@@ -431,6 +446,11 @@
           "drm_key": "b089235f64a17017cca8cf32d83f070a:94fe146490d5a144e9be26ad7591feb5"
         },
         {
+          "channel_name": "NFL GAMEPASS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zfkjv9vzgn/out/v1/68c9f5e2171c4b5a9d04200ce2eba02b/cenc.mpd",
+          "drm_key": "e29df6f6cc012166e2dd66991a85d22d:846c35aeb8baa55def83cb5da8a16c9b"
+        },
+        {
           "channel_name": "PlayZ TV Live",
           "stream_url": "https://chatgpt.hereisman.net/playlist/63484/load-playlist",
           "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
@@ -479,6 +499,11 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ti7msobtwb/out/v1/686f37c905aa4ca9b05ee43605ea5104/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "b393410d98c169735dda641fd0e814b7:aa9a0bb592eb382a851b294c84fcbabb"
+        },
+        {
+          "channel_name": "NFL GAMEPASS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dqrexwdnws/out/v1/f5a53bb7bfc64f86b9c6905d9822fb6d/cenc.mpd",
+          "drm_key": "14f766d6f48e6b84794833d41823e802:908488182e6281b7c65b8e4ef855a87a"
         },
         {
           "channel_name": "PlayZ TV Live",
@@ -665,7 +690,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.44/hls/JRRR.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
