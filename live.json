@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:50:34 PM 27-12-2026",
+  "last_update_time": "10:00:56 PM 27-12-2026",
   "total_matches": 83,
-  "live_match": 10,
-  "upcoming_match": 61,
+  "live_match": 11,
+  "upcoming_match": 60,
   "ended_match": 12,
   "matches": [
     {
@@ -136,16 +136,6 @@
           "stream_url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?",
           "referer": "https://www.hotstar.com/",
           "drm_key": "4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc"
-        },
-        {
-          "channel_name": "STAR SPORTS FHD",
-          "stream_url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/HH888AAAX.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": true,
@@ -412,7 +402,7 @@
       "id": "evt_4092b84b48d2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Nassr Vs Al Wasl",
       "eventInfo": {
@@ -494,9 +484,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=5b5afa7e8a22d57fb7dda67b53a552965264570e-dc-1798425052-1798371052",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=disney3"
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558717_gqzm.m3u8?auth_key=1798390191-0-0-14ead0b31de757872c503febb2154875&token=b6c38ec54a50d6de&device=4&platform=rrty",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
