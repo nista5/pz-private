@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:30:49 AM 28-12-2026",
-  "total_matches": 65,
+  "last_update_time": "03:40:50 AM 28-12-2026",
+  "total_matches": 62,
   "live_match": 7,
   "upcoming_match": 46,
-  "ended_match": 12,
+  "ended_match": 9,
   "matches": [
     {
       "status": "LIVE",
@@ -265,17 +265,12 @@
         },
         {
           "channel_name": "PlayZTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63500\\/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
         },
         {
           "channel_name": "SERVER 2 HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 3 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8",
           "referer": "https://gooz.aapmains.net"
         },
         {
@@ -2112,59 +2107,6 @@
     },
     {
       "status": "ENDED",
-      "Category": "Rugby",
-      "event_name": "Bath Rugby Vs Leicester Tigers",
-      "eventInfo": {
-        "teamA": "Bath Rugby",
-        "teamB": "Leicester Tigers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4196/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4193/image",
-        "eventName": "Prem Rugby",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
-        "startTime": "27/12/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b66358794b90"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Rugby",
-      "event_name": "Ulster Rugby Vs Connacht Rugby",
-      "eventInfo": {
-        "teamA": "Ulster Rugby",
-        "teamB": "Connacht Rugby",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4211/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/8083/image",
-        "eventName": "United Rugby Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-        "startTime": "27/12/2026 11:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/RPPPA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3cd19677d98d"
-    },
-    {
-      "status": "ENDED",
       "Category": "American football",
       "event_name": "Baltimore Ravens Vs Cleveland Browns",
       "eventInfo": {
@@ -2233,36 +2175,6 @@
       ],
       "isHot": false,
       "id": "evt_24e2e6af1201"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Sampdoria Vs Hellas Verona",
-      "eventInfo": {
-        "teamA": "Sampdoria",
-        "teamB": "Hellas Verona",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2711/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2701/image",
-        "eventName": "Serie B",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-        "startTime": "28/12/2026 12:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel4.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/SIIIIA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_aa7bcb4fb77d"
     }
   ]
 }
