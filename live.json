@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:20:38 PM 27-12-2026",
-  "total_matches": 86,
+  "last_update_time": "01:30:43 PM 27-12-2026",
+  "total_matches": 93,
   "live_match": 2,
-  "upcoming_match": 75,
+  "upcoming_match": 82,
   "ended_match": 9,
   "matches": [
     {
@@ -169,6 +169,28 @@
       ],
       "isHot": false,
       "id": "evt_72c8b02c2096"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Modena Vs Palermo",
+      "eventInfo": {
+        "teamA": "Modena",
+        "teamB": "Palermo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2706/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2715/image",
+        "eventName": "Serie B",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "27/12/2026 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e65fcf6b9a81"
     },
     {
       "status": "UPCOMING",
@@ -355,6 +377,94 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Arezzo Vs L.R. Vicenza",
+      "eventInfo": {
+        "teamA": "Arezzo",
+        "teamB": "L.R. Vicenza",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2731/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2722/image",
+        "eventName": "Serie B",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "27/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_52a15869700c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Virtus Entella Vs Benevento",
+      "eventInfo": {
+        "teamA": "Virtus Entella",
+        "teamB": "Benevento",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43680/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2759/image",
+        "eventName": "Serie B",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "27/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7f5022b4e0b6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Cremonese Vs Ascoli",
+      "eventInfo": {
+        "teamA": "Cremonese",
+        "teamB": "Ascoli",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2761/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2707/image",
+        "eventName": "Serie B",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "27/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bed6a906671a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Catanzaro Vs Empoli",
+      "eventInfo": {
+        "teamA": "Catanzaro",
+        "teamB": "Empoli",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2796/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2705/image",
+        "eventName": "Serie B",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "27/12/2026 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6d012f82882f"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "KRC Genk Vs Lommel SK",
       "eventInfo": {
         "teamA": "KRC Genk",
@@ -507,6 +617,28 @@
       ],
       "isHot": false,
       "id": "evt_aa561b3c9ed3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Cesena Vs Pisa",
+      "eventInfo": {
+        "teamA": "Cesena",
+        "teamB": "Pisa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2742/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2737/image",
+        "eventName": "Serie B",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "27/12/2026 10:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2e21d462594f"
     },
     {
       "status": "UPCOMING",
@@ -757,6 +889,28 @@
       ],
       "isHot": false,
       "id": "evt_026bb7ab5025"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Sampdoria Vs Hellas Verona",
+      "eventInfo": {
+        "teamA": "Sampdoria",
+        "teamB": "Hellas Verona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2711/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2701/image",
+        "eventName": "Serie B",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "28/12/2026 12:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_aa7bcb4fb77d"
     },
     {
       "status": "UPCOMING",
