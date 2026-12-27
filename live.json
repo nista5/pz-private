@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:20:33 PM 27-12-2026",
-  "total_matches": 89,
+  "last_update_time": "03:30:43 PM 27-12-2026",
+  "total_matches": 88,
   "live_match": 3,
-  "upcoming_match": 78,
+  "upcoming_match": 77,
   "ended_match": 8,
   "matches": [
     {
@@ -220,28 +220,6 @@
       ],
       "isHot": false,
       "id": "evt_eea29ae10778"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Rugby",
-      "event_name": "Benetton Treviso Vs Zebre Rugby",
-      "eventInfo": {
-        "teamA": "Benetton Treviso",
-        "teamB": "Zebre Rugby",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21798/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/75331/image",
-        "eventName": "United Rugby Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-        "startTime": "27/12/2026 07:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_cd520b328d52"
     },
     {
       "status": "UPCOMING",
@@ -1422,7 +1400,14 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
         "startTime": "28/12/2026 07:20:00 AM"
       },
-      "streams": [],
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=81330fe411f4ea89cabaa45975ca314752481114-21-1798389024-1798335024",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=espn2"
+        }
+      ],
       "isHot": false,
       "id": "evt_e83552341cec"
     },
