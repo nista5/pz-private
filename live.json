@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:50:36 PM 27-12-2026",
+  "last_update_time": "07:00:46 PM 27-12-2026",
   "total_matches": 89,
   "live_match": 5,
   "upcoming_match": 74,
@@ -117,6 +117,12 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yfhdxo5ocm/out/v1/bced38cde96f4fc19aed3a26d1136155/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "56e7286442ecb2278c152c1ecbbaf8e8:61bb7a953b8a8616dcd0d516a5bb01eb"
+        },
+        {
           "channel_name": "BEIN SPORTS AQ ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
@@ -169,7 +175,13 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "HD STREAM",
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4558978_gqzm.m3u8?auth_key=1798378078-0-0-47295b8ddfc5705a68249af68f5ca4f4&token=c6630e9e92a6fec9&device=4&platform=rrty",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.44/hls/LTTTAAAAAAQQ.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
@@ -192,6 +204,16 @@
         "startTime": "27/12/2026 06:45:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "DAZN EN AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jsg6p1dxkm/out/v1/46e5384f71c148c4b05827636ae607c0/cenc.mpd",
+          "drm_key": "e2b684004aad1a78fa548357704f3616:e220cc0c7db52cc753f42e768a94ff37"
+        },
+        {
+          "channel_name": "DAZN DE AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hvit11hsax/out/v1/6c8f083a49864937a63ae371544b70ec/cenc.mpd",
+          "drm_key": "bc7d02c34c4c1869c32d3e1820fa3096:534789196847089a1fedb927b22d01fa"
+        },
         {
           "channel_name": "SPORT 1 DE AQ ",
           "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
@@ -251,8 +273,10 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "PREMIER SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
         }
       ],
       "isHot": false,
