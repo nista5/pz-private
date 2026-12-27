@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:30:45 PM 27-12-2026",
+  "last_update_time": "09:40:51 PM 27-12-2026",
   "total_matches": 83,
   "live_match": 10,
   "upcoming_match": 61,
@@ -427,9 +427,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney2/mono.m3u8?token=2c0eeb845071c4f4d1c9e24ac3111bbd1d5469e2-10-1798393504-1798375504",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney2"
+          "stream_url": "http://193.47.62.44/hls/JNNNNA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -451,7 +451,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.44/hls/JNNNNAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -558,7 +560,7 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
         "eventName": "NFL | NFL REDZONE",
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
-        "startTime": "28/12/2026 12:00:00 AM"
+        "startTime": "27/12/2026 11:55:00 PM"
       },
       "streams": [
         {
@@ -574,11 +576,6 @@
           "drm_key": "f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857"
         },
         {
-          "channel_name": "PlayZTV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62551/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
           "channel_name": "SKY MIX  DE AQ ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -586,7 +583,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_a1840db15c4c"
+      "id": "evt_ef60c1ce80dd"
     },
     {
       "status": "UPCOMING",
