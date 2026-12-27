@@ -1,57 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:50:41 AM 28-12-2026",
+  "last_update_time": "05:00:55 AM 28-12-2026",
   "total_matches": 62,
-  "live_match": 7,
-  "upcoming_match": 45,
-  "ended_match": 10,
+  "live_match": 13,
+  "upcoming_match": 38,
+  "ended_match": 11,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Darts",
-      "event_name": "Darts Vs Darts",
-      "eventInfo": {
-        "teamA": "Darts",
-        "teamB": "Darts",
-        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "eventName": "Darts Live - WM",
-        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "startTime": "28/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN SPORTS (EN)",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ooxlwvhcpk/out/v1/0d8409dd79da4982bd705a88df6eb37f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "drm_key": "7fdd29f8f7954753a4d2886c4c5be030:c78cc8902adc14fc37d3d4a6b5f2e049"
-        },
-        {
-          "channel_name": "DAZN SPORTS (DE)",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/uwigo9gxi4/out/v1/7d97524cc6cb4a4b929bbab610c50bf8/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "drm_key": "45cd54f7358ce3aa7da641ad4f5b506a:6dccb05db63eb00439c3f316c10aac4a"
-        },
-        {
-          "channel_name": "SPORT 1 DE AQ ",
-          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
-          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
-        },
-        {
-          "channel_name": "NOVA SPORT CZ AQ ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e4976c2f1cdc"
-    },
     {
       "status": "LIVE",
       "Category": "Hockey",
@@ -288,7 +242,7 @@
         {
           "channel_name": "PlayZ TV Live",
           "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/05a5a492-7458-4574-9e72-34bd05ddbdf8/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
       ],
@@ -296,7 +250,7 @@
       "id": "evt_856ebbcd2ba4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Orlando Magic Vs Milwaukee Bucks",
       "eventInfo": {
@@ -332,7 +286,7 @@
       "id": "evt_93120d796ca0"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Sacramento Kings Vs Utah Jazz",
       "eventInfo": {
@@ -362,7 +316,7 @@
       "id": "evt_9286b1a2bda1"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Cleveland Cavaliers Vs Washington Wizards",
       "eventInfo": {
@@ -386,7 +340,7 @@
       "id": "evt_5ec32e2d0fa9"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "New York Knicks Vs Brooklyn Nets",
       "eventInfo": {
@@ -416,7 +370,7 @@
       "id": "evt_1bee59e38665"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Miami Heat Vs Charlotte Hornets",
       "eventInfo": {
@@ -446,7 +400,7 @@
       "id": "evt_52ec970b1cc2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Columbus Blue Jackets Vs Edmonton Oilers",
       "eventInfo": {
@@ -475,7 +429,7 @@
       "id": "evt_1b40787a7023"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Switzerland U20 Vs Norway U20",
       "eventInfo": {
@@ -2154,6 +2108,52 @@
       ],
       "isHot": false,
       "id": "evt_24e2e6af1201"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Darts",
+      "event_name": "Darts Vs Darts",
+      "eventInfo": {
+        "teamA": "Darts",
+        "teamB": "Darts",
+        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "eventName": "Darts Live - WM",
+        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "startTime": "28/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN SPORTS (EN)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ooxlwvhcpk/out/v1/0d8409dd79da4982bd705a88df6eb37f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "7fdd29f8f7954753a4d2886c4c5be030:c78cc8902adc14fc37d3d4a6b5f2e049"
+        },
+        {
+          "channel_name": "DAZN SPORTS (DE)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/uwigo9gxi4/out/v1/7d97524cc6cb4a4b929bbab610c50bf8/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "45cd54f7358ce3aa7da641ad4f5b506a:6dccb05db63eb00439c3f316c10aac4a"
+        },
+        {
+          "channel_name": "SPORT 1 DE AQ ",
+          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
+        },
+        {
+          "channel_name": "NOVA SPORT CZ AQ ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e4976c2f1cdc"
     },
     {
       "status": "ENDED",
