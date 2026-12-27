@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:20:41 AM 27-12-2026",
+  "last_update_time": "09:31:02 AM 27-12-2026",
   "total_matches": 82,
-  "live_match": 8,
-  "upcoming_match": 33,
+  "live_match": 9,
+  "upcoming_match": 32,
   "ended_match": 41,
   "matches": [
     {
@@ -368,7 +368,7 @@
       "id": "evt_c469bf171ee8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Los Angeles Clippers Vs Memphis Grizzlies",
       "eventInfo": {
