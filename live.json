@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:30:47 AM 28-12-2026",
+  "last_update_time": "04:40:43 AM 28-12-2026",
   "total_matches": 62,
   "live_match": 8,
   "upcoming_match": 45,
@@ -370,9 +370,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=85b09846d1a8a63390d54a60a4644f997e76ed28-90-1798444810-1798390810",
+          "stream_url": "https://mycelgrid.s3.eu-north-1.amazonaws.com/kings.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba6"
+          "referer": "https://streamseast.fans/match/2602105-sacramento-kings-vs-utah-jazz"
         },
         {
           "channel_name": "HD SERVER",
@@ -400,9 +400,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=d5c89997bd8d6af5ba270dc70e7c5ee424d86081-27-1798444810-1798390810",
+          "stream_url": "https://mycelgrid.s3.eu-north-1.amazonaws.com/cavaliers.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba5"
+          "referer": "https://streamseast.fans/match/2602101-cleveland-cavaliers-vs-washington-wizards"
         }
       ],
       "isHot": false,
@@ -489,7 +489,9 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://ym9yzq.fubo18.com/disney13/mono.m3u8?token=4d4ab4c390b2c320d818ae45622febfd7862173a-3a-1798427713-1798409713",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://la18tv.su/vivo/canales.php?stream=disney13"
         }
       ],
       "isHot": false,
