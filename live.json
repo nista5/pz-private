@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:20:52 PM 27-12-2026",
-  "total_matches": 85,
+  "last_update_time": "08:30:41 PM 27-12-2026",
+  "total_matches": 84,
   "live_match": 5,
-  "upcoming_match": 68,
+  "upcoming_match": 67,
   "ended_match": 12,
   "matches": [
     {
@@ -698,28 +698,6 @@
       ],
       "isHot": false,
       "id": "evt_608e08109ef2"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "KV Mechelen Vs SV Zulte Waregem",
-      "eventInfo": {
-        "teamA": "KV Mechelen",
-        "teamB": "SV Zulte Waregem",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5044/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2933/image",
-        "eventName": "Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",
-        "startTime": "28/12/2026 12:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_026bb7ab5025"
     },
     {
       "status": "UPCOMING",
