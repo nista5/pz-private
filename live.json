@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:10:34 PM 27-12-2026",
-  "total_matches": 82,
-  "live_match": 10,
+  "last_update_time": "10:20:33 PM 27-12-2026",
+  "total_matches": 80,
+  "live_match": 9,
   "upcoming_match": 60,
-  "ended_match": 12,
+  "ended_match": 11,
   "matches": [
     {
       "status": "LIVE",
@@ -140,66 +140,6 @@
       ],
       "isHot": true,
       "id": "evt_45d513ce3312"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Benetton Treviso Vs Zebre Rugby",
-      "eventInfo": {
-        "teamA": "Benetton Treviso",
-        "teamB": "Zebre Rugby",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21798/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/75331/image",
-        "eventName": "United Rugby Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-        "startTime": "27/12/2026 07:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_cd520b328d52"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Cremonese Vs Ascoli",
-      "eventInfo": {
-        "teamA": "Cremonese",
-        "teamB": "Ascoli",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2761/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2707/image",
-        "eventName": "Serie B",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-        "startTime": "27/12/2026 08:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel7.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/KVVVAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798374832-0-0-1548c1809028d74f6f99c9072b0f022a",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_bed6a906671a"
     },
     {
       "status": "LIVE",
@@ -341,6 +281,12 @@
           "channel_name": "SPORTDIGITAL FUSSBALL AQ ",
           "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
           "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.44/hls/JRRRAAAAQ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -369,6 +315,11 @@
         {
           "channel_name": "SPORTDIGITAL+ 1 FHD",
           "stream_url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8"
+        },
+        {
+          "channel_name": "CANAL11 SPORTS HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63461/load-playlist-multi?",
+          "referer": "https://gooz.aapmains.net"
         },
         {
           "channel_name": "TAPMAD - AQ",
@@ -408,7 +359,7 @@
       "id": "evt_a9a175d170a4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Cesena Vs Pisa",
       "eventInfo": {
@@ -453,7 +404,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558717_gqzm.m3u8?auth_key=1798390191-0-0-14ead0b31de757872c503febb2154875&token=b6c38ec54a50d6de&device=4&platform=rrty",
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558717_gqzm.m3u8?auth_key=1798391431-0-0-a9ea574abc2c95de5d067529c72fc52c&token=79cc71b3ffb904df&device=4&platform=rrty",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
@@ -1383,6 +1334,66 @@
       ],
       "isHot": false,
       "id": "evt_ee7b62955bd3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Cricket",
+      "event_name": "South Africa Vs England",
+      "eventInfo": {
+        "teamA": "South Africa",
+        "teamB": "England",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+        "eventName": "Basil D'Oliveira Trophy",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+        "startTime": "28/12/2026 02:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
+          "drm_key": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "channel_name": "SKY CRICKET - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "user_agent": "Mozilla"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
+          "drm_key": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
+        },
+        {
+          "channel_name": "EUROSPORT EN AQ",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "referer": "https://tapmad.com/"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/QAQAQAAAAAa.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "FANCODE AQ (IND) ",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8",
+          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+          "referer": "https://fancode.com/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_24d73c9e9e24"
     },
     {
       "status": "UPCOMING",
@@ -2410,66 +2421,6 @@
       ],
       "isHot": false,
       "id": "evt_48b02e89fb11"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "South Africa Vs England",
-      "eventInfo": {
-        "teamA": "South Africa",
-        "teamB": "England",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-        "eventName": "Basil D'Oliveira Trophy",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-        "startTime": "27/12/2026 02:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
-          "drm_key": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
-        },
-        {
-          "channel_name": "FANCODE - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "channel_name": "SKY CRICKET - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "user_agent": "Mozilla"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
-          "drm_key": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
-        },
-        {
-          "channel_name": "EUROSPORT EN AQ",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-          "referer": "https://tapmad.com/"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/QAQAQAAAAAa.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "FANCODE AQ (IND) ",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8",
-          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-          "referer": "https://fancode.com/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6ce21bfcbad8"
     },
     {
       "status": "ENDED",
