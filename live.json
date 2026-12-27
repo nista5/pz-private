@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:50:34 PM 27-12-2026",
+  "last_update_time": "03:00:43 PM 27-12-2026",
   "total_matches": 89,
-  "live_match": 3,
-  "upcoming_match": 79,
+  "live_match": 4,
+  "upcoming_match": 78,
   "ended_match": 7,
   "matches": [
     {
@@ -168,7 +168,7 @@
       "id": "evt_9a417be3e975"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Adelaide United Vs Central Coast Mariners",
       "eventInfo": {
@@ -1514,9 +1514,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.59/hls/VRVRVRAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=5ddd1a1f3912575d301b8b7d6b6310b9fda3af17-8a-1798389015-1798335015",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba12"
         }
       ],
       "isHot": false,
@@ -1538,9 +1538,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.59/hls/VRVRVRAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=fc2a1efd793f7ecb34476c2c84dd0c3df4f4cac3-a7-1798389014-1798335014",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba11"
         }
       ],
       "isHot": false,
