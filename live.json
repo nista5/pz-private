@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:01:16 AM 28-12-2026",
-  "total_matches": 69,
-  "live_match": 12,
-  "upcoming_match": 46,
+  "last_update_time": "03:10:47 AM 28-12-2026",
+  "total_matches": 66,
+  "live_match": 10,
+  "upcoming_match": 45,
   "ended_match": 11,
   "matches": [
     {
@@ -72,66 +72,6 @@
       ],
       "isHot": false,
       "id": "evt_ef60c1ce80dd"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Miami Dolphins Vs Los Angeles Chargers",
-      "eventInfo": {
-        "teamA": "Miami Dolphins",
-        "teamB": "Los Angeles Chargers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4287/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4429/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "28/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NFL GAMEPASS (Multi-Audio)",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/okssden9et/out/v1/1fc43acd0e3242428ee20872337dedde/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "c0ac08d0227af6a4a174dce33f582035:79bf1770e37313bc00e0cc5651c3656e"
-        },
-        {
-          "channel_name": "TSN ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
-          "drm_key": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b"
-        },
-        {
-          "channel_name": "NFL GAMEPASS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5eutgnvnf/out/v1/14460498fbfa4d3096ae4ad2730c5f39/cenc.mpd",
-          "drm_key": "f39f326349332c7dac504d7fb43cf9aa:b11d359b3f1158e3d4037df7acaffca2"
-        },
-        {
-          "channel_name": "PLAYZ TV LIVE ",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63489/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "PlayZ TV NFL HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63489/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 1 HD [USA]",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63477/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 2 HD [USA]",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63478/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.59/hls/LILILIA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c0fc41f0484a"
     },
     {
       "status": "LIVE",
@@ -269,116 +209,6 @@
       ],
       "isHot": false,
       "id": "evt_b5db22e73166"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "New Orleans Saints Vs Arizona Cardinals",
-      "eventInfo": {
-        "teamA": "New Orleans Saints",
-        "teamB": "Arizona Cardinals",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4425/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4412/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "28/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FOX NFL (Multi-Audio)",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/0ovn3akrng/out/v1/962edd7a263e4fc280b39519e192be5a/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "b089235f64a17017cca8cf32d83f070a:94fe146490d5a144e9be26ad7591feb5"
-        },
-        {
-          "channel_name": "NFL GAMEPASS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zfkjv9vzgn/out/v1/68c9f5e2171c4b5a9d04200ce2eba02b/cenc.mpd",
-          "drm_key": "e29df6f6cc012166e2dd66991a85d22d:846c35aeb8baa55def83cb5da8a16c9b"
-        },
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63484/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "PlayZ TV NFL HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63484/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 1 HD [USA]",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63482/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 2 HD [USA]",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63481/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.55/hls/KIKIKIA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f326cf1eb363"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Atlanta Falcons Vs Tampa Bay Buccaneers",
-      "eventInfo": {
-        "teamA": "Atlanta Falcons",
-        "teamB": "Tampa Bay Buccaneers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4393/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4388/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "28/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NFL GAMEPASS (Multi-Audio)",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ti7msobtwb/out/v1/686f37c905aa4ca9b05ee43605ea5104/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "b393410d98c169735dda641fd0e814b7:aa9a0bb592eb382a851b294c84fcbabb"
-        },
-        {
-          "channel_name": "NFL GAMEPASS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dqrexwdnws/out/v1/f5a53bb7bfc64f86b9c6905d9822fb6d/cenc.mpd",
-          "drm_key": "14f766d6f48e6b84794833d41823e802:908488182e6281b7c65b8e4ef855a87a"
-        },
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63487/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "PlayZ TV NFL HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63487/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 1 HD [USA]",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63474/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 2 HD [USA]",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63473/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.59/hls/LILILI.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_955da5751fa6"
     },
     {
       "status": "LIVE",
@@ -590,7 +420,7 @@
       "id": "evt_8faf741af9a6"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Las Vegas Raiders Vs Tennessee Titans",
       "eventInfo": {
@@ -611,8 +441,8 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63501/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent%3DMozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A146.0%29+Gecko%2F20100101+Firefox%2F146.0"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63501/load-playlist?",
+          "referer": "https://gooz.aapmains.net"
         }
       ],
       "isHot": false,
@@ -640,9 +470,9 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=6926ff38c2f24611f91bfe515e984399cfe4ab8c-da-1798444825-1798390825",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-ecb5bbfc974847e47cc7.m3u8?cdn=1",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=canal5mx"
+          "referer": "https://sportsbite.org"
         }
       ],
       "isHot": false,
