@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:40:35 PM 27-12-2026",
+  "last_update_time": "05:50:34 PM 27-12-2026",
   "total_matches": 88,
   "live_match": 3,
   "upcoming_match": 76,
@@ -140,6 +140,12 @@
         "startTime": "27/12/2026 05:30:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "SERIE BKT AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vusflsfolk/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "320ecc1d791469aa3285967494309d62:b6ee72c9bab0fc30444e615f55a616c9"
+        },
         {
           "channel_name": "HD SERVER",
           "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel13.flv",
