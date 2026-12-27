@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:40:43 AM 28-12-2026",
+  "last_update_time": "04:50:41 AM 28-12-2026",
   "total_matches": 62,
-  "live_match": 8,
+  "live_match": 7,
   "upcoming_match": 45,
-  "ended_match": 9,
+  "ended_match": 10,
   "matches": [
     {
       "status": "LIVE",
@@ -51,29 +51,6 @@
       ],
       "isHot": false,
       "id": "evt_e4976c2f1cdc"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Munster Vs Leinster Rugby",
-      "eventInfo": {
-        "teamA": "Munster",
-        "teamB": "Leinster Rugby",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4203/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4210/image",
-        "eventName": "United Rugby Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-        "startTime": "28/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_76b587da8d8c"
     },
     {
       "status": "LIVE",
@@ -311,7 +288,7 @@
         {
           "channel_name": "PlayZ TV Live",
           "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/05a5a492-7458-4574-9e72-34bd05ddbdf8/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
       ],
@@ -334,9 +311,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=830d995e838f7400fbe38346e41454d70c7a2b9e-ed-1798444809-1798390809",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba4"
+          "stream_url": "http://193.47.62.41/hls/ZZZZA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -370,9 +347,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://mycelgrid.s3.eu-north-1.amazonaws.com/kings.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamseast.fans/match/2602105-sacramento-kings-vs-utah-jazz"
+          "stream_url": "http://193.47.62.44/hls/IIIIA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -400,9 +377,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://mycelgrid.s3.eu-north-1.amazonaws.com/cavaliers.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamseast.fans/match/2602101-cleveland-cavaliers-vs-washington-wizards"
+          "stream_url": "http://193.47.62.41/hls/ZZZZ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -424,9 +401,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=3a5d8f282daf8c2b10b88ee323dd9703ba94464d-46-1798444808-1798390808",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba3"
+          "stream_url": "http://193.47.62.59/hls/SSSS.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -454,9 +431,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=b4b716ccf846e686c49512df9edbc0f7c389d208-fa-1798444807-1798390807",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba2"
+          "stream_url": "http://193.47.62.44/hls/IIII.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -536,9 +513,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=8bb6556f3c645d6afd8108f87f58ab3e123289ef-b9-1798444812-1798390812",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba8"
+          "stream_url": "http://193.47.62.41/hls/ZZZZAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -566,9 +543,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=2ffbbc5bdf140067f0a6872a33157de83f2993aa-c4-1798444811-1798390811",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba7"
+          "stream_url": "http://193.47.62.59/hls/SSSSA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -719,9 +696,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=ac400214a45fce5146ef6742d2249caefd41160c-d9-1798444813-1798390813",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba9"
+          "stream_url": "http://193.47.62.44/hls/IIIIAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -819,9 +796,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=434ea6096e30a7affbdf34ff4e05fd5ad299d9d9-3a-1798444814-1798390814",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba10"
+          "stream_url": "http://193.47.62.59/hls/SSSSAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -877,9 +854,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=a5a710aeb77fb24bd0f4813d9ad6466bfd38edb7-79-1798444815-1798390815",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba12"
+          "stream_url": "http://193.47.62.44/hls/IIIIAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -907,9 +884,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=61740aa741d3562f887ec5ed50e9f60e4fd6f4b7-5f-1798444814-1798390814",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba11"
+          "stream_url": "http://193.47.62.41/hls/ZZZZAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         },
         {
           "channel_name": "HD SERVER",
@@ -2177,6 +2154,29 @@
       ],
       "isHot": false,
       "id": "evt_24e2e6af1201"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Rugby",
+      "event_name": "Munster Vs Leinster Rugby",
+      "eventInfo": {
+        "teamA": "Munster",
+        "teamB": "Leinster Rugby",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4203/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4210/image",
+        "eventName": "United Rugby Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
+        "startTime": "28/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PREMIER ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_76b587da8d8c"
     }
   ]
 }
