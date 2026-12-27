@@ -1,46 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:50:45 AM 27-12-2026",
+  "last_update_time": "06:00:54 AM 27-12-2026",
   "total_matches": 84,
-  "live_match": 6,
-  "upcoming_match": 48,
-  "ended_match": 30,
+  "live_match": 12,
+  "upcoming_match": 41,
+  "ended_match": 31,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "North Carolina Tar Heels Vs Illinois Fighting Illini",
-      "eventInfo": {
-        "teamA": "North Carolina Tar Heels",
-        "teamB": "Illinois Fighting Illini",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4307/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4293/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "27/12/2026 02:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.41/hls/C666A.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63434/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e485fb95b00c"
-    },
     {
       "status": "LIVE",
       "Category": "Hockey",
@@ -206,7 +171,7 @@
       "id": "evt_88c227aebb66"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Orlando Magic Vs Toronto Raptors",
       "eventInfo": {
@@ -236,7 +201,7 @@
       "id": "evt_420c306ee41d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Carolina Hurricanes Vs Pittsburgh Penguins",
       "eventInfo": {
@@ -260,7 +225,7 @@
       "id": "evt_0d6a8f883a9b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Nashville Predators Vs Detroit Red Wings",
       "eventInfo": {
@@ -284,7 +249,7 @@
       "id": "evt_939dffc7e369"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Minnesota Wild Vs Winnipeg Jets",
       "eventInfo": {
@@ -308,7 +273,7 @@
       "id": "evt_eacbb4c3a958"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Montréal Canadiens Vs Toronto Maple Leafs",
       "eventInfo": {
@@ -332,7 +297,7 @@
       "id": "evt_23b10687d271"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Buffalo Sabres Vs New Jersey Devils",
       "eventInfo": {
@@ -356,7 +321,7 @@
       "id": "evt_d57239f0c3fb"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Boston Bruins Vs New York Islanders",
       "eventInfo": {
@@ -2853,6 +2818,41 @@
       ],
       "isHot": true,
       "id": "evt_225a1b965ee8"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "North Carolina Tar Heels Vs Illinois Fighting Illini",
+      "eventInfo": {
+        "teamA": "North Carolina Tar Heels",
+        "teamB": "Illinois Fighting Illini",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4307/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4293/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "27/12/2026 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.41/hls/C666A.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63434/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e485fb95b00c"
     },
     {
       "status": "ENDED",
