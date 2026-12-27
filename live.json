@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:40:41 AM 28-12-2026",
+  "last_update_time": "02:50:46 AM 28-12-2026",
   "total_matches": 71,
-  "live_match": 15,
+  "live_match": 14,
   "upcoming_match": 46,
-  "ended_match": 10,
+  "ended_match": 11,
   "matches": [
     {
       "status": "LIVE",
@@ -468,36 +468,6 @@
     {
       "status": "LIVE",
       "Category": "Football",
-      "event_name": "Sampdoria Vs Hellas Verona",
-      "eventInfo": {
-        "teamA": "Sampdoria",
-        "teamB": "Hellas Verona",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2711/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2701/image",
-        "eventName": "Serie B",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
-        "startTime": "28/12/2026 12:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel4.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/SIIIIA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_aa7bcb4fb77d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
       "event_name": "Crystal Palace Vs Arsenal",
       "eventInfo": {
         "teamA": "Crystal Palace",
@@ -774,7 +744,8 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63501/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent%3DMozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A146.0%29+Gecko%2F20100101+Firefox%2F146.0"
         }
       ],
       "isHot": false,
@@ -2644,6 +2615,36 @@
       ],
       "isHot": false,
       "id": "evt_3cd19677d98d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Sampdoria Vs Hellas Verona",
+      "eventInfo": {
+        "teamA": "Sampdoria",
+        "teamB": "Hellas Verona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2711/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2701/image",
+        "eventName": "Serie B",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+        "startTime": "28/12/2026 12:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel4.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/SIIIIA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_aa7bcb4fb77d"
     }
   ]
 }
