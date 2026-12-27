@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:50:57 AM 28-12-2026",
+  "last_update_time": "02:00:57 AM 28-12-2026",
   "total_matches": 71,
-  "live_match": 14,
-  "upcoming_match": 49,
+  "live_match": 15,
+  "upcoming_match": 48,
   "ended_match": 8,
   "matches": [
     {
@@ -688,7 +688,7 @@
       "id": "evt_76b587da8d8c"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Chicago Blackhawks Vs Philadelphia Flyers",
       "eventInfo": {
@@ -776,10 +776,14 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.44/hls/LZZZA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
         }
       ],
       "isHot": false,
@@ -1052,8 +1056,9 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
         }
       ],
       "isHot": false,
@@ -1397,8 +1402,14 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
         }
       ],
       "isHot": false,
