@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:10:30 PM 27-12-2026",
+  "last_update_time": "02:20:37 PM 27-12-2026",
   "total_matches": 90,
-  "live_match": 2,
-  "upcoming_match": 80,
+  "live_match": 3,
+  "upcoming_match": 79,
   "ended_match": 8,
   "matches": [
     {
@@ -108,7 +108,7 @@
       "id": "evt_6ce21bfcbad8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Sydney Thunder Vs Melbourne Renegades",
       "eventInfo": {
