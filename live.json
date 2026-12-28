@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:10:37 AM 28-12-2026",
+  "last_update_time": "07:20:37 AM 28-12-2026",
   "total_matches": 62,
-  "live_match": 18,
-  "upcoming_match": 30,
+  "live_match": 19,
+  "upcoming_match": 29,
   "ended_match": 14,
   "matches": [
     {
@@ -575,7 +575,7 @@
       "id": "evt_86f3af9c3cfe"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Dallas Cowboys Vs Jacksonville Jaguars",
       "eventInfo": {
