@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:50:40 AM 28-12-2026",
+  "last_update_time": "06:01:12 AM 28-12-2026",
   "total_matches": 62,
-  "live_match": 12,
-  "upcoming_match": 38,
+  "live_match": 17,
+  "upcoming_match": 33,
   "ended_match": 12,
   "matches": [
     {
@@ -411,7 +411,7 @@
       "id": "evt_6b046d4204ee"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "San Antonio Spurs Vs Atlanta Hawks",
       "eventInfo": {
@@ -441,7 +441,7 @@
       "id": "evt_e87f3ceed3ab"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Detroit Pistons Vs Portland Trail Blazers",
       "eventInfo": {
@@ -471,7 +471,7 @@
       "id": "evt_f43b88633a54"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Montréal Canadiens Vs Dallas Stars",
       "eventInfo": {
@@ -495,7 +495,7 @@
       "id": "evt_ed6ca42a463f"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "New York Islanders Vs Ottawa Senators",
       "eventInfo": {
@@ -519,7 +519,7 @@
       "id": "evt_c48fb6f3bfd6"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "New Jersey Devils Vs Boston Bruins",
       "eventInfo": {
@@ -693,9 +693,9 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=c7487ea0f5a92fb17482b419148f6bfa0f1c6895-2b-1798444826-1798390826",
+          "stream_url": "https://11.ftlly.com:443/disney18/mono.m3u8?token=5d78f67358c91743202d0a01e4108dc92b8b39c7-a4-1798433107-1798415107",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=espn2"
+          "referer": "https://tvf90.com/1.php?stream=disney18"
         }
       ],
       "isHot": false,
