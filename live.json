@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:00:48 PM 28-12-2026",
-  "total_matches": 79,
+  "last_update_time": "01:10:36 PM 28-12-2026",
+  "total_matches": 83,
   "live_match": 1,
-  "upcoming_match": 68,
-  "ended_match": 10,
+  "upcoming_match": 73,
+  "ended_match": 9,
   "matches": [
     {
       "status": "LIVE",
@@ -140,8 +140,44 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.55/hls/IBBB.m3u8",
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
+          "drm_key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
+          "drm_key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+        },
+        {
+          "channel_name": "EUROSPORT EN AQ ",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "SandBrix - HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251280_english_hls_ad752d62b997409_7ta-di_h264/index.m3u8",
+          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+          "referer": "https://fancode.com/"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/FRFRFRa.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
@@ -329,6 +365,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Virginia Tech Hokies Vs Army Knights",
+      "eventInfo": {
+        "teamA": "Virginia Tech Hokies",
+        "teamB": "Army Knights",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4336/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4351/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "29/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ab139d34d069"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Hockey",
       "event_name": "Slovakia U20 Vs USA U20",
       "eventInfo": {
@@ -373,6 +431,28 @@
       ],
       "isHot": false,
       "id": "evt_117abf8dd503"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Arizona Wildcats Vs Duke Blue Devils",
+      "eventInfo": {
+        "teamA": "Arizona Wildcats",
+        "teamB": "Duke Blue Devils",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4343/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4296/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "29/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_30e7a311ee67"
     },
     {
       "status": "UPCOMING",
@@ -1323,6 +1403,72 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Ettifaq Vs Al-Fayha",
+      "eventInfo": {
+        "teamA": "Al-Ettifaq",
+        "teamB": "Al-Fayha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "31/12/2026 07:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_99f3437c537b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Kholood Vs Al-Hazem",
+      "eventInfo": {
+        "teamA": "Al-Kholood",
+        "teamB": "Al-Hazem",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/269199/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "31/12/2026 09:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bd8f47002dcb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Ittihad Vs Al-Taawoun",
+      "eventInfo": {
+        "teamA": "Al-Ittihad",
+        "teamB": "Al-Taawoun",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/56021/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "31/12/2026 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9e5c5a2306cf"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Mixed Martial Arts",
       "event_name": "ONE  Vs ONE",
       "eventInfo": {
@@ -2131,66 +2277,6 @@
       ],
       "isHot": false,
       "id": "evt_2cf04353a95f"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "Sydney Thunder Vs Melbourne Renegades",
-      "eventInfo": {
-        "teamA": "Sydney Thunder",
-        "teamB": "Melbourne Renegades",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "27/12/2026 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
-          "drm_key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd",
-          "drm_key": "00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        },
-        {
-          "channel_name": "EUROSPORT EN AQ ",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "SandBrix - HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251280_english_hls_ad752d62b997409_7ta-di_h264/index.m3u8",
-          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-          "referer": "https://fancode.com/"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/FRFRFRa.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_9a417be3e975"
     },
     {
       "status": "ENDED",
