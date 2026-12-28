@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:30:49 AM 29-12-2026",
+  "last_update_time": "03:40:37 AM 29-12-2026",
   "total_matches": 96,
   "live_match": 5,
   "upcoming_match": 85,
@@ -234,7 +234,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-00005335412de50ea77d.m3u8?cdn=1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://sportsbite.org"
         }
       ],
       "isHot": false,
@@ -479,10 +481,6 @@
         {
           "channel_name": "PLAYZ TV",
           "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM BK",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
