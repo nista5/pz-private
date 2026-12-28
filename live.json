@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:31:12 AM 29-12-2026",
+  "last_update_time": "02:40:42 AM 29-12-2026",
   "total_matches": 96,
   "live_match": 5,
   "upcoming_match": 86,
@@ -477,7 +477,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com:443/nba1/mono.m3u8?token=52746ed0c774de9dd187a25d3763a66e1f6eb5af-8e-1798487105-1798469105",
+          "stream_url": "https://khala.futvivosk.com:443/nba1/mono.m3u8?token=094039c1f37e813ddf82b5ecad10c5abc719e6cd-c3-1798506905-1798488905",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamtp99a.sbs/global1.php?stream=nba1"
         },
@@ -610,7 +610,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com:443/nba3/mono.m3u8?token=76c79e7bdc54931455ef5fe9bb17680e10009708-a3-1798487105-1798469105",
+          "stream_url": "https://khala.futvivosk.com:443/nba3/mono.m3u8?token=0a0b632403751929c16a6a70b0e1d71507309b72-7a-1798506905-1798488905",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamtp99a.sbs/global1.php?stream=nba3"
         },
