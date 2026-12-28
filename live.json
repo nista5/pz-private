@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:10:39 PM 28-12-2026",
+  "last_update_time": "04:20:43 PM 28-12-2026",
   "total_matches": 86,
-  "live_match": 4,
+  "live_match": 3,
   "upcoming_match": 74,
-  "ended_match": 8,
+  "ended_match": 9,
   "matches": [
     {
       "status": "LIVE",
@@ -104,29 +104,6 @@
       ],
       "isHot": false,
       "id": "evt_24d73c9e9e24"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Sydney FC Vs Macarthur FC",
-      "eventInfo": {
-        "teamA": "Sydney FC",
-        "teamB": "Macarthur FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5971/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
-        "eventName": "A-League Men",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "28/12/2026 02:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0a97bfd1bdaf"
     },
     {
       "status": "LIVE",
@@ -2434,6 +2411,29 @@
       ],
       "isHot": false,
       "id": "evt_e4976c2f1cdc"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Sydney FC Vs Macarthur FC",
+      "eventInfo": {
+        "teamA": "Sydney FC",
+        "teamB": "Macarthur FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5971/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
+        "eventName": "A-League Men",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "28/12/2026 02:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0a97bfd1bdaf"
     }
   ]
 }
