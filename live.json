@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:20:36 PM 28-12-2026",
-  "total_matches": 87,
+  "last_update_time": "11:30:48 PM 28-12-2026",
+  "total_matches": 85,
   "live_match": 2,
   "upcoming_match": 73,
-  "ended_match": 12,
+  "ended_match": 10,
   "matches": [
     {
       "status": "LIVE",
@@ -89,14 +89,9 @@
           "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
         },
         {
-          "channel_name": "FLO SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
-          "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
-        },
-        {
           "channel_name": "STAN SPORTS AQ (AUS) ",
-          "stream_url": "https://fastlylive.stan.video/out/v1/live/live-7472580B/CENCxALL/timeline.mpd",
-          "drm_key": "61bfe4de64ac3486a9bbec2d5cc07c37:f49c50669f419c2b3d5f0f26c338add7"
+          "stream_url": "https://awslive.stan.video/out/v1/live/live-7472587B/CENCxALL/timeline.mpd",
+          "drm_key": "b9a221bcb9c83134b62f2555ed14d9a2:964fbf02252441107af696cb69fb8039"
         },
         {
           "channel_name": "SD STREAM",
@@ -107,50 +102,6 @@
       ],
       "isHot": false,
       "id": "evt_eb8478e62c85"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Al Ahly FC Vs Al-Ittihad Alexandria",
-      "eventInfo": {
-        "teamA": "Al Ahly FC",
-        "teamB": "Al-Ittihad Alexandria",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6910/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/35187/image",
-        "eventName": "Egyptian Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-        "startTime": "29/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4d0f12a61ca8"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Canal SC Vs Suez Petrojet FC",
-      "eventInfo": {
-        "teamA": "Canal SC",
-        "teamB": "Suez Petrojet FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/134190/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43567/image",
-        "eventName": "Egyptian Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-        "startTime": "29/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c607faf8ba3f"
     },
     {
       "status": "UPCOMING",
@@ -187,6 +138,52 @@
       ],
       "isHot": false,
       "id": "evt_215f6d686376"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al Ahly FC Vs Al-Ittihad Alexandria",
+      "eventInfo": {
+        "teamA": "Al Ahly FC",
+        "teamB": "Al-Ittihad Alexandria",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6910/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35187/image",
+        "eventName": "Egyptian Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
+        "startTime": "29/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel24.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4d0f12a61ca8"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Canal SC Vs Suez Petrojet FC",
+      "eventInfo": {
+        "teamA": "Canal SC",
+        "teamB": "Suez Petrojet FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/134190/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43567/image",
+        "eventName": "Egyptian Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
+        "startTime": "29/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c607faf8ba3f"
     },
     {
       "status": "UPCOMING",
@@ -2559,77 +2556,6 @@
       ],
       "isHot": false,
       "id": "evt_f678f38d2202"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Arab Contractors FC Vs Abu Qir Fertilizers SC",
-      "eventInfo": {
-        "teamA": "Arab Contractors FC",
-        "teamB": "Abu Qir Fertilizers SC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/42365/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/276648/image",
-        "eventName": "Egyptian Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-        "startTime": "28/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=c18ebba604663f3d211bef6a35671f00&wsABSTime=1798504648",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798461183-0-0-e40bcaf112b282e4ba682a28951bf21e",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.50/hls/I555AAAAAQQQQ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3eb79c24b018"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "El Gouna FC Vs Ghazl El Mahalla FC",
-      "eventInfo": {
-        "teamA": "El Gouna FC",
-        "teamB": "Ghazl El Mahalla FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43565/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/58319/image",
-        "eventName": "Egyptian Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-        "startTime": "28/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/307240.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        },
-        {
-          "channel_name": "FHD STREAM",
-          "stream_url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
-          "referer": "https://live.chuoichien.tv/"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.50/hls/I555AAAAAQQQQQ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c0b254990ddb"
     }
   ]
 }
