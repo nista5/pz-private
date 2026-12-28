@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:50:46 PM 28-12-2026",
+  "last_update_time": "12:00:50 AM 29-12-2026",
   "total_matches": 85,
-  "live_match": 2,
-  "upcoming_match": 74,
+  "live_match": 5,
+  "upcoming_match": 71,
   "ended_match": 9,
   "matches": [
     {
@@ -104,7 +104,7 @@
       "id": "evt_eb8478e62c85"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "CS Marítimo Vs Sporting Braga",
       "eventInfo": {
@@ -140,7 +140,7 @@
       "id": "evt_215f6d686376"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al Ahly FC Vs Al-Ittihad Alexandria",
       "eventInfo": {
@@ -164,7 +164,7 @@
       "id": "evt_4d0f12a61ca8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Canal SC Vs Suez Petrojet FC",
       "eventInfo": {
