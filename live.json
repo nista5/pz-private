@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:00:53 AM 28-12-2026",
+  "last_update_time": "07:10:37 AM 28-12-2026",
   "total_matches": 62,
   "live_match": 18,
   "upcoming_match": 30,
@@ -614,9 +614,9 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://11.ftlly.com:443/disney18/mono.m3u8?token=5d78f67358c91743202d0a01e4108dc92b8b39c7-a4-1798433107-1798415107",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-d7c7b02ae08ae2548936.m3u8?cdn=1",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://tvf90.com/1.php?stream=disney18"
+          "referer": "https://sportsbite.org"
         }
       ],
       "isHot": false,
