@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:20:37 AM 28-12-2026",
+  "last_update_time": "07:30:49 AM 28-12-2026",
   "total_matches": 62,
-  "live_match": 19,
-  "upcoming_match": 29,
+  "live_match": 21,
+  "upcoming_match": 27,
   "ended_match": 14,
   "matches": [
     {
@@ -623,7 +623,7 @@
       "id": "evt_e83552341cec"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Golden State Warriors Vs Minnesota Timberwolves",
       "eventInfo": {
@@ -653,7 +653,7 @@
       "id": "evt_ce5e3cb040ef"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Germany U20 Vs Finland U20",
       "eventInfo": {
