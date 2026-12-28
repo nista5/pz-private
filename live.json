@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:40:33 PM 28-12-2026",
-  "total_matches": 57,
+  "last_update_time": "12:50:37 PM 28-12-2026",
+  "total_matches": 79,
   "live_match": 1,
-  "upcoming_match": 46,
+  "upcoming_match": 68,
   "ended_match": 10,
   "matches": [
     {
@@ -727,6 +727,336 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Wrexham Vs Blackburn Rovers",
+      "eventInfo": {
+        "teamA": "Wrexham",
+        "teamB": "Blackburn Rovers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ef7d14387ba9"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Tottenham Hotspur Vs Brighton & Hove Albion",
+      "eventInfo": {
+        "teamA": "Tottenham Hotspur",
+        "teamB": "Brighton & Hove Albion",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/33/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/30/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "30/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6f6a5d32b716"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Hull City Vs Leeds United",
+      "eventInfo": {
+        "teamA": "Hull City",
+        "teamB": "Leeds United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "30/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_48a5f643c8ae"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Middlesbrough Vs Bolton Wanderers",
+      "eventInfo": {
+        "teamA": "Middlesbrough",
+        "teamB": "Bolton Wanderers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/36/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/5/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a1403779e726"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Millwall Vs Portsmouth",
+      "eventInfo": {
+        "teamA": "Millwall",
+        "teamB": "Portsmouth",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9ac178abcf69"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Bristol City Vs Stoke City",
+      "eventInfo": {
+        "teamA": "Bristol City",
+        "teamB": "Stoke City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/58/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/29/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_491e6200c99d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Burnley Vs Lincoln City",
+      "eventInfo": {
+        "teamA": "Burnley",
+        "teamB": "Lincoln City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/92/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_44f6f84f2b51"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Derby County Vs Sheffield United",
+      "eventInfo": {
+        "teamA": "Derby County",
+        "teamB": "Sheffield United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/27/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/15/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3ef43079ede9"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "West Bromwich Albion Vs Preston North End",
+      "eventInfo": {
+        "teamA": "West Bromwich Albion",
+        "teamB": "Preston North End",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/8/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/21/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7560a6d5bf6d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Watford Vs Wolverhampton",
+      "eventInfo": {
+        "teamA": "Watford",
+        "teamB": "Wolverhampton",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ee616bae6bc5"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Norwich City Vs Charlton Athletic",
+      "eventInfo": {
+        "teamA": "Norwich City",
+        "teamB": "Charlton Athletic",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/263/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/47/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b03cfd346753"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Swansea City Vs Queens Park Rangers",
+      "eventInfo": {
+        "teamA": "Swansea City",
+        "teamB": "Queens Park Rangers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/74/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8d0b4364d9c8"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Birmingham City Vs Cardiff City",
+      "eventInfo": {
+        "teamA": "Birmingham City",
+        "teamB": "Cardiff City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0e922c812d1d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Everton Vs Manchester City",
+      "eventInfo": {
+        "teamA": "Everton",
+        "teamB": "Manchester City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/48/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "30/12/2026 02:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_29b1c99feab1"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Southampton Vs West Ham United",
+      "eventInfo": {
+        "teamA": "Southampton",
+        "teamB": "West Ham United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/37/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 02:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_97f44da3824a"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "WWE",
       "event_name": "WWE NXT Vs WWE NXT",
       "eventInfo": {
@@ -782,6 +1112,172 @@
       ],
       "isHot": false,
       "id": "evt_3e764713babb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Newcastle United Vs Nottingham Forest",
+      "eventInfo": {
+        "teamA": "Newcastle United",
+        "teamB": "Nottingham Forest",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/14/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "31/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney3/mono.m3u8?token=421de7a00dc0bd0d003fa53e6c422c995c7c7765-9c-1798433106-1798415106",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney3"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_10c895aa1f0d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Fulham Vs Arsenal",
+      "eventInfo": {
+        "teamA": "Fulham",
+        "teamB": "Arsenal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "31/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney4/mono.m3u8?token=4225fd0a1a78279c048a1f119b2267fec947cb83-6a-1798433106-1798415106",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney4"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d745c1e9ae9a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Crystal Palace Vs Bournemouth",
+      "eventInfo": {
+        "teamA": "Crystal Palace",
+        "teamB": "Bournemouth",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/60/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "31/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney4/mono.m3u8?token=4225fd0a1a78279c048a1f119b2267fec947cb83-6a-1798433106-1798415106",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney4"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_df3be4b15b44"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Manchester United Vs Sunderland",
+      "eventInfo": {
+        "teamA": "Manchester United",
+        "teamB": "Sunderland",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/35/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "31/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney3/mono.m3u8?token=421de7a00dc0bd0d003fa53e6c422c995c7c7765-9c-1798433106-1798415106",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney3"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e8be04eac29f"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Coventry City Vs Brentford",
+      "eventInfo": {
+        "teamA": "Coventry City",
+        "teamB": "Brentford",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/11/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/50/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "31/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=ee8e78e957d1cb17f8b18cc73ddf88ecfab38198-f5-1798433105-1798415105",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney1"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7e3841532299"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Ipswich Town Vs Chelsea",
+      "eventInfo": {
+        "teamA": "Ipswich Town",
+        "teamB": "Chelsea",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/32/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "31/12/2026 02:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=ee8e78e957d1cb17f8b18cc73ddf88ecfab38198-f5-1798433105-1798415105",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney1"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d6ac375b8f30"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Aston Villa Vs Liverpool FC",
+      "eventInfo": {
+        "teamA": "Aston Villa",
+        "teamB": "Liverpool FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/40/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "31/12/2026 02:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e79ba73f8616"
     },
     {
       "status": "UPCOMING",
