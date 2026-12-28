@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:40:42 AM 29-12-2026",
+  "last_update_time": "02:50:37 AM 29-12-2026",
   "total_matches": 96,
-  "live_match": 5,
-  "upcoming_match": 86,
+  "live_match": 6,
+  "upcoming_match": 85,
   "ended_match": 5,
   "matches": [
     {
@@ -207,7 +207,7 @@
       "id": "evt_ef3b1c3ddde4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "FC Porto Vs CD Nacional",
       "eventInfo": {
@@ -310,12 +310,7 @@
         "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
         "startTime": "29/12/2026 06:00:00 AM"
       },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
+      "streams": [],
       "isHot": false,
       "id": "evt_8b0d5b7e0639"
     },
