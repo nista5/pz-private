@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:50:35 PM 28-12-2026",
+  "last_update_time": "09:00:49 PM 28-12-2026",
   "total_matches": 87,
-  "live_match": 1,
-  "upcoming_match": 75,
+  "live_match": 4,
+  "upcoming_match": 72,
   "ended_match": 11,
   "matches": [
     {
@@ -51,7 +51,7 @@
       "id": "evt_f678f38d2202"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Arab Contractors FC Vs Abu Qir Fertilizers SC",
       "eventInfo": {
@@ -73,7 +73,7 @@
       "id": "evt_3eb79c24b018"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "El Gouna FC Vs Ghazl El Mahalla FC",
       "eventInfo": {
@@ -95,7 +95,7 @@
       "id": "evt_c0b254990ddb"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Globe Soccer Awards Vs Globe Soccer Awards",
       "eventInfo": {
