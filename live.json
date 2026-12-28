@@ -1,50 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:10:41 AM 29-12-2026",
-  "total_matches": 82,
-  "live_match": 8,
+  "last_update_time": "01:20:34 AM 29-12-2026",
+  "total_matches": 81,
+  "live_match": 7,
   "upcoming_match": 68,
   "ended_match": 6,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Rugby",
-      "event_name": "Harlequin FC Vs Northampton Saints",
-      "eventInfo": {
-        "teamA": "Harlequin FC",
-        "teamB": "Northampton Saints",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4201/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4194/image",
-        "eventName": "Prem Rugby",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
-        "startTime": "28/12/2026 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "channel_name": "NOVA SPORT CZ AQ ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "STAN SPORTS AQ (AUS) ",
-          "stream_url": "https://awslive.stan.video/out/v1/live/live-7472587B/CENCxALL/timeline.mpd",
-          "drm_key": "b9a221bcb9c83134b62f2555ed14d9a2:964fbf02252441107af696cb69fb8039"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/IBBBAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_eb8478e62c85"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -204,12 +165,6 @@
       },
       "streams": [
         {
-          "channel_name": "DAZN EN AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/zdmcwzr1bf/out/v1/e46d0a72f99b48dea36740bf59daf69d/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "97ac4ae5ae2c95cf429cb1a9079d8182:01660c78436d3f312b5135d4d047797b"
-        },
-        {
           "channel_name": "SPORT 1 DE AQ ",
           "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
           "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
@@ -323,6 +278,11 @@
           "channel_name": "TSN SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
           "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "CT SPORTS CZ AQ ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
         }
       ],
       "isHot": false,
