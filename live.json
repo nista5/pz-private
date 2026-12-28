@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:50:35 PM 28-12-2026",
+  "last_update_time": "02:00:48 PM 28-12-2026",
   "total_matches": 86,
-  "live_match": 1,
-  "upcoming_match": 76,
+  "live_match": 3,
+  "upcoming_match": 74,
   "ended_match": 9,
   "matches": [
     {
@@ -43,7 +43,7 @@
       "id": "evt_ee7b62955bd3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "South Africa Vs England",
       "eventInfo": {
@@ -81,7 +81,7 @@
       "id": "evt_24d73c9e9e24"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Sydney FC Vs Macarthur FC",
       "eventInfo": {
