@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:20:38 AM 29-12-2026",
+  "last_update_time": "04:30:45 AM 29-12-2026",
   "total_matches": 96,
-  "live_match": 5,
+  "live_match": 4,
   "upcoming_match": 84,
-  "ended_match": 7,
+  "ended_match": 8,
   "matches": [
     {
       "status": "LIVE",
@@ -49,35 +49,6 @@
       ],
       "isHot": false,
       "id": "evt_f57e1d6fb6eb"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Virginia Tech Hokies Vs Army Knights",
-      "eventInfo": {
-        "teamA": "Virginia Tech Hokies",
-        "teamB": "Army Knights",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4336/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4351/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "29/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63536/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ab139d34d069"
     },
     {
       "status": "LIVE",
@@ -2704,6 +2675,35 @@
       ],
       "isHot": false,
       "id": "evt_b9588a1d3cfe"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Virginia Tech Hokies Vs Army Knights",
+      "eventInfo": {
+        "teamA": "Virginia Tech Hokies",
+        "teamB": "Army Knights",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4336/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4351/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "29/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63536/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ab139d34d069"
     }
   ]
 }
