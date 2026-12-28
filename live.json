@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:50:38 AM 28-12-2026",
+  "last_update_time": "07:00:53 AM 28-12-2026",
   "total_matches": 62,
-  "live_match": 17,
-  "upcoming_match": 32,
-  "ended_match": 13,
+  "live_match": 18,
+  "upcoming_match": 30,
+  "ended_match": 14,
   "matches": [
     {
       "status": "LIVE",
@@ -93,46 +93,6 @@
       ],
       "isHot": false,
       "id": "evt_8faf741af9a6"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Kansas City Chiefs Vs San Francisco 49ers",
-      "eventInfo": {
-        "teamA": "Kansas City Chiefs",
-        "teamB": "San Francisco 49ers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4422/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "28/12/2026 03:25:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "CBS STATION FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48"
-        },
-        {
-          "channel_name": "PlayZTV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.55/hls/KIKIKIAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2cd05c2e18d2"
     },
     {
       "status": "LIVE",
@@ -561,7 +521,7 @@
       "id": "evt_fc69ba876def"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Denver Nuggets Vs Indiana Pacers",
       "eventInfo": {
@@ -591,7 +551,7 @@
       "id": "evt_ff8a04000820"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Anaheim Ducks Vs Colorado Avalanche",
       "eventInfo": {
@@ -2185,6 +2145,46 @@
       ],
       "isHot": false,
       "id": "evt_80ec7f2d5724"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Kansas City Chiefs Vs San Francisco 49ers",
+      "eventInfo": {
+        "teamA": "Kansas City Chiefs",
+        "teamB": "San Francisco 49ers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4422/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "28/12/2026 03:25:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "CBS STATION FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48"
+        },
+        {
+          "channel_name": "PlayZTV Live",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.55/hls/KIKIKIAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2cd05c2e18d2"
     }
   ]
 }
