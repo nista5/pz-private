@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:30:42 PM 28-12-2026",
-  "total_matches": 86,
+  "last_update_time": "08:40:39 PM 28-12-2026",
+  "total_matches": 87,
   "live_match": 1,
-  "upcoming_match": 74,
+  "upcoming_match": 75,
   "ended_match": 11,
   "matches": [
     {
@@ -93,6 +93,42 @@
       ],
       "isHot": false,
       "id": "evt_c0b254990ddb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Globe Soccer Awards Vs Globe Soccer Awards",
+      "eventInfo": {
+        "teamA": "Globe Soccer Awards",
+        "teamB": "Globe Soccer Awards",
+        "teamAFlag": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+        "teamBFlag": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+        "eventName": "Globe Soccer Awards",
+        "event_logo": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+        "startTime": "28/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "beIN ENGLISH FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "beIN SPORTS FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "channel_name": "beIN ESPNAOL FHD",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7314e05541e2"
     },
     {
       "status": "UPCOMING",
