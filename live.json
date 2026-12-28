@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:40:35 PM 28-12-2026",
+  "last_update_time": "06:50:39 PM 28-12-2026",
   "total_matches": 86,
-  "live_match": 1,
-  "upcoming_match": 75,
+  "live_match": 2,
+  "upcoming_match": 74,
   "ended_match": 10,
   "matches": [
     {
@@ -70,7 +70,7 @@
       "id": "evt_24d73c9e9e24"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Darts",
       "event_name": "Darts Vs Darts",
       "eventInfo": {
