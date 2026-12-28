@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:00:49 PM 28-12-2026",
+  "last_update_time": "07:10:55 PM 28-12-2026",
   "total_matches": 86,
   "live_match": 2,
   "upcoming_match": 74,
@@ -620,7 +620,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=aaa352ea02c8063c4667d692887c613d17c7a719-e5-1798459206-1798405206",
+          "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=a2fc02014fa5dc8224d5a68da290e450ae82a367-60-1798507815-1798453815",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba1"
         }
@@ -716,7 +716,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=66aee0d6a0abf115c280dd6d6fca79fac7f79082-11-1798459213-1798405213",
+          "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=49dda04e9954940dac4a41b62e5d5e82460d75e9-70-1798507821-1798453821",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=espn2"
         }
@@ -740,7 +740,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=b9f855e5cc5ed11b46dc1b999536e88b2c03c68f-5e-1798459210-1798405210",
+          "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=34db4b21e6e6b9d76e424c9c41a4fb7937f1ae92-51-1798507816-1798453816",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba3"
         }
@@ -1317,9 +1317,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney3/mono.m3u8?token=421de7a00dc0bd0d003fa53e6c422c995c7c7765-9c-1798433106-1798415106",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney3"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -1341,9 +1339,8 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney4/mono.m3u8?token=4225fd0a1a78279c048a1f119b2267fec947cb83-6a-1798433106-1798415106",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney4"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63493/load-playlist-multi",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent%3DMozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A146.0%29+Gecko%2F20100101+Firefox%2F146.0"
         }
       ],
       "isHot": false,
@@ -1365,9 +1362,8 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney4/mono.m3u8?token=4225fd0a1a78279c048a1f119b2267fec947cb83-6a-1798433106-1798415106",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney4"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63493/load-playlist-multi",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent%3DMozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A146.0%29+Gecko%2F20100101+Firefox%2F146.0"
         }
       ],
       "isHot": false,
@@ -1389,9 +1385,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney3/mono.m3u8?token=421de7a00dc0bd0d003fa53e6c422c995c7c7765-9c-1798433106-1798415106",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney3"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -1413,9 +1407,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=ee8e78e957d1cb17f8b18cc73ddf88ecfab38198-f5-1798433105-1798415105",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney1"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -1437,9 +1429,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=ee8e78e957d1cb17f8b18cc73ddf88ecfab38198-f5-1798433105-1798415105",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney1"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
