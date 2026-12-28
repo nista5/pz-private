@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:30:43 PM 28-12-2026",
-  "total_matches": 50,
+  "last_update_time": "12:40:33 PM 28-12-2026",
+  "total_matches": 57,
   "live_match": 1,
-  "upcoming_match": 39,
+  "upcoming_match": 46,
   "ended_match": 10,
   "matches": [
     {
@@ -117,10 +117,9 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.55/hls/IBBBAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
         }
       ],
       "isHot": false,
@@ -152,6 +151,50 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Arab Contractors FC Vs Abu Qir Fertilizers SC",
+      "eventInfo": {
+        "teamA": "Arab Contractors FC",
+        "teamB": "Abu Qir Fertilizers SC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/42365/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/276648/image",
+        "eventName": "Egyptian Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
+        "startTime": "28/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3eb79c24b018"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "El Gouna FC Vs Ghazl El Mahalla FC",
+      "eventInfo": {
+        "teamA": "El Gouna FC",
+        "teamB": "Ghazl El Mahalla FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43565/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/58319/image",
+        "eventName": "Egyptian Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
+        "startTime": "28/12/2026 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c0b254990ddb"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Rugby",
       "event_name": "Harlequin FC Vs Northampton Saints",
       "eventInfo": {
@@ -171,6 +214,96 @@
       ],
       "isHot": false,
       "id": "evt_eb8478e62c85"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al Ahly FC Vs Al-Ittihad Alexandria",
+      "eventInfo": {
+        "teamA": "Al Ahly FC",
+        "teamB": "Al-Ittihad Alexandria",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6910/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35187/image",
+        "eventName": "Egyptian Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
+        "startTime": "29/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4d0f12a61ca8"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Canal SC Vs Suez Petrojet FC",
+      "eventInfo": {
+        "teamA": "Canal SC",
+        "teamB": "Suez Petrojet FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/134190/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43567/image",
+        "eventName": "Egyptian Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
+        "startTime": "29/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c607faf8ba3f"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "CS Marítimo Vs Sporting Braga",
+      "eventInfo": {
+        "teamA": "CS Marítimo",
+        "teamB": "Sporting Braga",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3007/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "29/12/2026 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=ac783463b05ad72bf4995edf5d03f4779b3c921e-3c-1798459220-1798405220",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=dsportsar"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_215f6d686376"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Gil Vicente Vs FC Arouca",
+      "eventInfo": {
+        "teamA": "Gil Vicente",
+        "teamB": "FC Arouca",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3010/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/25777/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "29/12/2026 12:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c80fd1db46f3"
     },
     {
       "status": "UPCOMING",
@@ -216,6 +349,30 @@
       ],
       "isHot": false,
       "id": "evt_ef3b1c3ddde4"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "FC Porto Vs CD Nacional",
+      "eventInfo": {
+        "teamA": "FC Porto",
+        "teamB": "CD Nacional",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3002/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3013/image",
+        "eventName": "Liga Portugal Betclic",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "startTime": "29/12/2026 02:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=4cb3b91d5e0d80ab502f67b804b14a117a4946e8-21-1798459223-1798405223",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=dsportsar"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_117abf8dd503"
     },
     {
       "status": "UPCOMING",
