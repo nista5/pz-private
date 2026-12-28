@@ -1,8 +1,8 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:50:39 AM 29-12-2026",
-  "total_matches": 81,
-  "live_match": 7,
+  "last_update_time": "02:01:16 AM 29-12-2026",
+  "total_matches": 80,
+  "live_match": 6,
   "upcoming_match": 68,
   "ended_match": 6,
   "matches": [
@@ -47,36 +47,6 @@
       ],
       "isHot": false,
       "id": "evt_215f6d686376"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al Ahly FC Vs Al-Ittihad Alexandria",
-      "eventInfo": {
-        "teamA": "Al Ahly FC",
-        "teamB": "Al-Ittihad Alexandria",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6910/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/35187/image",
-        "eventName": "Egyptian Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-        "startTime": "29/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel24.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.59/hls/LEEEE.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4d0f12a61ca8"
     },
     {
       "status": "LIVE",
