@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:40:39 AM 29-12-2026",
+  "last_update_time": "12:50:35 AM 29-12-2026",
   "total_matches": 84,
-  "live_match": 4,
-  "upcoming_match": 71,
+  "live_match": 5,
+  "upcoming_match": 70,
   "ended_match": 9,
   "matches": [
     {
@@ -148,7 +148,7 @@
       "id": "evt_c607faf8ba3f"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Gil Vicente Vs FC Arouca",
       "eventInfo": {
