@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:20:34 AM 29-12-2026",
+  "last_update_time": "01:30:54 AM 29-12-2026",
   "total_matches": 81,
   "live_match": 7,
   "upcoming_match": 68,
@@ -165,6 +165,16 @@
       },
       "streams": [
         {
+          "channel_name": "DAZN EN AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/7kfslxkg8o/out/v1/c0937ea3fa0347eeba0b2c074b41dc51/cenc.mpd",
+          "drm_key": "75dd14f9eaeaa52e9005d643a759725a:c311a1bf00768e7b161c2af97a31e130"
+        },
+        {
+          "channel_name": "DAZN DE AQ ",
+          "stream_url": "https://fuckyoSportzxxx@otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zqzt426zfv/out/v1/4028d5b8416b494da6c173e143b24934/cenc.mpd",
+          "drm_key": "27b7b5d0f95516299d2b9ef7a8913b54:0d58b46fb0a50a37771e0b3da4d457188"
+        },
+        {
           "channel_name": "SPORT 1 DE AQ ",
           "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
           "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
@@ -255,6 +265,11 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63536/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
         }
       ],
       "isHot": false,
