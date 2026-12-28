@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:40:35 AM 28-12-2026",
+  "last_update_time": "08:50:43 AM 28-12-2026",
   "total_matches": 57,
   "live_match": 13,
   "upcoming_match": 25,
@@ -106,9 +106,7 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.59/hls/SSSSA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://live-en.aisports.cc/moviebox/9109002702960447296_1_1942756899506504960/playlist.m3u8?sign=72f40a22be0f8befad5ce981fc770203&t=1798425164"
         },
         {
           "channel_name": "HD QUALITY",
