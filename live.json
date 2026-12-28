@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:00:49 AM 28-12-2026",
+  "last_update_time": "10:10:38 AM 28-12-2026",
   "total_matches": 57,
   "live_match": 6,
   "upcoming_match": 25,
@@ -2018,9 +2018,9 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://node-9b5feb01.mlb9.com/6b321708.63b54859i5c3b601d.205aa.294e92bf/free.live.nba/master.m3u8",
+          "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=689afb6ce47da4001ff4807f65b20d1e47a1c65e-3e-1798464615-1798410615",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://nba24all.ir"
+          "referer": "https://streamxhd1.com/live1.php?stream=nba8"
         },
         {
           "channel_name": "SD STREAM",
