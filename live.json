@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:50:36 PM 29-12-2026",
+  "last_update_time": "09:00:51 PM 29-12-2026",
   "total_matches": 105,
-  "live_match": 4,
-  "upcoming_match": 96,
+  "live_match": 6,
+  "upcoming_match": 94,
   "ended_match": 5,
   "matches": [
     {
@@ -147,7 +147,7 @@
       "id": "evt_3b07d5f88bd8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Tala'ea El-Gaish Vs Cleopatra FC",
       "eventInfo": {
@@ -183,7 +183,7 @@
       "id": "evt_c1ee674d2a58"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Wadi Degla Vs Asyut Petroleum",
       "eventInfo": {
