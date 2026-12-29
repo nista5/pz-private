@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:50:38 AM 30-12-2026",
+  "last_update_time": "02:00:54 AM 30-12-2026",
   "total_matches": 95,
-  "live_match": 21,
-  "upcoming_match": 63,
+  "live_match": 23,
+  "upcoming_match": 61,
   "ended_match": 11,
   "matches": [
     {
@@ -805,7 +805,7 @@
       "id": "evt_d217b1c18db2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Birmingham City Vs Cardiff City",
       "eventInfo": {
@@ -834,7 +834,7 @@
       "id": "evt_0e922c812d1d"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Real Madrid Vs BC Dubai",
       "eventInfo": {
