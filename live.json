@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:20:39 PM 29-12-2026",
+  "last_update_time": "08:30:51 PM 29-12-2026",
   "total_matches": 99,
   "live_match": 4,
   "upcoming_match": 89,
@@ -21,22 +21,16 @@
       },
       "streams": [
         {
+          "channel_name": "T SPORTS - AQ",
+          "stream_url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8"
+        },
+        {
           "channel_name": "T SPORTS FHD",
           "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
         },
         {
           "channel_name": "T SPORTS HD",
           "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS - AQ",
-          "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
-          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-          "referer": "https://fancode.com/"
         }
       ],
       "isHot": false,
