@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:50:43 AM 29-12-2026",
+  "last_update_time": "07:00:54 AM 29-12-2026",
   "total_matches": 96,
-  "live_match": 10,
-  "upcoming_match": 76,
+  "live_match": 12,
+  "upcoming_match": 74,
   "ended_match": 10,
   "matches": [
     {
@@ -298,7 +298,7 @@
       "id": "evt_a5a3de4bb144"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "WWE",
       "event_name": "WWE RAW Vs WWE RAW",
       "eventInfo": {
@@ -326,7 +326,7 @@
       "id": "evt_70ef3b6bd406"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Boston Celtics Vs Cleveland Cavaliers",
       "eventInfo": {
