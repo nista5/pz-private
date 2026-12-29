@@ -1,8 +1,8 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:50:35 AM 30-12-2026",
-  "total_matches": 95,
-  "live_match": 25,
+  "last_update_time": "03:00:50 AM 30-12-2026",
+  "total_matches": 94,
+  "live_match": 24,
   "upcoming_match": 57,
   "ended_match": 13,
   "matches": [
@@ -76,47 +76,6 @@
       ],
       "isHot": false,
       "id": "evt_e68dcc5a0542"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Casa Pia Vs Famalicão",
-      "eventInfo": {
-        "teamA": "Casa Pia",
-        "teamB": "Famalicão",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36365/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/49531/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "30/12/2026 12:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel3.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live.vivo155.com/live/sd-1-4578286.m3u8?txSecret=dc9da776af04f26c4070ce135b00c5d6&txTime=6B34118D",
-          "referer": "https://player.on7z.com/"
-        },
-        {
-          "channel_name": "HD STREAM [BK] ",
-          "stream_url": "https://live2.zktsva.app/live/303098.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/FRRRAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_44b124545bed"
     },
     {
       "status": "LIVE",
@@ -2235,7 +2194,7 @@
         {
           "channel_name": "PlayZ TV Live",
           "stream_url": "http://193.47.62.44/hls/55666.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
       ],
