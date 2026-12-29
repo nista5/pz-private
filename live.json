@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:50:43 AM 29-12-2026",
+  "last_update_time": "08:00:48 AM 29-12-2026",
   "total_matches": 96,
-  "live_match": 12,
-  "upcoming_match": 73,
+  "live_match": 13,
+  "upcoming_match": 72,
   "ended_match": 11,
   "matches": [
     {
@@ -379,7 +379,7 @@
       "id": "evt_c535ed230718"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Phoenix Suns Vs Golden State Warriors",
       "eventInfo": {
