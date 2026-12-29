@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:40:40 PM 29-12-2026",
-  "total_matches": 107,
+  "last_update_time": "08:50:36 PM 29-12-2026",
+  "total_matches": 105,
   "live_match": 4,
-  "upcoming_match": 98,
+  "upcoming_match": 96,
   "ended_match": 5,
   "matches": [
     {
@@ -161,8 +161,22 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel5.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/432017.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/HEEEE.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -183,10 +197,16 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.41/hls/HEEEEA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel15.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
@@ -207,8 +227,10 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel37.flv?wsSecret=d22179976ed7e30c008415d1cd230172&wsABSTime=1798590774",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel37/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
@@ -229,8 +251,22 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel23.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/931452.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/DJJJAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -450,50 +486,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Switzerland U20 Vs Czechia U20",
-      "eventInfo": {
-        "teamA": "Switzerland U20",
-        "teamB": "Czechia U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7689/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/39514/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "30/12/2026 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e68dcc5a0542"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Casa Pia Vs Famalicão",
-      "eventInfo": {
-        "teamA": "Casa Pia",
-        "teamB": "Famalicão",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36365/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/49531/image",
-        "eventName": "Liga Portugal Betclic",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "startTime": "30/12/2026 12:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_44b124545bed"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Casa Pia Vs Famalicão",
       "eventInfo": {
@@ -577,6 +569,28 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_68d5ea772562"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "South Carolina Gamecocks Vs East Carolina Pirates",
+      "eventInfo": {
+        "teamA": "South Carolina Gamecocks",
+        "teamB": "East Carolina Pirates",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4278/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4326/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "30/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -990,28 +1004,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Finland U20 Vs USA U20",
-      "eventInfo": {
-        "teamA": "Finland U20",
-        "teamB": "USA U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6391/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/39515/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "30/12/2026 02:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0253085ccfbc"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Benfica Vs Sporting CP",
       "eventInfo": {
@@ -1059,16 +1051,16 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Norway U20 Vs Canada U20",
+      "Category": "American football",
+      "event_name": "Clemson Tigers Vs Oklahoma State Cowboys",
       "eventInfo": {
-        "teamA": "Norway U20",
-        "teamB": "Canada U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43406/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/39511/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "30/12/2026 05:00:00 AM"
+        "teamA": "Clemson Tigers",
+        "teamB": "Oklahoma State Cowboys",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4308/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4281/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "30/12/2026 04:30:00 AM"
       },
       "streams": [
         {
@@ -1077,7 +1069,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_48ec2da99b6c"
+      "id": "evt_c5b738b538a3"
     },
     {
       "status": "UPCOMING",
@@ -1509,28 +1501,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "Hockey",
-      "event_name": "Sweden U20 Vs Germany U20",
-      "eventInfo": {
-        "teamA": "Sweden U20",
-        "teamB": "Germany U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39512/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43405/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "30/12/2026 07:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7971b0f5f269"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "American football",
       "event_name": "Oregon Ducks Vs Houston Cougars",
       "eventInfo": {
@@ -1595,6 +1565,28 @@
       ],
       "isHot": false,
       "id": "evt_5dcbebfca42a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "American football",
+      "event_name": "Oregon Ducks Vs Houston Cougars",
+      "eventInfo": {
+        "teamA": "Oregon Ducks",
+        "teamB": "Houston Cougars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47372/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/61358/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "30/12/2026 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e102e6a91e9e"
     },
     {
       "status": "UPCOMING",
