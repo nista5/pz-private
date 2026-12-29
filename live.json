@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:10:48 AM 29-12-2026",
+  "last_update_time": "07:20:36 AM 29-12-2026",
   "total_matches": 96,
-  "live_match": 12,
-  "upcoming_match": 74,
+  "live_match": 13,
+  "upcoming_match": 73,
   "ended_match": 10,
   "matches": [
     {
@@ -368,7 +368,7 @@
       "id": "evt_d6ca1e737a07"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Detroit Lions Vs New York Giants",
       "eventInfo": {
