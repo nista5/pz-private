@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:50:35 PM 29-12-2026",
+  "last_update_time": "10:00:50 PM 29-12-2026",
   "total_matches": 105,
-  "live_match": 7,
-  "upcoming_match": 91,
+  "live_match": 8,
+  "upcoming_match": 90,
   "ended_match": 7,
   "matches": [
     {
@@ -243,7 +243,7 @@
       "id": "evt_53a9f5d3284a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "South Africa Women Vs India Women",
       "eventInfo": {
@@ -257,9 +257,19 @@
       },
       "streams": [
         {
+          "channel_name": "WILLOW -AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
+          "drm_key": "be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681"
+        },
+        {
           "channel_name": "WILLOW SPORTS",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd",
           "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+        },
+        {
+          "channel_name": "WILLOW ALT",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
+          "drm_key": "be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681"
         },
         {
           "channel_name": "SKY CRICKET - AQ",
@@ -268,15 +278,9 @@
         {
           "channel_name": "A SPORTS ",
           "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
-        },
-        {
-          "channel_name": "WILLOW ALT",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630"
         }
       ],
-      "isHot": false,
+      "isHot": true,
       "id": "evt_f6fbcfebd912"
     },
     {
