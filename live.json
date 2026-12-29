@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:40:37 PM 29-12-2026",
+  "last_update_time": "02:50:36 PM 29-12-2026",
   "total_matches": 84,
-  "live_match": 3,
-  "upcoming_match": 67,
+  "live_match": 4,
+  "upcoming_match": 66,
   "ended_match": 14,
   "matches": [
     {
@@ -174,7 +174,7 @@
       "id": "evt_cbeb1a98f5bb"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Melbourne Victory Vs Wellington Phoenix",
       "eventInfo": {
