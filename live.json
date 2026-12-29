@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:20:36 AM 29-12-2026",
+  "last_update_time": "06:30:47 AM 29-12-2026",
   "total_matches": 96,
-  "live_match": 8,
-  "upcoming_match": 78,
+  "live_match": 10,
+  "upcoming_match": 76,
   "ended_match": 10,
   "matches": [
     {
@@ -222,7 +222,7 @@
       "id": "evt_0e90c061266b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "Australia Vs New Zealand",
       "eventInfo": {
@@ -268,7 +268,7 @@
       "id": "evt_5e3bd7087804"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Toronto Raptors Vs New Orleans Pelicans",
       "eventInfo": {
