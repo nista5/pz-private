@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:20:36 AM 29-12-2026",
+  "last_update_time": "07:30:46 AM 29-12-2026",
   "total_matches": 96,
-  "live_match": 13,
+  "live_match": 12,
   "upcoming_match": 73,
-  "ended_match": 10,
+  "ended_match": 11,
   "matches": [
     {
       "status": "LIVE",
@@ -44,30 +44,6 @@
       ],
       "isHot": false,
       "id": "evt_ef3b1c3ddde4"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Arizona Wildcats Vs Duke Blue Devils",
-      "eventInfo": {
-        "teamA": "Arizona Wildcats",
-        "teamB": "Duke Blue Devils",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4343/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4296/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "29/12/2026 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-00005335412de50ea77d.m3u8?cdn=1",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_30e7a311ee67"
     },
     {
       "status": "LIVE",
@@ -2714,6 +2690,30 @@
       ],
       "isHot": false,
       "id": "evt_117abf8dd503"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Arizona Wildcats Vs Duke Blue Devils",
+      "eventInfo": {
+        "teamA": "Arizona Wildcats",
+        "teamB": "Duke Blue Devils",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4343/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4296/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "29/12/2026 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-00005335412de50ea77d.m3u8?cdn=1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://sportsbite.org"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_30e7a311ee67"
     }
   ]
 }
