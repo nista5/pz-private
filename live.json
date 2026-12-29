@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:40:37 AM 30-12-2026",
-  "total_matches": 100,
-  "live_match": 5,
-  "upcoming_match": 83,
+  "last_update_time": "12:50:36 AM 30-12-2026",
+  "total_matches": 98,
+  "live_match": 6,
+  "upcoming_match": 80,
   "ended_match": 12,
   "matches": [
     {
@@ -80,7 +80,7 @@
           "drm_key": "d1ccb60d03408bb0c3f807c32780521d:16ebbebe038bed9c23061e83ccd81247"
         },
         {
-          "channel_name": "RTL+ AQ ",
+          "channel_name": "RTL+ DE AQ ",
           "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wboogj1kud/out/v1/59e8a7cb020d46858acbc8053bcf239d/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "4417fc3f2895bb4f667e0f845ad4b42b:122bc79d8a56d32f9db010903e230589"
@@ -173,13 +173,18 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "CT SPORTS CZ AQ ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
         }
       ],
       "isHot": false,
       "id": "evt_e68dcc5a0542"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Casa Pia Vs Famalicão",
       "eventInfo": {
@@ -261,30 +266,6 @@
       ],
       "isHot": false,
       "id": "evt_d312ef9b9e05"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "South Carolina Gamecocks Vs East Carolina Pirates",
-      "eventInfo": {
-        "teamA": "South Carolina Gamecocks",
-        "teamB": "East Carolina Pirates",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4278/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4326/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "30/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_68d5ea772562"
     },
     {
       "status": "UPCOMING",
@@ -759,29 +740,6 @@
       ],
       "isHot": false,
       "id": "evt_b6721c26cc09"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Clemson Tigers Vs Oklahoma State Cowboys",
-      "eventInfo": {
-        "teamA": "Clemson Tigers",
-        "teamB": "Oklahoma State Cowboys",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4308/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4281/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "30/12/2026 04:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "ESPN DEPORTES AQ ",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c5b738b538a3"
     },
     {
       "status": "UPCOMING",
