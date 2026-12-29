@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:50:49 PM 29-12-2026",
-  "total_matches": 87,
-  "live_match": 1,
-  "upcoming_match": 72,
+  "last_update_time": "02:00:50 PM 29-12-2026",
+  "total_matches": 84,
+  "live_match": 2,
+  "upcoming_match": 68,
   "ended_match": 14,
   "matches": [
     {
@@ -43,7 +43,7 @@
       "id": "evt_e58096397d52"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "South Africa Vs England",
       "eventInfo": {
@@ -57,6 +57,11 @@
       },
       "streams": [
         {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
+          "drm_key": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e"
+        },
+        {
           "channel_name": "FANCODE - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
@@ -69,8 +74,8 @@
         },
         {
           "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd",
-          "drm_key": "2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c"
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
+          "drm_key": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e"
         },
         {
           "channel_name": "EUROSPORT EN AQ",
@@ -83,6 +88,18 @@
         {
           "channel_name": "A SPORTS HD",
           "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/55666.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8",
+          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+          "referer": "https://fancode.com/"
         },
         {
           "channel_name": "SD STREAM",
@@ -109,78 +126,44 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd",
+          "drm_key": "ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd",
+          "drm_key": "ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342"
+        },
+        {
+          "channel_name": "EUROSPORT EN AQ ",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "SandBrix - HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/IBBB.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
       "id": "evt_cbeb1a98f5bb"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Bangladesh Police FC Vs Arambagh Krira Sangha",
-      "eventInfo": {
-        "teamA": "Bangladesh Police FC",
-        "teamB": "Arambagh Krira Sangha",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/241598/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/273720/image",
-        "eventName": "Bangladesh Federation Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark",
-        "startTime": "29/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_22879090765e"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "City Club Dhaka Vs Dhaka Wanderers Club",
-      "eventInfo": {
-        "teamA": "City Club Dhaka",
-        "teamB": "Dhaka Wanderers Club",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1079783/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/375011/image",
-        "eventName": "Bangladesh Federation Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark",
-        "startTime": "29/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d41b2a439ec9"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Bashundhara Kings Vs PWD SC",
-      "eventInfo": {
-        "teamA": "Bashundhara Kings",
-        "teamB": "PWD SC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/264278/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/509474/image",
-        "eventName": "Bangladesh Federation Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark",
-        "startTime": "29/12/2026 02:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c2757cefa6d6"
     },
     {
       "status": "UPCOMING",
@@ -197,8 +180,15 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?",
+          "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel1.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
@@ -2269,9 +2259,7 @@
         },
         {
           "channel_name": "SD STREAM BK",
-          "stream_url": "http://193.47.62.41/hls/KKKKf.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -2434,9 +2422,7 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.44/hls/KKKKfAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://live-en.aisports.cc/moviebox/3272337585888284480_1_7262177936890385456/playlist.m3u8?sign=6a33514345b24a78b316e08c00760e21&t=1798516141"
         },
         {
           "channel_name": "HD SERVER",
