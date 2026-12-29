@@ -1,47 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:00:51 PM 29-12-2026",
-  "total_matches": 105,
-  "live_match": 7,
+  "last_update_time": "11:10:37 PM 29-12-2026",
+  "total_matches": 104,
+  "live_match": 6,
   "upcoming_match": 89,
   "ended_match": 9,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Tala'ea El-Gaish Vs Cleopatra FC",
-      "eventInfo": {
-        "teamA": "Tala'ea El-Gaish",
-        "teamB": "Cleopatra FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43561/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/371622/image",
-        "eventName": "Egyptian Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-        "startTime": "29/12/2026 09:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel5.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/432017.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/HEEEE.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_c1ee674d2a58"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -276,9 +240,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=451b99c11d843b93b18116b436fbbf60f9655955-a9-1798594225-1798540225",
+          "stream_url": "https://99.envivos85x.beer:443/espn5/mono.m3u8?token=ee505ccb2b67762ccddb7278cfcccc5fbc6a8e74-61-1798580705-1798562705",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=espn5"
+          "referer": "https://stream85x.sbs/global1.php?channel=espn5"
         }
       ],
       "isHot": false,
@@ -500,9 +464,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://4.ftlly.com:443/espn2/mono.m3u8?token=fa45e696a27aad9df7e881516cfb98beda707930-ce-1798566305-1798548305",
+          "stream_url": "https://99.envivos85x.beer:443/disney2/mono.m3u8?token=53d0f8d27ef4f979cf1e740c6d2f4b33f1ddb372-47-1798580705-1798562705",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://tvf90.com/1.php?stream=espn2"
+          "referer": "https://stream85x.sbs/global1.php?channel=disney2"
         }
       ],
       "isHot": false,
@@ -524,9 +488,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=12df4f86d0169b256d477e43067fc2136a26229f-0e-1798594231-1798540231",
+          "stream_url": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=aedfd27cb48092db191f803768676c7fe30a9a1e-a4-1798580705-1798562705",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=disney2"
+          "referer": "https://stream85x.sbs/global1.php?channel=disney1"
         }
       ],
       "isHot": false,
@@ -836,9 +800,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=d1ee6662d89c04997bf4c6b1ae2ae76aec9652b1-45-1798594232-1798540232",
+          "stream_url": "https://99.envivos85x.beer:443/disney3/mono.m3u8?token=f7c57bec891aeb848f466e4d4aab8a1afa952033-c1-1798580705-1798562705",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=disney3"
+          "referer": "https://stream85x.sbs/global1.php?channel=disney3"
         }
       ],
       "isHot": false,
@@ -860,9 +824,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=751f843bab73f0ea6529986bc02bebc34e766d18-ce-1798594226-1798540226",
+          "stream_url": "https://99.envivos85x.beer:443/espn5/mono.m3u8?token=f385c6121f707c235b59e0a90513ce99086cbd7b-ff-1798580705-1798562705",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=disney4"
+          "referer": "https://stream85x.sbs/global1.php?channel=espn5"
         }
       ],
       "isHot": false,
@@ -906,9 +870,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://6.ftlly.com:443/dsports/mono.m3u8?token=0c223f59ab446a5300b450d2d40da55b4a21e681-5e-1798566307-1798548307",
+          "stream_url": "https://99.envivos85x.beer:443/dsports/mono.m3u8?token=6333f710f539a90bce008431f29fda97a0d4fee9-44-1798580706-1798562706",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://tvf90.com/plus1.php?stream=dsports"
+          "referer": "https://stream85x.sbs/global1.php?channel=dsports"
         }
       ],
       "isHot": false,
