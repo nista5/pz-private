@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:10:42 PM 29-12-2026",
+  "last_update_time": "09:20:41 PM 29-12-2026",
   "total_matches": 105,
-  "live_match": 6,
+  "live_match": 4,
   "upcoming_match": 94,
-  "ended_match": 5,
+  "ended_match": 7,
   "matches": [
     {
       "status": "LIVE",
@@ -79,72 +79,6 @@
       ],
       "isHot": false,
       "id": "evt_ba5c21a14d39"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "United Vs Khor Fakkan",
-      "eventInfo": {
-        "teamA": "United",
-        "teamB": "Khor Fakkan",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/477045/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/234227/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "29/12/2026 06:55:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel23.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "HD STREAM [BK] ",
-          "stream_url": "https://live2.zktsva.app/live/931452.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/DJJJAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a58bc309c29d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al-Sharjah Vs Al-Nasr Dubai",
-      "eventInfo": {
-        "teamA": "Al-Sharjah",
-        "teamB": "Al-Nasr Dubai",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34060/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/46332/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "29/12/2026 06:55:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/DJJJAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3b07d5f88bd8"
     },
     {
       "status": "LIVE",
@@ -2867,6 +2801,72 @@
       ],
       "isHot": false,
       "id": "evt_70ef3b6bd406"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "United Vs Khor Fakkan",
+      "eventInfo": {
+        "teamA": "United",
+        "teamB": "Khor Fakkan",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/477045/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/234227/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "29/12/2026 06:55:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel23.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "HD STREAM [BK] ",
+          "stream_url": "https://live2.zktsva.app/live/931452.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/DJJJAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a58bc309c29d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Al-Sharjah Vs Al-Nasr Dubai",
+      "eventInfo": {
+        "teamA": "Al-Sharjah",
+        "teamB": "Al-Nasr Dubai",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34060/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/46332/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "29/12/2026 06:55:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/DJJJAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3b07d5f88bd8"
     }
   ]
 }
