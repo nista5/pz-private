@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:10:36 AM 30-12-2026",
-  "total_matches": 83,
-  "live_match": 10,
+  "last_update_time": "04:20:41 AM 30-12-2026",
+  "total_matches": 82,
+  "live_match": 8,
   "upcoming_match": 57,
-  "ended_match": 16,
+  "ended_match": 17,
   "matches": [
     {
       "status": "LIVE",
@@ -152,35 +152,6 @@
     },
     {
       "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Birmingham City Vs Cardiff City",
-      "eventInfo": {
-        "teamA": "Birmingham City",
-        "teamB": "Cardiff City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
-        "eventName": "Championship",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "startTime": "30/12/2026 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+ - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/br0p9osscz/out/v1/2424310b7fff48f7863c58b1851478c6/cenc.mpd",
-          "drm_key": "cfb8b6d5ced98afe9a52f059cf735e86:4cc241fe801e10a27a20c3326d6109d5"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0e922c812d1d"
-    },
-    {
-      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Real Madrid Vs BC Dubai",
       "eventInfo": {
@@ -207,87 +178,6 @@
       ],
       "isHot": false,
       "id": "evt_c1310ac96daf"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Everton Vs Manchester City",
-      "eventInfo": {
-        "teamA": "Everton",
-        "teamB": "Manchester City",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/48/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/17/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "30/12/2026 02:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "FUBO SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1"
-        },
-        {
-          "channel_name": "Sky PL DE - AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
-        },
-        {
-          "channel_name": "FUBO SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
-          "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
-        },
-        {
-          "channel_name": "Sky Top Event- AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "channel_name": "USA TV FHD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/usa_hd/dash/usa_hd.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "drm_key": "2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635"
-        },
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live.vivo155.com/live/hd-en-1-4558737.m3u8?txSecret=f80a30034865aceca3232a9c89b0385c&txTime=6B342791",
-          "referer": "https://player.on7z.com/"
-        },
-        {
-          "channel_name": "USA NETWORK HD ",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63609\\/load-playlist-multi",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "BeIN Arabic HD ",
-          "stream_url": "https://cdn.ylpkooralive.online/live1/master.m3u8"
-        },
-        {
-          "channel_name": "BeIN Arabic SD",
-          "stream_url": "https://cp11.adabmedia.com/hls2/bein1.m3u8"
-        },
-        {
-          "channel_name": "HD STREAM",
-          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558737_gqzm.m3u8?auth_key=1798573223-0-0-a78903ec0ca44d20e3aaa6c203eb2b48&token=9909198214c5e29c&device=4&platform=rrty",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "BeIN Arabic ",
-          "stream_url": "https://21iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.44/hls/KGGGAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": true,
-      "id": "evt_29b1c99feab1"
     },
     {
       "status": "LIVE",
@@ -2658,6 +2548,35 @@
       ],
       "isHot": false,
       "id": "evt_8d0b4364d9c8"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Birmingham City Vs Cardiff City",
+      "eventInfo": {
+        "teamA": "Birmingham City",
+        "teamB": "Cardiff City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
+        "eventName": "Championship",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+        "startTime": "30/12/2026 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/br0p9osscz/out/v1/2424310b7fff48f7863c58b1851478c6/cenc.mpd",
+          "drm_key": "cfb8b6d5ced98afe9a52f059cf735e86:4cc241fe801e10a27a20c3326d6109d5"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0e922c812d1d"
     }
   ]
 }
