@@ -1,71 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:50:51 PM 29-12-2026",
+  "last_update_time": "12:00:53 AM 30-12-2026",
   "total_matches": 103,
-  "live_match": 6,
-  "upcoming_match": 88,
-  "ended_match": 9,
+  "live_match": 9,
+  "upcoming_match": 83,
+  "ended_match": 11,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Al-Wahda FC Vs Al-Jazira",
-      "eventInfo": {
-        "teamA": "Al-Wahda FC",
-        "teamB": "Al-Jazira",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/264115/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/8090/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "29/12/2026 09:40:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1.zelvarmediatransit.com/live/channel37.flv?wsSecret=d22179976ed7e30c008415d1cd230172&wsABSTime=1798590774",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel37/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3477034712cb"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Khor Fakkan Vs Al-Ittihad Kalba",
-      "eventInfo": {
-        "teamA": "Khor Fakkan",
-        "teamB": "Al-Ittihad Kalba",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/234227/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/55705/image",
-        "eventName": "UAE Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-        "startTime": "29/12/2026 09:40:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel23.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "HD STREAM [BK[",
-          "stream_url": "https://live2.zktsva.app/live/931452.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-          "referer": "https://gavang33.live"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/DJJJAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7a410e2f5167"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -202,7 +142,7 @@
       "id": "evt_b99df1c05769"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Wrexham Vs Blackburn Rovers",
       "eventInfo": {
@@ -226,7 +166,7 @@
       "id": "evt_ef7d14387ba9"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "ZED FC Vs Smouha",
       "eventInfo": {
@@ -250,7 +190,7 @@
       "id": "evt_4587939c0bd4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "CD Tropezón Vs Rayo Cantabria",
       "eventInfo": {
@@ -272,7 +212,7 @@
       "id": "evt_5fea85671156"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Modern Sport FC Vs Al-Masry",
       "eventInfo": {
@@ -296,7 +236,7 @@
       "id": "evt_9de937516886"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Switzerland U20 Vs Czechia U20",
       "eventInfo": {
@@ -2868,6 +2808,66 @@
       ],
       "isHot": false,
       "id": "evt_3b07d5f88bd8"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Al-Wahda FC Vs Al-Jazira",
+      "eventInfo": {
+        "teamA": "Al-Wahda FC",
+        "teamB": "Al-Jazira",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/264115/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/8090/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "29/12/2026 09:40:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel37.flv?wsSecret=d22179976ed7e30c008415d1cd230172&wsABSTime=1798590774",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel37/off-tvc?is_off_add=false"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_3477034712cb"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Khor Fakkan Vs Al-Ittihad Kalba",
+      "eventInfo": {
+        "teamA": "Khor Fakkan",
+        "teamB": "Al-Ittihad Kalba",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/234227/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/55705/image",
+        "eventName": "UAE Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
+        "startTime": "29/12/2026 09:40:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel23.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "HD STREAM [BK[",
+          "stream_url": "https://live2.zktsva.app/live/931452.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+          "referer": "https://gavang33.live"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/DJJJAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7a410e2f5167"
     }
   ]
 }
