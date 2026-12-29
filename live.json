@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:30:47 PM 29-12-2026",
+  "last_update_time": "09:40:36 PM 29-12-2026",
   "total_matches": 105,
-  "live_match": 4,
-  "upcoming_match": 94,
+  "live_match": 6,
+  "upcoming_match": 92,
   "ended_match": 7,
   "matches": [
     {
@@ -147,7 +147,7 @@
       "id": "evt_8ec3b2ab8aab"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Wahda FC Vs Al-Jazira",
       "eventInfo": {
@@ -171,7 +171,7 @@
       "id": "evt_3477034712cb"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Khor Fakkan Vs Al-Ittihad Kalba",
       "eventInfo": {
