@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:00:50 AM 31-12-2026",
+  "last_update_time": "02:10:36 AM 31-12-2026",
   "total_matches": 66,
   "live_match": 17,
   "upcoming_match": 44,
@@ -131,6 +131,10 @@
           "channel_name": "PEACOCK HD",
           "stream_url": "https://chatgpt.hereisman.net/playlist/63694/load-playlist-multi?",
           "referer": "https://gooz.aapmains.net "
+        },
+        {
+          "channel_name": "STAN SPORTS FHD",
+          "stream_url": "https://dovomin.cyou/web712?x=.m3u8"
         },
         {
           "channel_name": "ARABIC HD ",
@@ -608,13 +612,28 @@
       },
       "streams": [
         {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+          "drm_key": "88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb"
+        },
+        {
           "channel_name": "SKY SPORT - AQ",
           "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https"
+        },
+        {
+          "channel_name": "STAN SPORTS FHD",
+          "stream_url": "https://dovomin.cyou/web718?x=.m3u8"
         },
         {
           "channel_name": "HD SERVER",
           "stream_url": "https://chatgpt.hereisman.net/playlist/63702/load-playlist",
           "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.59/hls/UUUUDDD.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -635,13 +654,33 @@
       },
       "streams": [
         {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
+        },
+        {
+          "channel_name": "FUBO SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "drm_key": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1"
+        },
+        {
+          "channel_name": "SKY SPORTS PL - AQ",
+          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
+        },
+        {
+          "channel_name": "STAN SPORTS FHD",
+          "stream_url": "https://dovomin.cyou/web717?x=.m3u8"
+        },
+        {
           "channel_name": "PlayZTV Live",
           "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63703\\/load-playlist-multi",
           "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
         },
         {
-          "channel_name": "SKY SPORTS PL - AQ",
-          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https"
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.50/hls/UUUUDD.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -685,7 +724,8 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63708/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent%3DMozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A146.0%29+Gecko%2F20100101+Firefox%2F146.0"
         }
       ],
       "isHot": false,
