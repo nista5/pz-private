@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:40:40 AM 31-12-2026",
+  "last_update_time": "02:50:37 AM 31-12-2026",
   "total_matches": 66,
   "live_match": 20,
   "upcoming_match": 41,
@@ -615,6 +615,18 @@
           "channel_name": "FUBO SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
           "drm_key": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"
+        },
+        {
+          "channel_name": "SKY SPORTS (DE/EN)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ktrgrxtyqq/out/v1/6d0899ddc4384c33a18d9b014dde0348/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "c57aa2cb9150c1f1c49343c737b89029:2265fbcec041d21051dda859af2b031a"
+        },
+        {
+          "channel_name": "DAZN SPORTS (ES)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ephibdegam/out/v1/c11771bc57454951b8ccfb9d0be30bbc/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "45600d28bec83166838a96f6165bde45:a78dfec067c97ee847a507c079af255a"
         },
         {
           "channel_name": "FUBO SPORTS FHD",
