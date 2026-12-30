@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:20:41 AM 31-12-2026",
-  "total_matches": 69,
+  "last_update_time": "03:30:49 AM 31-12-2026",
+  "total_matches": 74,
   "live_match": 21,
-  "upcoming_match": 43,
+  "upcoming_match": 48,
   "ended_match": 5,
   "matches": [
     {
@@ -1348,6 +1348,28 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Felgueiras Vs CF Estrela Amadora",
+      "eventInfo": {
+        "teamA": "Felgueiras",
+        "teamB": "CF Estrela Amadora",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3030/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3035/image",
+        "eventName": "Taça de Portugal",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",
+        "startTime": "31/12/2026 05:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_5d26ae460fa1"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "Al-Ettifaq Vs Al-Fayha",
       "eventInfo": {
         "teamA": "Al-Ettifaq",
@@ -1366,6 +1388,50 @@
       ],
       "isHot": false,
       "id": "evt_99f3437c537b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Ettifaq Vs Al-Fayha",
+      "eventInfo": {
+        "teamA": "Al-Ettifaq",
+        "teamB": "Al-Fayha",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "31/12/2026 07:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_99f3437c537b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Al-Kholood Vs Al-Hazem",
+      "eventInfo": {
+        "teamA": "Al-Kholood",
+        "teamB": "Al-Hazem",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/269199/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "31/12/2026 09:10:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bd8f47002dcb"
     },
     {
       "status": "UPCOMING",
@@ -1436,6 +1502,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Auckland FC Vs Adelaide United",
+      "eventInfo": {
+        "teamA": "Auckland FC",
+        "teamB": "Adelaide United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/800224/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
+        "eventName": "A-League Men",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "01/01/2027 10:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4d4c7e3dbcac"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Cricket",
       "event_name": "Melbourne Renegades Vs Sydney Sixers",
       "eventInfo": {
@@ -1455,6 +1543,28 @@
       ],
       "isHot": false,
       "id": "evt_c181849d7e86"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Western Sydney Wanderers Vs Macarthur FC",
+      "eventInfo": {
+        "teamA": "Western Sydney Wanderers",
+        "teamB": "Macarthur FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/72926/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
+        "eventName": "A-League Men",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "01/01/2027 02:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6e47218de62e"
     },
     {
       "status": "UPCOMING",
