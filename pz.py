@@ -32,7 +32,7 @@ from datetime import timezone, timedelta
 
 from Crypto.Cipher import AES
 
-BASE_URL = "https://adsaddaa.shop/"
+BASE_URL = "https://india-bs.shop"
 UA = "okhttp/4.12.0"
 KEY = b"cz14RStkN01PVE5w"
 IV = b"WTlEvckd2UR41sdk"
