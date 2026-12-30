@@ -1,11 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "2026-12-30T23:58:56+06:00",
-  "last_update_time_local": "11:58:56 PM 30-12-2026",
+  "last_update_time": "2026-12-31T00:00:44+06:00",
+  "last_update_time_local": "12:00:44 AM 31-12-2026",
   "timezone": "Asia/Dhaka",
   "total_matches": 70,
-  "live_match": 4,
-  "upcoming_match": 38,
+  "live_match": 6,
+  "upcoming_match": 36,
   "ended_match": 28,
   "matches": [
     {
@@ -151,7 +151,7 @@
       "id": "evt_e2fa13215c80"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "NBA",
       "eventInfo": {
@@ -177,7 +177,7 @@
       "id": "evt_7d0fbc0d8baa"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "NHL",
       "eventInfo": {
@@ -1685,6 +1685,10 @@
         },
         {
           "channel_name": "HOTSTAR HIN AQ (IND) ",
+          "stream_url": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026/master_ap.m3u8?hdnea=exp=1798730436~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026~ttl=86400~type=free~data=ip=R22fj57S4aVSjfvZqS36Hq-userid=PJvLbBeqDrhmZJYzYJgVbCcRGzM3J0qpGLnLlBdwiaF6-did=bF6CGJwOxwA-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=c5465d0f05c44972ec9b050ddcf4bd5cbefa1e7db6dd650fb17228b561e1522b"
+        },
+        {
+          "channel_name": "JIO",
           "stream_url": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026/master_ap.m3u8?hdnea=exp=1798730436~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026~ttl=86400~type=free~data=ip=R22fj57S4aVSjfvZqS36Hq-userid=PJvLbBeqDrhmZJYzYJgVbCcRGzM3J0qpGLnLlBdwiaF6-did=bF6CGJwOxwA-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=c5465d0f05c44972ec9b050ddcf4bd5cbefa1e7db6dd650fb17228b561e1522b"
         }
       ],
