@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:50:55 AM 31-12-2026",
+  "last_update_time": "02:00:50 AM 31-12-2026",
   "total_matches": 66,
-  "live_match": 16,
-  "upcoming_match": 45,
+  "live_match": 17,
+  "upcoming_match": 44,
   "ended_match": 5,
   "matches": [
     {
@@ -83,6 +83,72 @@
     {
       "status": "LIVE",
       "Category": "Football",
+      "event_name": "Fulham Vs Arsenal",
+      "eventInfo": {
+        "teamA": "Fulham",
+        "teamB": "Arsenal",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "31/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PEACOCK TV FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/lv7aeggugy/out/v1/363f099610da4a6c860dc0e524a41be7/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "aba711ef5876d5687583c1771c9bb7df:60d505ff17ddf51d982035b22bda1b8f"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a5dd6n91il/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "drm_key": "6a3e17a0b165805f692b4bdad4bb5a77:d41e00acf4f2a82209101ead1adbe461"
+        },
+        {
+          "channel_name": "SKY SPORTS (DE/EN)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad"
+        },
+        {
+          "channel_name": "DAZN SPORTS (ES)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/eodwcusqyu/out/v1/13df193b1c87469096b9cf69b4fa6991/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "ad698f979aee425587eb20586445306b:7aada3f60a8cbb04bedda1a8f47eb2d3"
+        },
+        {
+          "channel_name": "SKY FOOTBALL HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63699/load-playlist-multi?",
+          "referer": "https://gooz.aapmains.net "
+        },
+        {
+          "channel_name": "MYCO BD - AQ",
+          "stream_url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO6/hls/index.m3u8",
+          "referer": "https://myco.io/"
+        },
+        {
+          "channel_name": "PEACOCK HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63694/load-playlist-multi?",
+          "referer": "https://gooz.aapmains.net "
+        },
+        {
+          "channel_name": "ARABIC HD ",
+          "stream_url": "https://21iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.44/hls/GGGGAAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": true,
+      "id": "evt_d745c1e9ae9a"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
       "event_name": "EPL Goals Rush Vs EPL Goals Rush",
       "eventInfo": {
         "teamA": "EPL Goals Rush",
@@ -147,72 +213,6 @@
       ],
       "isHot": false,
       "id": "evt_10c895aa1f0d"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Fulham Vs Arsenal",
-      "eventInfo": {
-        "teamA": "Fulham",
-        "teamB": "Arsenal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image",
-        "eventName": "Premier League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "startTime": "31/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PEACOCK TV FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/lv7aeggugy/out/v1/363f099610da4a6c860dc0e524a41be7/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "drm_key": "aba711ef5876d5687583c1771c9bb7df:60d505ff17ddf51d982035b22bda1b8f"
-        },
-        {
-          "channel_name": "FUBO SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a5dd6n91il/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
-          "drm_key": "6a3e17a0b165805f692b4bdad4bb5a77:d41e00acf4f2a82209101ead1adbe461"
-        },
-        {
-          "channel_name": "SKY SPORTS (DE/EN)",
-          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "drm_key": "91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad"
-        },
-        {
-          "channel_name": "DAZN SPORTS (ES)",
-          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/eodwcusqyu/out/v1/13df193b1c87469096b9cf69b4fa6991/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "drm_key": "ad698f979aee425587eb20586445306b:7aada3f60a8cbb04bedda1a8f47eb2d3"
-        },
-        {
-          "channel_name": "SKY FOOTBALL HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63699/load-playlist-multi?",
-          "referer": "https://gooz.aapmains.net "
-        },
-        {
-          "channel_name": "MYCO BD - AQ",
-          "stream_url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO6/hls/index.m3u8",
-          "referer": "https://myco.io/"
-        },
-        {
-          "channel_name": "PEACOCK HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63694/load-playlist-multi?",
-          "referer": "https://gooz.aapmains.net "
-        },
-        {
-          "channel_name": "ARABIC HD ",
-          "stream_url": "https://21iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.44/hls/GGGGAAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_d745c1e9ae9a"
     },
     {
       "status": "LIVE",
@@ -304,6 +304,10 @@
           "stream_url": "https://21iptv.s3.us-east-1.amazonaws.com/bein4/720p/manifest.m3u8"
         },
         {
+          "channel_name": "STAN SPORTS FHD",
+          "stream_url": "https://dovomin.cyou/web713?x=.m3u8"
+        },
+        {
           "channel_name": "HD QUALITY",
           "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558748_gqzm.m3u8?auth_key=1798662296-0-0-d26014822128b8ee736459745ea59f6e&token=e28fff4f1b04d467&device=4&platform=rrty",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
@@ -314,6 +318,10 @@
           "stream_url": "http://193.47.62.59/hls/UUUU.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "BeIN Arabic sd",
+          "stream_url": "https://kolos.354564.sbs/hls/kora4/480p/index.m3u8"
         }
       ],
       "isHot": false,
@@ -557,7 +565,7 @@
       "id": "evt_56f273831139"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Kentucky Wildcats Vs Penn State Nittany Lions",
       "eventInfo": {
