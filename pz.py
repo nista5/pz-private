@@ -26,6 +26,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from zoneinfo import ZoneInfo
 
 from Crypto.Cipher import AES
 
@@ -35,7 +36,12 @@ UA = "okhttp/4.12.0"
 KEY = b"cz14RStkN01PVE5w"
 IV = b"WTlEvckd2UR41sdk"
 
-# LIVE সবসময় আগে, তারপর UPCOMING, শেষে ENDED
+# টাইমজোন (সোর্স ডেটা যে টাইমজোনে আছে)
+SOURCE_TZ = ZoneInfo("Asia/Dhaka")   # বাংলাদেশ সময় (UTC+6)
+# আউটপুটে ISO 8601 অফসেটের জন্য
+TZ_OFFSET = "+06:00"
+
+# LIVE সবসময় আগে, তারপর UPCOMING, শেষে ENDED
 STATUS_ORDER = {"LIVE": 0, "UPCOMING": 1, "ENDED": 2}
 
 
@@ -105,14 +111,19 @@ def fetch_events():
     return events
 
 
-def parse_event_dt(d, tm=None):
+def parse_event_dt(d, tm=None, tz=SOURCE_TZ):
+    """সোর্সের তারিখ/সময়কে timezone-aware datetime এ রূপান্তর করে।"""
     dd, mm, yy = d.split("/")
     hh, mi, ss = (tm or "00:00:00").split(":")
-    return dt.datetime(int(yy), int(mm), int(dd), int(hh), int(mi), int(ss))
+    return dt.datetime(int(yy), int(mm), int(dd), int(hh), int(mi), int(ss), tzinfo=tz)
 
 
 def event_status(ev, now=None, default_hours=6):
-    now = now or dt.datetime.now()
+    """
+    টাইমজোন-সচেতন স্ট্যাটাস নির্ণয়।
+    now না দিলে SOURCE_TZ অনুযায়ী বর্তমান সময় নেয়।
+    """
+    now = now or dt.datetime.now(SOURCE_TZ)
     start = parse_event_dt(ev["date"], ev.get("time"))
     if ev.get("end_date") and ev.get("end_time"):
         end = parse_event_dt(ev["end_date"], ev["end_time"])
@@ -224,7 +235,7 @@ def visible_events(events):
 
 
 def print_events(events, only_status=None):
-    now = dt.datetime.now()
+    now = dt.datetime.now(SOURCE_TZ)
     visible = visible_events(events)
     rows = []
     for i, e in enumerate(visible, 1):
@@ -234,10 +245,10 @@ def print_events(events, only_status=None):
         rows.append((i, st, e, start, end))
     # LIVE আগে, তারপর UPCOMING, শেষে ENDED
     rows.sort(key=lambda r: (STATUS_ORDER.get(r[1], 99), r[3]))
-    print(f"Now: {now:%Y-%m-%d %H:%M:%S} | visible events: {len(visible)}")
+    print(f"Now: {now.isoformat()} ({now.tzname()}) | visible events: {len(visible)}")
     for i, st, e, start, end in rows:
         mark = {"LIVE": "[LIVE]", "UPCOMING": "[UPCOMING]", "ENDED": "[ENDED]"}[st]
-        print(f"{i:>3} {mark:<10} {e.get('date')} {str(e.get('time'))[:5]} | {e.get('category')} | "
+        print(f"{i:>3} {mark:<10} {start.strftime('%d/%m/%Y %I:%M %p')} | {e.get('category')} | "
               f"{e.get('eventName')} | {e.get('teamAName')} vs {e.get('teamBName')} | streams={len(e.get('link_names') or [])}")
 
 
@@ -276,8 +287,10 @@ def launch_player(player, url, headers):
 
 def cmd_streams(events, idx):
     ev = get_event_by_id(events, idx)
+    st, start, end = event_status(ev)
     print(f"Event: {ev.get('category')} | {ev.get('eventName')} | "
-          f"{ev.get('teamAName')} vs {ev.get('teamBName')} | {ev.get('date')} {ev.get('time')}")
+          f"{ev.get('teamAName')} vs {ev.get('teamBName')} | "
+          f"{start.strftime('%d/%m/%Y %I:%M:%S %p')} | {st}")
     streams = resolve_streams(ev)
     if not streams:
         print("No stream links.")
@@ -323,9 +336,14 @@ def _stable_id(ev):
     return "evt_" + hashlib.md5(basis.encode("utf-8")).hexdigest()[:12]
 
 
+def _iso_local(d: dt.datetime) -> str:
+    """timezone-aware datetime কে ISO 8601 + অফসেট স্ট্রিং এ রূপান্তর।"""
+    return d.replace(tzinfo=None).strftime("%Y-%m-%dT%H:%M:%S") + TZ_OFFSET
+
+
 def _build_export_data(events):
     """Builds the full export dictionary sorted with LIVE first."""
-    now = dt.datetime.now()
+    now = dt.datetime.now(SOURCE_TZ)
     visible = visible_events(events)
     matches = []
 
@@ -337,7 +355,6 @@ def _build_export_data(events):
             streams = []
         st, start, end = event_status(ev, now)
 
-        # স্ট্রিম ডেটা তৈরি
         out_streams = []
         for s in streams:
             url = s.get("_url") or ""
@@ -369,24 +386,25 @@ def _build_export_data(events):
                 "teamBFlag": ev.get("teamBFlag") or ev.get("teamBImage") or "",
                 "eventName": ev.get("eventName", "") or "",
                 "event_logo": ev.get("event_logo") or ev.get("eventLogo") or ev.get("logo") or "",
-                "startTime": start.strftime("%d/%m/%Y %I:%M:%S %p") if start else "",
+                # ISO 8601 + টাইমজোন (স্পষ্ট ও তুলনাযোগ্য)
+                "startTime": _iso_local(start) if start else "",
+                "startTimeLocal": start.strftime("%d/%m/%Y %I:%M:%S %p") if start else "",
+                "timezone": "Asia/Dhaka",
             },
             "streams": out_streams,
             "isHot": bool(ev.get("isHot") or ev.get("hot")),
             "id": _stable_id(ev),
-            # সর্টিংয়ের জন্য ভেতরে start টাইম রাখি (পরে বাদ দেওয়া হবে না)
-            "_start_ms": start.timestamp() if start else 0,
+            "_start_ts": start.timestamp() if start else 0,
         }
 
     with ThreadPoolExecutor(max_workers=6) as pool:
         matches = list(pool.map(process, visible))
 
     # সর্টিং: আগে LIVE, তারপর UPCOMING, শেষে ENDED; একই স্ট্যাটাসে শুরু সময় অনুযায়ী
-    matches.sort(key=lambda m: (STATUS_ORDER.get(m["status"], 99), m.get("_start_ms", 0)))
+    matches.sort(key=lambda m: (STATUS_ORDER.get(m["status"], 99), m.get("_start_ts", 0)))
 
-    # সর্টিংয়ের সহায়ক ফিল্ডটি বাদ দিই
     for m in matches:
-        m.pop("_start_ms", None)
+        m.pop("_start_ts", None)
 
     live = sum(1 for m in matches if m["status"] == "LIVE")
     upcoming = sum(1 for m in matches if m["status"] == "UPCOMING")
@@ -394,7 +412,10 @@ def _build_export_data(events):
 
     return {
         "name": "Live and Upcoming Sports Data",
-        "last_update_time": now.strftime("%I:%M:%S %p %d-%m-%Y"),
+        # ISO 8601 + টাইমজোন (আগের DD-MM-YYYY এর বদলে)
+        "last_update_time": _iso_local(now),
+        "last_update_time_local": now.strftime("%I:%M:%S %p %d-%m-%Y"),
+        "timezone": "Asia/Dhaka",
         "total_matches": len(matches),
         "live_match": live,
         "upcoming_match": upcoming,
