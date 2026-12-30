@@ -5,11 +5,11 @@ Supports both the current interceptor-wrapped payloads and the classic format
 (still used by event_cats.txt).
 
 Usage:
-  python playz_live.py live
-  python playz_live.py watch [seconds]
-  python playz_live.py streams <event_id>
-  python playz_live.py play <event_id> [--stream N] [--player ffplay]
-  python playz_live.py export [-o live.json]
+  python pz.py live
+  python pz.py watch [seconds]
+  python pz.py streams <event_id>
+  python pz.py play <event_id> [--stream N] [--player ffplay]
+  python pz.py export [-o live.json]
 """
 import argparse
 import base64
@@ -24,6 +24,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 from Crypto.Cipher import AES
 
@@ -32,6 +33,8 @@ BASE_URL = "https://india-bs.shop/"
 UA = "okhttp/4.12.0"
 KEY = b"cz14RStkN01PVE5w"
 IV = b"WTlEvckd2UR41sdk"
+
+STATUS_ORDER = {"LIVE": 0, "UPCOMING": 1, "ENDED": 2}
 
 
 def http_get(url, timeout=30):
@@ -307,25 +310,83 @@ def cmd_play(events, idx, stream_no, player):
     print("No directly playable non-DRM stream resolved. Use `streams` to inspect resolvers/DRM.")
 
 
-def cmd_export(events, output):
-    """live.json ফাইল তৈরি করে, যাতে ওয়ার্কফ্লোর পরবর্তী স্টেপ তা ভ্যালিডেট করতে পারে।"""
-    data = []
-    for ev in visible_events(events):
-        st, _, _ = event_status(ev)
-        streams = resolve_streams(ev)
-        data.append({
-            "eventName": ev.get("eventName"),
-            "category": ev.get("category"),
-            "teamAName": ev.get("teamAName"),
-            "teamBName": ev.get("teamBName"),
-            "date": ev.get("date"),
-            "time": ev.get("time"),
+def _build_export_data(events):
+    """Builds the full export dictionary compatible with the validator."""
+    now = dt.datetime.now()
+    visible = visible_events(events)
+    matches = []
+
+    def process(ev):
+        try:
+            streams = resolve_streams(ev)
+        except Exception as ex:
+            print(f"[warn] {ev.get('teamAName')} vs {ev.get('teamBName')}: {ex}", file=sys.stderr)
+            streams = []
+        st, start, end = event_status(ev, now)
+        # Convert stream details to match expected format
+        out_streams = []
+        for s in streams:
+            url = s.get("_url") or ""
+            if not url and str(s.get("link", "")).startswith("http"):
+                url = str(s["link"]).split("|", 1)[0]
+            if not url:
+                continue
+            hdr = s.get("_headers") or {}
+            st_item = {
+                "channel_name": s.get("name", "") or "",
+                "stream_url": url,
+            }
+            if hdr.get("User-Agent"):
+                st_item["user_agent"] = hdr["User-Agent"]
+            if hdr.get("Referer"):
+                st_item["referer"] = hdr["Referer"]
+            if s.get("_drm"):
+                st_item["drm_key"] = s["_drm"]
+            out_streams.append(st_item)
+
+        return {
             "status": st,
-            "streams": streams,
-        })
+            "Category": ev.get("category", "") or "",
+            "event_name": ev.get("eventName", "") or f"{ev.get('teamAName', '')} Vs {ev.get('teamBName', '')}",
+            "eventInfo": {
+                "teamA": ev.get("teamAName", "") or "",
+                "teamB": ev.get("teamBName", "") or "",
+                "teamAFlag": ev.get("teamAFlag") or ev.get("teamAImage") or "",
+                "teamBFlag": ev.get("teamBFlag") or ev.get("teamBImage") or "",
+                "eventName": ev.get("eventName", "") or "",
+                "event_logo": ev.get("event_logo") or ev.get("eventLogo") or ev.get("logo") or "",
+                "startTime": start.strftime("%d/%m/%Y %I:%M:%S %p") if start else "",
+            },
+            "streams": out_streams,
+            "isHot": bool(ev.get("isHot") or ev.get("hot")),
+            "id": str(ev.get("id") or f"evt_{abs(hash(ev.get('eventName', '') + ev.get('date', ''))) % 1000000}"),
+        }
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        matches = list(pool.map(process, visible))
+
+    live = sum(1 for m in matches if m["status"] == "LIVE")
+    upcoming = sum(1 for m in matches if m["status"] == "UPCOMING")
+    ended = sum(1 for m in matches if m["status"] == "ENDED")
+
+    return {
+        "name": "Live and Upcoming Sports Data",
+        "last_update_time": now.strftime("%I:%M:%S %p %d-%m-%Y"),
+        "total_matches": len(matches),
+        "live_match": live,
+        "upcoming_match": upcoming,
+        "ended_match": ended,
+        "matches": matches,
+    }
+
+
+def cmd_export(events, output):
+    data = _build_export_data(events)
     with open(output, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-    print(f"Wrote {output}: {len(data)} events", file=sys.stderr)
+    print(f"Wrote {output}: total={data['total_matches']} "
+          f"live={data['live_match']} upcoming={data['upcoming_match']} ended={data['ended_match']}",
+          file=sys.stderr)
 
 
 def main():
@@ -342,7 +403,6 @@ def main():
     p.add_argument("event_id", type=int)
     p.add_argument("--stream", type=int, default=None)
     p.add_argument("--player", default="ffplay")
-    # --- export কমান্ড যোগ করা হলো ---
     e = sub.add_parser("export")
     e.add_argument("-o", "--output", default="live.json")
     args = ap.parse_args()
