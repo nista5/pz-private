@@ -1,263 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:40:33 PM 30-12-2026",
+  "last_update_time": "04:45:06 PM 30-12-2026",
   "total_matches": 73,
   "live_match": 5,
   "upcoming_match": 62,
   "ended_match": 6,
   "matches": [
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "The - Golazo Show",
-      "eventInfo": {
-        "teamA": "Golazo Show",
-        "teamB": "Golazo Show",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf0OgZU9w1HJQZAizR01jaXii00guX9UNv-QR5cveBhQ&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf0OgZU9w1HJQZAizR01jaXii00guX9UNv-QR5cveBhQ&s=10",
-        "eventName": "The - Golazo Show",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf0OgZU9w1HJQZAizR01jaXii00guX9UNv-QR5cveBhQ&s=10",
-        "startTime": "26/11/2026 05:40:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dfwewesw54/out/v1/522359f03dd5411fa96d4fb84375f0df/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "629217a2952c541bed541053bebb6e79:78329d9e16fd79edd93ff9f7f9c758e8"
-        },
-        {
-          "channel_name": "CBS SPORTS GOLAZO AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_174318"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Tennis",
-      "event_name": "Next Gen ATP Finals",
-      "eventInfo": {
-        "teamA": "ATP",
-        "teamB": "ATP ",
-        "teamAFlag": "https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png",
-        "teamBFlag": "https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png",
-        "eventName": "Next Gen ATP Finals",
-        "event_logo": "https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png",
-        "startTime": "13/12/2026 04:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "BEIN SPORTS - AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "drm_key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
-        },
-        {
-          "channel_name": "TSN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
-          "drm_key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
-        },
-        {
-          "channel_name": "SKY TOP EVENT AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "channel_name": "SKY TENNIS AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
-        },
-        {
-          "channel_name": "TENNIS 2 - AQ ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfigtl960n/out/v1/5ba5484550e84681bff2e8ca994266c1/cenc.mpd",
-          "drm_key": "59f50679c9e60963bd0cb6640992aaaa:8685817c4d31f322e08940feeae2855a"
-        },
-        {
-          "channel_name": "SETANTA SPORTS AQ ",
-          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
-        },
-        {
-          "channel_name": "FANCODE [IND]",
-          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251156_english_hls_691d0d362670550_1ta-di_h264/index.m3u8",
-          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-          "referer": "https://fancode.com/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_159052"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Mixed Martial Arts",
-      "event_name": "PFL LYON",
-      "eventInfo": {
-        "teamA": "LAPILUS",
-        "teamB": "McKEE",
-        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
-        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
-        "eventName": "PFL LYON",
-        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
-        "startTime": "19/12/2026 04:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zywvfxxglk/out/v1/d22072d1eb754cf3bab56a1c1efb43e4/cenc.mpd",
-          "drm_key": "311d8ccef9bb25b5a907ec1506248a78:52fb791b59f54ada3d6c5e12937349e4"
-        },
-        {
-          "channel_name": "AD SPORTS EN/AR - AQ ",
-          "stream_url": "https://fawah.pukadis.workers.dev/sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd",
-          "user_agent": "(function(_0x268463,_0x4ce089){function _0x5835c9(_0x1c78aa,_0x3715e,_0x297530,_0xe6df6){return _0x3ae3(_0x37165e-0x1b2,_0x1c78aa)",
-          "drm_key": "117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13"
-        },
-        {
-          "channel_name": "STAN SPORTS AQ (AUS) ",
-          "stream_url": "https://fastlylive.stan.video/out/v1/live/live-6320850B/CENCxALL/timeline.mpd",
-          "drm_key": "fee515861cc63bd8b56c26db1636500f:249af28eb5b627cb6eb623947ba72679"
-        },
-        {
-          "channel_name": "TAPMAD - AQ ",
-          "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
-          "referer": "https://tapmad.com/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/62386/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://pl.playlist6.space/playlist/62386/simplefuturetower92/caxi",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_623229"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Boxing",
-      "event_name": "MVP",
-      "eventInfo": {
-        "teamA": "Jack Paul",
-        "teamB": "Cedric Doumbe",
-        "teamAFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-        "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
-        "eventName": "MVP",
-        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
-        "startTime": "24/12/2026 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN PPV HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.44/hls/LLLL.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_90734"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Mixed Martial Arts",
-      "event_name": "OKTAGON 100",
-      "eventInfo": {
-        "teamA": "JOTKO",
-        "teamB": "MURADOV",
-        "teamAFlag": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
-        "teamBFlag": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
-        "eventName": "OKTAGON 100",
-        "event_logo": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
-        "startTime": "29/12/2026 05:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN EN AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nc3sxrc7dw/out/v1/5060bc4defb14e97b5f70ab0cd28e92c/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "d1ccb60d03408bb0c3f807c32780521d:16ebbebe038bed9c23061e83ccd81247"
-        },
-        {
-          "channel_name": "RTL+ DE AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wboogj1kud/out/v1/59e8a7cb020d46858acbc8053bcf239d/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "4417fc3f2895bb4f667e0f845ad4b42b:122bc79d8a56d32f9db010903e230589"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/biii.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_801379"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Darts",
-      "event_name": "Darts Live - WM",
-      "eventInfo": {
-        "teamA": "Darts",
-        "teamB": "Darts",
-        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "eventName": "Darts Live - WM",
-        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-        "startTime": "30/12/2026 12:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN EN AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8lcwohawn1/out/v1/23da64e6323c460dbb5596506c1bf521/cenc.mpd",
-          "drm_key": "f923ecf6c156a55f6a1b743125087e31:9d756ce558618cf90fc804f91a40bfd0"
-        },
-        {
-          "channel_name": "DAZN DE AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/y3vc0is0aw/out/v1/bc2ee3f39ac84392bcb5d54a7df2b483/cenc.mpd",
-          "drm_key": "8813f526147148d9bc94ad8c2455c196:ba4f52b1e25577a0635f5ca13148dce6"
-        },
-        {
-          "channel_name": "SPORT 1 DE AQ ",
-          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
-          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
-        },
-        {
-          "channel_name": "NOVA SPORT CZ AQ ",
-          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_36487"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -286,7 +34,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_171957"
+      "id": "evt_213a36a21414"
     },
     {
       "status": "LIVE",
@@ -310,7 +58,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_171957"
+      "id": "evt_56e76041850d"
     },
     {
       "status": "LIVE",
@@ -346,7 +94,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_171957"
+      "id": "evt_783c3d7dabb3"
     },
     {
       "status": "LIVE",
@@ -395,7 +143,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_199961"
+      "id": "evt_5f17a24c6356"
     },
     {
       "status": "LIVE",
@@ -424,7 +172,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_27621"
+      "id": "evt_8664866ab421"
     },
     {
       "status": "UPCOMING",
@@ -448,7 +196,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_814762"
+      "id": "evt_25f542b89fb9"
     },
     {
       "status": "UPCOMING",
@@ -470,7 +218,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_814762"
+      "id": "evt_2584b9253eea"
     },
     {
       "status": "UPCOMING",
@@ -492,7 +240,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_814762"
+      "id": "evt_027643c4e2c7"
     },
     {
       "status": "UPCOMING",
@@ -522,7 +270,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_109225"
+      "id": "evt_eca1bd50e27b"
     },
     {
       "status": "UPCOMING",
@@ -546,7 +294,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_42190"
+      "id": "evt_10c895aa1f0d"
     },
     {
       "status": "UPCOMING",
@@ -570,7 +318,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_42190"
+      "id": "evt_d745c1e9ae9a"
     },
     {
       "status": "UPCOMING",
@@ -594,7 +342,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_42190"
+      "id": "evt_df3be4b15b44"
     },
     {
       "status": "UPCOMING",
@@ -618,7 +366,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_42190"
+      "id": "evt_e8be04eac29f"
     },
     {
       "status": "UPCOMING",
@@ -642,7 +390,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_42190"
+      "id": "evt_7e3841532299"
     },
     {
       "status": "UPCOMING",
@@ -664,7 +412,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_814762"
+      "id": "evt_dd5c59f0f0b1"
     },
     {
       "status": "UPCOMING",
@@ -686,7 +434,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_680453"
+      "id": "evt_82a675abfd80"
     },
     {
       "status": "UPCOMING",
@@ -708,7 +456,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_680453"
+      "id": "evt_a7f428ca75c4"
     },
     {
       "status": "UPCOMING",
@@ -730,7 +478,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_680453"
+      "id": "evt_b4feaa5c71eb"
     },
     {
       "status": "UPCOMING",
@@ -752,7 +500,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_680453"
+      "id": "evt_985f6354120b"
     },
     {
       "status": "UPCOMING",
@@ -774,7 +522,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_680453"
+      "id": "evt_60c9234cb426"
     },
     {
       "status": "UPCOMING",
@@ -798,7 +546,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_680453"
+      "id": "evt_c6d5e8a7ca90"
     },
     {
       "status": "UPCOMING",
@@ -822,7 +570,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_814762"
+      "id": "evt_56f273831139"
     },
     {
       "status": "UPCOMING",
@@ -851,7 +599,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_27621"
+      "id": "evt_32978d12f0b3"
     },
     {
       "status": "UPCOMING",
@@ -873,7 +621,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_42190"
+      "id": "evt_d6ac375b8f30"
     },
     {
       "status": "UPCOMING",
@@ -895,7 +643,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_42190"
+      "id": "evt_e79ba73f8616"
     },
     {
       "status": "UPCOMING",
@@ -917,7 +665,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_897262"
+      "id": "evt_52b2ed902efb"
     },
     {
       "status": "UPCOMING",
@@ -939,7 +687,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_500058"
+      "id": "evt_bbe7a2680dce"
     },
     {
       "status": "UPCOMING",
@@ -969,7 +717,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_109225"
+      "id": "evt_97e576f7b475"
     },
     {
       "status": "UPCOMING",
@@ -1021,7 +769,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_408060"
+      "id": "evt_e2fa13215c80"
     },
     {
       "status": "UPCOMING",
@@ -1045,7 +793,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_12667"
+      "id": "evt_7d0fbc0d8baa"
     },
     {
       "status": "UPCOMING",
@@ -1067,7 +815,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_813753"
+      "id": "evt_1c102e2c0b3b"
     },
     {
       "status": "UPCOMING",
@@ -1091,7 +839,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_12667"
+      "id": "evt_faf863314c0a"
     },
     {
       "status": "UPCOMING",
@@ -1113,7 +861,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_813753"
+      "id": "evt_bd810b5977f1"
     },
     {
       "status": "UPCOMING",
@@ -1137,7 +885,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_367246"
+      "id": "evt_35d14dc99ce8"
     },
     {
       "status": "UPCOMING",
@@ -1179,7 +927,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_749471"
+      "id": "evt_88218d331e39"
     },
     {
       "status": "UPCOMING",
@@ -1203,7 +951,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_12667"
+      "id": "evt_4d81182aaa80"
     },
     {
       "status": "UPCOMING",
@@ -1227,7 +975,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_12667"
+      "id": "evt_38a6bfc88cdb"
     },
     {
       "status": "UPCOMING",
@@ -1251,7 +999,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_12667"
+      "id": "evt_98ab79ebe6c4"
     },
     {
       "status": "UPCOMING",
@@ -1273,7 +1021,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_813753"
+      "id": "evt_f8b4c3f80a34"
     },
     {
       "status": "UPCOMING",
@@ -1297,7 +1045,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_12667"
+      "id": "evt_9afa492438ae"
     },
     {
       "status": "UPCOMING",
@@ -1319,7 +1067,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_813753"
+      "id": "evt_1c8850e0575a"
     },
     {
       "status": "UPCOMING",
@@ -1353,7 +1101,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_609650"
+      "id": "evt_0e968efab894"
     },
     {
       "status": "UPCOMING",
@@ -1375,7 +1123,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_712430"
+      "id": "evt_81ab04a022ca"
     },
     {
       "status": "UPCOMING",
@@ -1430,7 +1178,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_376579"
+      "id": "evt_7a7c0aba19b2"
     },
     {
       "status": "UPCOMING",
@@ -1452,7 +1200,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_338984"
+      "id": "evt_99f3437c537b"
     },
     {
       "status": "UPCOMING",
@@ -1474,7 +1222,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_338984"
+      "id": "evt_bd8f47002dcb"
     },
     {
       "status": "UPCOMING",
@@ -1497,7 +1245,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_338984"
+      "id": "evt_9e5c5a2306cf"
     },
     {
       "status": "UPCOMING",
@@ -1519,7 +1267,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_535963"
+      "id": "evt_e59c0d6670af"
     },
     {
       "status": "UPCOMING",
@@ -1553,7 +1301,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_872472"
+      "id": "evt_5cd564b21cc2"
     },
     {
       "status": "UPCOMING",
@@ -1599,7 +1347,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_243313"
+      "id": "evt_0f1177b1b859"
     },
     {
       "status": "UPCOMING",
@@ -1642,7 +1390,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_186749"
+      "id": "evt_433c2eeb67f3"
     },
     {
       "status": "UPCOMING",
@@ -1712,7 +1460,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_313486"
+      "id": "evt_4432632ef35e"
     },
     {
       "status": "UPCOMING",
@@ -1736,7 +1484,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_924693"
+      "id": "evt_e711e4fd83fa"
     },
     {
       "status": "UPCOMING",
@@ -1762,7 +1510,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_402811"
+      "id": "evt_fd4573e1b5f8"
     },
     {
       "status": "UPCOMING",
@@ -1797,7 +1545,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_180913"
+      "id": "evt_45759e222d12"
     },
     {
       "status": "UPCOMING",
@@ -1819,7 +1567,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_448652"
+      "id": "evt_deb547b4a26f"
     },
     {
       "status": "UPCOMING",
@@ -1841,7 +1589,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_279776"
+      "id": "evt_b5cc42052700"
     },
     {
       "status": "UPCOMING",
@@ -1863,7 +1611,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_574055"
+      "id": "evt_6897adb824ed"
     },
     {
       "status": "UPCOMING",
@@ -1897,7 +1645,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_836655"
+      "id": "evt_f634f280b9b5"
     },
     {
       "status": "UPCOMING",
@@ -1919,7 +1667,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_379597"
+      "id": "evt_22a1e5220e50"
     },
     {
       "status": "UPCOMING",
@@ -1941,7 +1689,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_115844"
+      "id": "evt_cf98062e8f85"
     },
     {
       "status": "UPCOMING",
@@ -1969,7 +1717,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_867032"
+      "id": "evt_f03f7ba272ed"
     },
     {
       "status": "UPCOMING",
@@ -2003,7 +1751,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_783825"
+      "id": "evt_8edc127fdf42"
     },
     {
       "status": "UPCOMING",
@@ -2042,7 +1790,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_274594"
+      "id": "evt_898a826f2965"
     },
     {
       "status": "UPCOMING",
@@ -2088,7 +1836,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_924956"
+      "id": "evt_de51553b62fc"
     },
     {
       "status": "UPCOMING",
@@ -2137,7 +1885,7 @@
         }
       ],
       "isHot": false,
-      "id": "evt_800544"
+      "id": "evt_ec2e615c8bc4"
     },
     {
       "status": "UPCOMING",
@@ -2171,7 +1919,259 @@
         }
       ],
       "isHot": false,
-      "id": "evt_30221"
+      "id": "evt_bae6f19e6dde"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "The - Golazo Show",
+      "eventInfo": {
+        "teamA": "Golazo Show",
+        "teamB": "Golazo Show",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf0OgZU9w1HJQZAizR01jaXii00guX9UNv-QR5cveBhQ&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf0OgZU9w1HJQZAizR01jaXii00guX9UNv-QR5cveBhQ&s=10",
+        "eventName": "The - Golazo Show",
+        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf0OgZU9w1HJQZAizR01jaXii00guX9UNv-QR5cveBhQ&s=10",
+        "startTime": "26/11/2026 05:40:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PARAMOUNT+",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dfwewesw54/out/v1/522359f03dd5411fa96d4fb84375f0df/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "629217a2952c541bed541053bebb6e79:78329d9e16fd79edd93ff9f7f9c758e8"
+        },
+        {
+          "channel_name": "CBS SPORTS GOLAZO AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2db2c48d827a"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Tennis",
+      "event_name": "Next Gen ATP Finals",
+      "eventInfo": {
+        "teamA": "ATP",
+        "teamB": "ATP ",
+        "teamAFlag": "https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png",
+        "teamBFlag": "https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png",
+        "eventName": "Next Gen ATP Finals",
+        "event_logo": "https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png",
+        "startTime": "13/12/2026 04:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "BEIN SPORTS - AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "drm_key": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
+        },
+        {
+          "channel_name": "TSN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
+          "drm_key": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
+        },
+        {
+          "channel_name": "SKY TOP EVENT AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "channel_name": "SKY TENNIS AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
+        },
+        {
+          "channel_name": "TENNIS 2 - AQ ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfigtl960n/out/v1/5ba5484550e84681bff2e8ca994266c1/cenc.mpd",
+          "drm_key": "59f50679c9e60963bd0cb6640992aaaa:8685817c4d31f322e08940feeae2855a"
+        },
+        {
+          "channel_name": "SETANTA SPORTS AQ ",
+          "stream_url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8"
+        },
+        {
+          "channel_name": "FANCODE [IND]",
+          "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251156_english_hls_691d0d362670550_1ta-di_h264/index.m3u8",
+          "user_agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+          "referer": "https://fancode.com/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_81e045321732"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Mixed Martial Arts",
+      "event_name": "PFL LYON",
+      "eventInfo": {
+        "teamA": "LAPILUS",
+        "teamB": "McKEE",
+        "teamAFlag": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
+        "teamBFlag": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
+        "eventName": "PFL LYON",
+        "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",
+        "startTime": "19/12/2026 04:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zywvfxxglk/out/v1/d22072d1eb754cf3bab56a1c1efb43e4/cenc.mpd",
+          "drm_key": "311d8ccef9bb25b5a907ec1506248a78:52fb791b59f54ada3d6c5e12937349e4"
+        },
+        {
+          "channel_name": "AD SPORTS EN/AR - AQ ",
+          "stream_url": "https://fawah.pukadis.workers.dev/sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd",
+          "user_agent": "(function(_0x268463,_0x4ce089){function _0x5835c9(_0x1c78aa,_0x3715e,_0x297530,_0xe6df6){return _0x3ae3(_0x37165e-0x1b2,_0x1c78aa)",
+          "drm_key": "117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13"
+        },
+        {
+          "channel_name": "STAN SPORTS AQ (AUS) ",
+          "stream_url": "https://fastlylive.stan.video/out/v1/live/live-6320850B/CENCxALL/timeline.mpd",
+          "drm_key": "fee515861cc63bd8b56c26db1636500f:249af28eb5b627cb6eb623947ba72679"
+        },
+        {
+          "channel_name": "TAPMAD - AQ ",
+          "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+          "referer": "https://tapmad.com/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/62386/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://pl.playlist6.space/playlist/62386/simplefuturetower92/caxi",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_338d3e399ea4"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Boxing",
+      "event_name": "MVP",
+      "eventInfo": {
+        "teamA": "Jack Paul",
+        "teamB": "Cedric Doumbe",
+        "teamAFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+        "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
+        "eventName": "MVP",
+        "event_logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
+        "startTime": "24/12/2026 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN PPV HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.44/hls/LLLL.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2cf04353a95f"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Mixed Martial Arts",
+      "event_name": "OKTAGON 100",
+      "eventInfo": {
+        "teamA": "JOTKO",
+        "teamB": "MURADOV",
+        "teamAFlag": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
+        "teamBFlag": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
+        "eventName": "OKTAGON 100",
+        "event_logo": "https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",
+        "startTime": "29/12/2026 05:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN EN AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nc3sxrc7dw/out/v1/5060bc4defb14e97b5f70ab0cd28e92c/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d1ccb60d03408bb0c3f807c32780521d:16ebbebe038bed9c23061e83ccd81247"
+        },
+        {
+          "channel_name": "RTL+ DE AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wboogj1kud/out/v1/59e8a7cb020d46858acbc8053bcf239d/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "4417fc3f2895bb4f667e0f845ad4b42b:122bc79d8a56d32f9db010903e230589"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/biii.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b7b02aea17e5"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Darts",
+      "event_name": "Darts Live - WM",
+      "eventInfo": {
+        "teamA": "Darts",
+        "teamB": "Darts",
+        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "eventName": "Darts Live - WM",
+        "event_logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "startTime": "30/12/2026 12:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "DAZN EN AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8lcwohawn1/out/v1/23da64e6323c460dbb5596506c1bf521/cenc.mpd",
+          "drm_key": "f923ecf6c156a55f6a1b743125087e31:9d756ce558618cf90fc804f91a40bfd0"
+        },
+        {
+          "channel_name": "DAZN DE AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/y3vc0is0aw/out/v1/bc2ee3f39ac84392bcb5d54a7df2b483/cenc.mpd",
+          "drm_key": "8813f526147148d9bc94ad8c2455c196:ba4f52b1e25577a0635f5ca13148dce6"
+        },
+        {
+          "channel_name": "SPORT 1 DE AQ ",
+          "stream_url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+          "drm_key": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0"
+        },
+        {
+          "channel_name": "NOVA SPORT CZ AQ ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4c15112b3fd7"
     }
   ]
 }
