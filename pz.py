@@ -14,6 +14,7 @@ Usage:
 import argparse
 import base64
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -34,6 +35,7 @@ UA = "okhttp/4.12.0"
 KEY = b"cz14RStkN01PVE5w"
 IV = b"WTlEvckd2UR41sdk"
 
+# LIVE সবসময় আগে, তারপর UPCOMING, শেষে ENDED
 STATUS_ORDER = {"LIVE": 0, "UPCOMING": 1, "ENDED": 2}
 
 
@@ -230,6 +232,8 @@ def print_events(events, only_status=None):
         if only_status and st != only_status:
             continue
         rows.append((i, st, e, start, end))
+    # LIVE আগে, তারপর UPCOMING, শেষে ENDED
+    rows.sort(key=lambda r: (STATUS_ORDER.get(r[1], 99), r[3]))
     print(f"Now: {now:%Y-%m-%d %H:%M:%S} | visible events: {len(visible)}")
     for i, st, e, start, end in rows:
         mark = {"LIVE": "[LIVE]", "UPCOMING": "[UPCOMING]", "ENDED": "[ENDED]"}[st]
@@ -310,8 +314,17 @@ def cmd_play(events, idx, stream_no, player):
     print("No directly playable non-DRM stream resolved. Use `streams` to inspect resolvers/DRM.")
 
 
+def _stable_id(ev):
+    """প্রতিটি ইভেন্টের জন্য ইউনিক ও ডিটারমিনিস্টিক আইডি তৈরি করে।"""
+    if ev.get("id"):
+        return str(ev["id"])
+    basis = "|".join(str(ev.get(k, "")) for k in
+                     ("eventName", "teamAName", "teamBName", "date", "time"))
+    return "evt_" + hashlib.md5(basis.encode("utf-8")).hexdigest()[:12]
+
+
 def _build_export_data(events):
-    """Builds the full export dictionary compatible with the validator."""
+    """Builds the full export dictionary sorted with LIVE first."""
     now = dt.datetime.now()
     visible = visible_events(events)
     matches = []
@@ -323,7 +336,8 @@ def _build_export_data(events):
             print(f"[warn] {ev.get('teamAName')} vs {ev.get('teamBName')}: {ex}", file=sys.stderr)
             streams = []
         st, start, end = event_status(ev, now)
-        # Convert stream details to match expected format
+
+        # স্ট্রিম ডেটা তৈরি
         out_streams = []
         for s in streams:
             url = s.get("_url") or ""
@@ -359,11 +373,20 @@ def _build_export_data(events):
             },
             "streams": out_streams,
             "isHot": bool(ev.get("isHot") or ev.get("hot")),
-            "id": str(ev.get("id") or f"evt_{abs(hash(ev.get('eventName', '') + ev.get('date', ''))) % 1000000}"),
+            "id": _stable_id(ev),
+            # সর্টিংয়ের জন্য ভেতরে start টাইম রাখি (পরে বাদ দেওয়া হবে না)
+            "_start_ms": start.timestamp() if start else 0,
         }
 
     with ThreadPoolExecutor(max_workers=6) as pool:
         matches = list(pool.map(process, visible))
+
+    # সর্টিং: আগে LIVE, তারপর UPCOMING, শেষে ENDED; একই স্ট্যাটাসে শুরু সময় অনুযায়ী
+    matches.sort(key=lambda m: (STATUS_ORDER.get(m["status"], 99), m.get("_start_ms", 0)))
+
+    # সর্টিংয়ের সহায়ক ফিল্ডটি বাদ দিই
+    for m in matches:
+        m.pop("_start_ms", None)
 
     live = sum(1 for m in matches if m["status"] == "LIVE")
     upcoming = sum(1 for m in matches if m["status"] == "UPCOMING")
