@@ -9,10 +9,7 @@ Usage:
   python playz_live.py watch [seconds]
   python playz_live.py streams <event_id>
   python playz_live.py play <event_id> [--stream N] [--player ffplay]
-
-Key/IV are for the current APK signing certificate:
-  key = cz14RStkN01PVE5w
-  iv  = WTlEvckd2UR41sdk
+  python playz_live.py export [-o live.json]
 """
 import argparse
 import base64
@@ -30,7 +27,7 @@ import urllib.request
 
 from Crypto.Cipher import AES
 
-# আপডেট করা সঠিক সার্ভার URL (index.js থেকে নেওয়া)
+# আপডেট করা সঠিক সার্ভার URL
 BASE_URL = "https://india-bs.shop/"
 UA = "okhttp/4.12.0"
 KEY = b"cz14RStkN01PVE5w"
@@ -57,7 +54,6 @@ def _b64_decode(data) -> bytes:
 
 
 def _decrypt_classic(raw) -> bytes:
-    # Base64 -> swap adjacent bytes -> reverse -> Base64 -> AES-128-CBC/PKCS7
     s = _b64_decode(raw).decode("latin1")
     a = list(s)
     for i in range(0, len(a) - 1, 2):
@@ -73,7 +69,6 @@ def _decrypt_classic(raw) -> bytes:
 
 
 def decrypt_payload(raw: bytes) -> bytes:
-    """Decrypt both classic and current interceptor-wrapped upstream payloads."""
     text = raw.decode("utf-8", "replace").strip()
     if text.startswith("[") or text.startswith("{"):
         return text.encode("utf-8")
@@ -264,7 +259,6 @@ def launch_player(player, url, headers):
     elif player == "vlc":
         cmd = [exe]
         if headers:
-            hdr = "".join(f"{k}: {v}\r\n" for k, v in headers.items())
             cmd += ["--http-referrer", headers.get("Referer", ""), "--http-user-agent", headers.get("User-Agent", "")]
         cmd.append(url)
     else:
@@ -313,6 +307,27 @@ def cmd_play(events, idx, stream_no, player):
     print("No directly playable non-DRM stream resolved. Use `streams` to inspect resolvers/DRM.")
 
 
+def cmd_export(events, output):
+    """live.json ফাইল তৈরি করে, যাতে ওয়ার্কফ্লোর পরবর্তী স্টেপ তা ভ্যালিডেট করতে পারে।"""
+    data = []
+    for ev in visible_events(events):
+        st, _, _ = event_status(ev)
+        streams = resolve_streams(ev)
+        data.append({
+            "eventName": ev.get("eventName"),
+            "category": ev.get("category"),
+            "teamAName": ev.get("teamAName"),
+            "teamBName": ev.get("teamBName"),
+            "date": ev.get("date"),
+            "time": ev.get("time"),
+            "status": st,
+            "streams": streams,
+        })
+    with open(output, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+    print(f"Wrote {output}: {len(data)} events", file=sys.stderr)
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -327,6 +342,9 @@ def main():
     p.add_argument("event_id", type=int)
     p.add_argument("--stream", type=int, default=None)
     p.add_argument("--player", default="ffplay")
+    # --- export কমান্ড যোগ করা হলো ---
+    e = sub.add_parser("export")
+    e.add_argument("-o", "--output", default="live.json")
     args = ap.parse_args()
 
     if args.cmd == "watch":
@@ -336,6 +354,9 @@ def main():
             print_events(events, only_status="LIVE")
             print(f"\nRefreshing in {args.seconds}s ... Ctrl+C to stop")
             time.sleep(args.seconds)
+    elif args.cmd == "export":
+        events = fetch_events()
+        cmd_export(events, args.output)
     else:
         events = fetch_events()
         if args.cmd == "live":
