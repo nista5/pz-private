@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:30:45 AM 31-12-2026",
+  "last_update_time": "05:40:40 AM 31-12-2026",
   "total_matches": 79,
   "live_match": 3,
   "upcoming_match": 63,
@@ -146,7 +146,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://edge1.candyshop.st/live3/tv401893031/index.m3u8?st=kKfqYePyBZDKryVOgXivJw&e=1798684206",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://xstream.st/livetv.php?stream=tv401893031"
         }
       ],
       "isHot": false,
