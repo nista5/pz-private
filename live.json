@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:20:36 AM 31-12-2026",
+  "last_update_time": "04:30:52 AM 31-12-2026",
   "total_matches": 79,
   "live_match": 9,
-  "upcoming_match": 64,
-  "ended_match": 6,
+  "upcoming_match": 63,
+  "ended_match": 7,
   "matches": [
     {
       "status": "LIVE",
@@ -79,30 +79,6 @@
       ],
       "isHot": false,
       "id": "evt_eca1bd50e27b"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Virtus Bologna Vs EA7 Emporio Armani Milano",
-      "eventInfo": {
-        "teamA": "Virtus Bologna",
-        "teamB": "EA7 Emporio Armani Milano",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/5621/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3580/image",
-        "eventName": "Euroleague",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "31/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/D888AA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_dd5c59f0f0b1"
     },
     {
       "status": "LIVE",
@@ -382,7 +358,7 @@
       "id": "evt_bbe7a2680dce"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Germany U20 Vs Slovakia U20",
       "eventInfo": {
@@ -2425,6 +2401,30 @@
       ],
       "isHot": false,
       "id": "evt_49471ff80b97"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Virtus Bologna Vs EA7 Emporio Armani Milano",
+      "eventInfo": {
+        "teamA": "Virtus Bologna",
+        "teamB": "EA7 Emporio Armani Milano",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5621/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3580/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "31/12/2026 01:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/D888AA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_dd5c59f0f0b1"
     }
   ]
 }
