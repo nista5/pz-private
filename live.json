@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:40:40 AM 31-12-2026",
+  "last_update_time": "04:50:39 AM 31-12-2026",
   "total_matches": 79,
-  "live_match": 6,
+  "live_match": 5,
   "upcoming_match": 63,
-  "ended_match": 10,
+  "ended_match": 11,
   "matches": [
     {
       "status": "LIVE",
@@ -79,30 +79,6 @@
       ],
       "isHot": false,
       "id": "evt_eca1bd50e27b"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Paris Basketball Vs KK Crvena Zvezda Meridianbet",
-      "eventInfo": {
-        "teamA": "Paris Basketball",
-        "teamB": "KK Crvena Zvezda Meridianbet",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/295374/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/57183/image",
-        "eventName": "Euroleague",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-        "startTime": "31/12/2026 01:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=68fd27943972bf2d4c08ca07c312f4f51e93d98b-08-1798704020-1798650020",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_56f273831139"
     },
     {
       "status": "LIVE",
@@ -2246,6 +2222,30 @@
       ],
       "isHot": false,
       "id": "evt_dd5c59f0f0b1"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Paris Basketball Vs KK Crvena Zvezda Meridianbet",
+      "eventInfo": {
+        "teamA": "Paris Basketball",
+        "teamB": "KK Crvena Zvezda Meridianbet",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/295374/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/57183/image",
+        "eventName": "Euroleague",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+        "startTime": "31/12/2026 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=68fd27943972bf2d4c08ca07c312f4f51e93d98b-08-1798704020-1798650020",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=dsportsplus"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_56f273831139"
     },
     {
       "status": "ENDED",
