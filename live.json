@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:50:53 AM 31-12-2026",
+  "last_update_time": "01:01:06 AM 31-12-2026",
   "total_matches": 70,
-  "live_match": 3,
-  "upcoming_match": 61,
+  "live_match": 6,
+  "upcoming_match": 58,
   "ended_match": 6,
   "matches": [
     {
@@ -115,7 +115,7 @@
       "id": "evt_25f542b89fb9"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "LDLC ASVEL Lyon-Villeurbanne Vs Olympiacos BC",
       "eventInfo": {
@@ -137,7 +137,7 @@
       "id": "evt_2584b9253eea"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Bayern München Vs Beşiktaş JK",
       "eventInfo": {
@@ -161,7 +161,7 @@
       "id": "evt_027643c4e2c7"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Norway U20 Vs Latvia U20",
       "eventInfo": {
