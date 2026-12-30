@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:30:45 AM 31-12-2026",
+  "last_update_time": "02:40:40 AM 31-12-2026",
   "total_matches": 66,
   "live_match": 20,
   "upcoming_match": 41,
@@ -756,8 +756,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63708/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent%3DMozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A146.0%29+Gecko%2F20100101+Firefox%2F146.0"
+          "stream_url": "https://am91cm5leq.fubo18.com/disney8/mono.m3u8?token=3e6eb54bee3eca85003016ecb279803800fd989e-a3-1798679706-1798661706",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://la18tv.su/vivo/canales.php?stream=disney8"
         }
       ],
       "isHot": false,
