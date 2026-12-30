@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:20:32 PM 30-12-2026",
+  "last_update_time": "05:30:43 PM 30-12-2026",
   "total_matches": 73,
-  "live_match": 5,
-  "upcoming_match": 62,
+  "live_match": 6,
+  "upcoming_match": 61,
   "ended_match": 6,
   "matches": [
     {
@@ -175,7 +175,7 @@
       "id": "evt_8664866ab421"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Euroleague",
       "eventInfo": {
