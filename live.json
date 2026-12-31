@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:50:36 AM 31-12-2026",
+  "last_update_time": "10:00:53 AM 31-12-2026",
   "total_matches": 79,
-  "live_match": 10,
+  "live_match": 8,
   "upcoming_match": 51,
-  "ended_match": 18,
+  "ended_match": 20,
   "matches": [
     {
       "status": "LIVE",
@@ -88,60 +88,6 @@
       ],
       "isHot": false,
       "id": "evt_bd810b5977f1"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Utah Utes Vs Miami Hurricanes",
-      "eventInfo": {
-        "teamA": "Utah Utes",
-        "teamB": "Miami Hurricanes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/47352/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/47357/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "31/12/2026 06:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-e901bae250c62822186a.m3u8?cdn=1",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_35d14dc99ce8"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Chicago Bulls Vs Boston Celtics",
-      "eventInfo": {
-        "teamA": "Chicago Bulls",
-        "teamB": "Boston Celtics",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "31/12/2026 07:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.55/hls/QAQAQAAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660918-0-0-fe93e040031b5bad0a6be13fb14f0279",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4d81182aaa80"
     },
     {
       "status": "LIVE",
@@ -2398,6 +2344,30 @@
     },
     {
       "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Utah Utes Vs Miami Hurricanes",
+      "eventInfo": {
+        "teamA": "Utah Utes",
+        "teamB": "Miami Hurricanes",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/47352/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/47357/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "31/12/2026 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-e901bae250c62822186a.m3u8?cdn=1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://sportsbite.org"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_35d14dc99ce8"
+    },
+    {
+      "status": "ENDED",
       "Category": "WWE",
       "event_name": "DYNAMITE Vs DYNAMITE ",
       "eventInfo": {
@@ -2437,6 +2407,36 @@
       ],
       "isHot": false,
       "id": "evt_88218d331e39"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Chicago Bulls Vs Boston Celtics",
+      "eventInfo": {
+        "teamA": "Chicago Bulls",
+        "teamB": "Boston Celtics",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "31/12/2026 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "http://193.47.62.55/hls/QAQAQAAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660918-0-0-fe93e040031b5bad0a6be13fb14f0279",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4d81182aaa80"
     }
   ]
 }
