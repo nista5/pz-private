@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:00:48 AM 31-12-2026",
+  "last_update_time": "07:10:59 AM 31-12-2026",
   "total_matches": 79,
   "live_match": 9,
   "upcoming_match": 56,
@@ -1370,9 +1370,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.41/hls/5KKK.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -2211,9 +2209,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=68fd27943972bf2d4c08ca07c312f4f51e93d98b-08-1798704020-1798650020",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=dsportsplus"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
