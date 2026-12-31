@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:20:42 AM 31-12-2026",
+  "last_update_time": "06:30:48 AM 31-12-2026",
   "total_matches": 79,
-  "live_match": 5,
-  "upcoming_match": 61,
+  "live_match": 8,
+  "upcoming_match": 58,
   "ended_match": 13,
   "matches": [
     {
@@ -155,7 +155,7 @@
       "id": "evt_1c102e2c0b3b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Toronto Raptors Vs Washington Wizards",
       "eventInfo": {
@@ -195,7 +195,7 @@
       "id": "evt_faf863314c0a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Boston Bruins Vs Edmonton Oilers",
       "eventInfo": {
@@ -224,7 +224,7 @@
       "id": "evt_bd810b5977f1"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Utah Utes Vs Miami Hurricanes",
       "eventInfo": {
