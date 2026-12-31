@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:50:53 PM 31-12-2026",
+  "last_update_time": "11:01:09 PM 31-12-2026",
   "total_matches": 106,
-  "live_match": 2,
-  "upcoming_match": 95,
+  "live_match": 3,
+  "upcoming_match": 94,
   "ended_match": 9,
   "matches": [
     {
@@ -66,7 +66,7 @@
       "id": "evt_bd8f47002dcb"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Ittihad Vs Al-Taawoun",
       "eventInfo": {
@@ -104,7 +104,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.55/hls/J888AAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
