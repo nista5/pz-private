@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:20:36 PM 31-12-2026",
+  "last_update_time": "07:30:46 PM 31-12-2026",
   "total_matches": 107,
-  "live_match": 2,
+  "live_match": 3,
   "upcoming_match": 95,
-  "ended_match": 10,
+  "ended_match": 9,
   "matches": [
     {
       "status": "LIVE",
@@ -63,6 +63,36 @@
     },
     {
       "status": "LIVE",
+      "Category": "Cricket",
+      "event_name": "D3 Trophy T20 Vs D3 Trophy T20",
+      "eventInfo": {
+        "teamA": "D3 Trophy T20",
+        "teamB": "D3 Trophy T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "eventName": "D3 Trophy T20 2026",
+        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
+        "startTime": "31/12/2026 06:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://gateway33.vaughnsoft.net/vl/samm44.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS FHD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS - AQ",
+          "stream_url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7cff5264b4fb"
+    },
+    {
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Ettifaq Vs Al-Fayha",
       "eventInfo": {
@@ -76,10 +106,16 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.41/hls/F777AAAQAQQQ.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel15.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false"
         }
       ],
       "isHot": false,
@@ -2773,36 +2809,6 @@
       ],
       "isHot": false,
       "id": "evt_49471ff80b97"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Cricket",
-      "event_name": "D3 Trophy T20 Vs D3 Trophy T20",
-      "eventInfo": {
-        "teamA": "D3 Trophy T20",
-        "teamB": "D3 Trophy T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "eventName": "D3 Trophy T20 2026",
-        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-        "startTime": "31/12/2026 12:30:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://gateway33.vaughnsoft.net/vl/samm44.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS FHD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS - AQ",
-          "stream_url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_0e968efab894"
     },
     {
       "status": "ENDED",
