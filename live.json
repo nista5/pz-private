@@ -1,66 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:30:46 PM 31-12-2026",
+  "last_update_time": "07:40:57 PM 31-12-2026",
   "total_matches": 107,
-  "live_match": 3,
+  "live_match": 2,
   "upcoming_match": 95,
-  "ended_match": 9,
+  "ended_match": 10,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "Adelaide Strikers Vs Melbourne Stars",
-      "eventInfo": {
-        "teamA": "Adelaide Strikers",
-        "teamB": "Melbourne Stars",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-        "eventName": "Big Bash League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "startTime": "31/12/2026 02:15:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "WILLOW - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
-          "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
-        },
-        {
-          "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
-          "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
-        },
-        {
-          "channel_name": "EUROSPORT EN AQ ",
-          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "referer": "https://tapmad.com/"
-        },
-        {
-          "channel_name": "PTV SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
-        },
-        {
-          "channel_name": "TEN SPORTS HD",
-          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
-        },
-        {
-          "channel_name": "SandBrix - HD",
-          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/IBBB.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_7a7c0aba19b2"
-    },
     {
       "status": "LIVE",
       "Category": "Cricket",
@@ -2843,6 +2788,61 @@
       ],
       "isHot": false,
       "id": "evt_81ab04a022ca"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Cricket",
+      "event_name": "Adelaide Strikers Vs Melbourne Stars",
+      "eventInfo": {
+        "teamA": "Adelaide Strikers",
+        "teamB": "Melbourne Stars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+        "eventName": "Big Bash League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "startTime": "31/12/2026 02:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "WILLOW - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
+          "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
+        },
+        {
+          "channel_name": "WILLOW S2 - AQ",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd",
+          "drm_key": "c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d"
+        },
+        {
+          "channel_name": "EUROSPORT EN AQ ",
+          "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "referer": "https://tapmad.com/"
+        },
+        {
+          "channel_name": "PTV SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+        },
+        {
+          "channel_name": "TEN SPORTS HD",
+          "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8"
+        },
+        {
+          "channel_name": "SandBrix - HD",
+          "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/IBBB.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7a7c0aba19b2"
     },
     {
       "status": "ENDED",
