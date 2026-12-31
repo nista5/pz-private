@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:50:52 AM 31-12-2026",
+  "last_update_time": "08:00:52 AM 31-12-2026",
   "total_matches": 79,
-  "live_match": 9,
-  "upcoming_match": 56,
+  "live_match": 11,
+  "upcoming_match": 54,
   "ended_match": 14,
   "matches": [
     {
@@ -290,7 +290,7 @@
       "id": "evt_4d81182aaa80"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Utah Jazz Vs New York Knicks",
       "eventInfo": {
@@ -320,7 +320,7 @@
       "id": "evt_38a6bfc88cdb"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Phoenix Suns Vs Philadelphia 76ers",
       "eventInfo": {
