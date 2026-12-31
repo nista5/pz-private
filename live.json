@@ -1,57 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:01:14 AM 01-01-2027",
-  "total_matches": 105,
-  "live_match": 13,
+  "last_update_time": "03:10:40 AM 01-01-2027",
+  "total_matches": 104,
+  "live_match": 12,
   "upcoming_match": 80,
   "ended_match": 12,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Latvia U20 Vs Switzerland U20",
-      "eventInfo": {
-        "teamA": "Latvia U20",
-        "teamB": "Switzerland U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39516/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7689/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "01/01/2027 12:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN 4 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "channel_name": "PlayZTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63748\\/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/J888AAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63748/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_03b5be0eb16f"
-    },
     {
       "status": "LIVE",
       "Category": "Hockey",
@@ -599,6 +553,18 @@
         "startTime": "01/01/2027 03:00:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "NBALP1| PRIME VIDEO",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__3n9KDsBYG1sW9fT6ATNENbRiajGW/rep/playout/default/hls-clear/playlist.m3u8"
+        },
+        {
+          "channel_name": "NBALP1| Nuggets (English)",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__3tQj7Rc988anBZuDiqohppevuCSE/rep/playout/default/hls-clear/playlist.m3u8"
+        },
+        {
+          "channel_name": "NBALP1| Timberwolves",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__YbTMdJxuAVDfa9QZou1i2qbyTLE/rep/playout/default/hls-clear/playlist.m3u8"
+        },
         {
           "channel_name": "PlayZTV Live",
           "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63787\\/load-playlist",
