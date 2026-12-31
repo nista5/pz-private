@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:10:38 PM 31-12-2026",
-  "total_matches": 109,
+  "last_update_time": "03:20:44 PM 31-12-2026",
+  "total_matches": 108,
   "live_match": 3,
-  "upcoming_match": 99,
+  "upcoming_match": 98,
   "ended_match": 7,
   "matches": [
     {
@@ -693,28 +693,6 @@
       ],
       "isHot": false,
       "id": "evt_cac9c0c4555f"
-    },
-    {
-      "status": "UPCOMING",
-      "Category": "Football",
-      "event_name": "Auckland FC Vs Adelaide United",
-      "eventInfo": {
-        "teamA": "Auckland FC",
-        "teamB": "Adelaide United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/800224/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-        "eventName": "A-League Men",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "01/01/2027 10:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_4d4c7e3dbcac"
     },
     {
       "status": "UPCOMING",
