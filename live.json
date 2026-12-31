@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:20:37 AM 31-12-2026",
+  "last_update_time": "08:30:46 AM 31-12-2026",
   "total_matches": 79,
-  "live_match": 11,
-  "upcoming_match": 54,
+  "live_match": 12,
+  "upcoming_match": 53,
   "ended_match": 14,
   "matches": [
     {
@@ -350,7 +350,7 @@
       "id": "evt_98ab79ebe6c4"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Vancouver Canucks Vs Seattle Kraken",
       "eventInfo": {
