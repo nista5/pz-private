@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:00:45 PM 31-12-2026",
+  "last_update_time": "07:10:40 PM 31-12-2026",
   "total_matches": 107,
-  "live_match": 2,
-  "upcoming_match": 96,
+  "live_match": 3,
+  "upcoming_match": 95,
   "ended_match": 9,
   "matches": [
     {
@@ -98,7 +98,7 @@
       "id": "evt_5d26ae460fa1"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Al-Ettifaq Vs Al-Fayha",
       "eventInfo": {
