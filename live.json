@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:20:43 PM 31-12-2026",
+  "last_update_time": "01:30:46 PM 31-12-2026",
   "total_matches": 67,
   "live_match": 1,
   "upcoming_match": 48,
@@ -25,16 +25,12 @@
           "stream_url": "https://gateway33.vaughnsoft.net/vl/samm44.m3u8"
         },
         {
-          "channel_name": "T SPORTS - AQ",
-          "stream_url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8"
-        },
-        {
           "channel_name": "T SPORTS FHD",
           "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
         },
         {
-          "channel_name": "T SPORTS",
-          "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
+          "channel_name": "T SPORTS - AQ",
+          "stream_url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8"
         }
       ],
       "isHot": false,
