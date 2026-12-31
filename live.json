@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:40:40 AM 01-01-2027",
+  "last_update_time": "02:50:35 AM 01-01-2027",
   "total_matches": 105,
-  "live_match": 12,
-  "upcoming_match": 82,
+  "live_match": 13,
+  "upcoming_match": 81,
   "ended_match": 11,
   "matches": [
     {
@@ -610,7 +610,7 @@
       "id": "evt_fc0507cffbcd"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Ole Miss Rebels Vs USC Trojans",
       "eventInfo": {
