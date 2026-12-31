@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:30:45 AM 01-01-2027",
+  "last_update_time": "02:40:40 AM 01-01-2027",
   "total_matches": 105,
   "live_match": 12,
   "upcoming_match": 82,
@@ -690,7 +690,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba6/mono.m3u8?token=cc0430f4b120c46795381d49f56b4fa008b9f1d7-00-1798774215-1798720215",
+          "stream_url": "https://khala.futvivosk.com/global/nba6/mono.m3u8?token=929030f77969360d7af88be03e71afcda640f472-2c-1798794012-1798740012",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba6"
         }
@@ -793,7 +793,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba7/mono.m3u8?token=e8de5e417a7039a1963d43bbdb168c2f485e986d-e0-1798774216-1798720216",
+          "stream_url": "https://khala.futvivosk.com/global/nba7/mono.m3u8?token=c41f8b4edbd5ec34826791bbbf17242613be8a42-f1-1798794013-1798740013",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba7"
         }
@@ -817,7 +817,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba8/mono.m3u8?token=ad0fe90a900374328e2ddf636a160a17976efb40-23-1798774217-1798720217",
+          "stream_url": "https://khala.futvivosk.com/global/nba8/mono.m3u8?token=d05877770be169159bb8032a9f0453e47a2d2276-f2-1798794013-1798740013",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba8"
         }
@@ -926,7 +926,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba9/mono.m3u8?token=9ded352270a6d960731f5b71dd575e0b6a291f40-93-1798774218-1798720218",
+          "stream_url": "https://khala.futvivosk.com/global/nba9/mono.m3u8?token=b1fef5c2c035786ab2c1bc0584b3a2e52502fd9f-80-1798794014-1798740014",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba9"
         }
@@ -2043,7 +2043,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=YoKec62W3Pn22wHTbx4oyO4ex7_7cZ8EUY59YHNO72c&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe%2F&expires=1798736528/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe/104.m3u8",
+          "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=HX0Ei1eCqBcpBVYasJ474xNLJUqmmwvrolFYGGGkKAM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe%2F&expires=1798749128/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe/104.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://slapstreams.com"
         }
