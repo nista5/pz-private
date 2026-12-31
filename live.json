@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:30:42 PM 31-12-2026",
-  "total_matches": 74,
+  "last_update_time": "02:40:38 PM 31-12-2026",
+  "total_matches": 98,
   "live_match": 3,
-  "upcoming_match": 53,
+  "upcoming_match": 77,
   "ended_match": 18,
   "matches": [
     {
@@ -761,6 +761,28 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Cagliari Vs Genoa",
+      "eventInfo": {
+        "teamA": "Cagliari",
+        "teamB": "Genoa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2719/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2713/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "02/01/2027 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_21fe1a8dfd29"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "Brighton & Hove Albion Vs Manchester United",
       "eventInfo": {
         "teamA": "Brighton & Hove Albion",
@@ -781,6 +803,94 @@
       ],
       "isHot": false,
       "id": "evt_8a00576345e6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Rayo Vallecano Vs Atlético Madrid",
+      "eventInfo": {
+        "teamA": "Rayo Vallecano",
+        "teamB": "Atlético Madrid",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2818/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+        "eventName": "LaLiga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "startTime": "02/01/2027 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f33f9a855cdc"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Eibar Vs Real Sociedad B",
+      "eventInfo": {
+        "teamA": "Eibar",
+        "teamB": "Real Sociedad B",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24360/image",
+        "eventName": "LaLiga 2",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "startTime": "02/01/2027 07:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bb300e08c902"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Fiorentina Vs Lazio",
+      "eventInfo": {
+        "teamA": "Fiorentina",
+        "teamB": "Lazio",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2693/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "02/01/2027 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_72c34f73526a"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Torino Vs Venezia",
+      "eventInfo": {
+        "teamA": "Torino",
+        "teamB": "Venezia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2696/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2688/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "02/01/2027 08:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_44599cef03af"
     },
     {
       "status": "UPCOMING",
@@ -905,6 +1015,116 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Levante UD Vs Valencia",
+      "eventInfo": {
+        "teamA": "Levante UD",
+        "teamB": "Valencia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2849/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2828/image",
+        "eventName": "LaLiga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "startTime": "02/01/2027 09:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_59e5fbebb04c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Girona FC Vs CE Sabadell",
+      "eventInfo": {
+        "teamA": "Girona FC",
+        "teamB": "CE Sabadell",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/24335/image",
+        "eventName": "LaLiga 2",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "startTime": "02/01/2027 09:15:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2c7858487130"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Stade Brestois Vs Olympique de Marseille",
+      "eventInfo": {
+        "teamA": "Stade Brestois",
+        "teamB": "Olympique de Marseille",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1715/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
+        "eventName": "Ligue 1",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "startTime": "02/01/2027 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_82fb69a30c29"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Stade Brestois Vs Olympique de Marseille",
+      "eventInfo": {
+        "teamA": "Stade Brestois",
+        "teamB": "Olympique de Marseille",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1715/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
+        "eventName": "Ligue 1",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "startTime": "02/01/2027 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_82fb69a30c29"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "AS Roma Vs Frosinone",
+      "eventInfo": {
+        "teamA": "AS Roma",
+        "teamB": "Frosinone",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2702/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2801/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "02/01/2027 11:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_22fee09d6c02"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "Bournemouth Vs Aston Villa",
       "eventInfo": {
         "teamA": "Bournemouth",
@@ -925,6 +1145,292 @@
       ],
       "isHot": false,
       "id": "evt_9542774f5622"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Real Sociedad Vs Osasuna",
+      "eventInfo": {
+        "teamA": "Real Sociedad",
+        "teamB": "Osasuna",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2824/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
+        "eventName": "LaLiga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "startTime": "02/01/2027 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ca816a1604d6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Real Valladolid Vs Burgos Club de Fútbol",
+      "eventInfo": {
+        "teamA": "Real Valladolid",
+        "teamB": "Burgos Club de Fútbol",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2831/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
+        "eventName": "LaLiga 2",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "startTime": "02/01/2027 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_63abef43e817"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Monza Vs AC Milan",
+      "eventInfo": {
+        "teamA": "Monza",
+        "teamB": "AC Milan",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2729/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2692/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "03/01/2027 01:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_33b5bc05bfd1"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "AS Monaco Vs OGC Nice",
+      "eventInfo": {
+        "teamA": "AS Monaco",
+        "teamB": "OGC Nice",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1653/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1661/image",
+        "eventName": "Ligue 1",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "startTime": "03/01/2027 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_78c0105305a0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Lorient Vs AJ Auxerre",
+      "eventInfo": {
+        "teamA": "Lorient",
+        "teamB": "AJ Auxerre",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1656/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image",
+        "eventName": "Ligue 1",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "startTime": "03/01/2027 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_120248cd840c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Troyes Vs Stade Rennais",
+      "eventInfo": {
+        "teamA": "Troyes",
+        "teamB": "Stade Rennais",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1652/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1658/image",
+        "eventName": "Ligue 1",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "startTime": "03/01/2027 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_868bee7e604d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Toulouse Vs Angers",
+      "eventInfo": {
+        "teamA": "Toulouse",
+        "teamB": "Angers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1681/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1684/image",
+        "eventName": "Ligue 1",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "startTime": "03/01/2027 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_af440abe2312"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "AS Monaco Vs OGC Nice",
+      "eventInfo": {
+        "teamA": "AS Monaco",
+        "teamB": "OGC Nice",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1653/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1661/image",
+        "eventName": "Ligue 1",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "startTime": "03/01/2027 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_78c0105305a0"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Lorient Vs AJ Auxerre",
+      "eventInfo": {
+        "teamA": "Lorient",
+        "teamB": "AJ Auxerre",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1656/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image",
+        "eventName": "Ligue 1",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "startTime": "03/01/2027 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_120248cd840c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Troyes Vs Stade Rennais",
+      "eventInfo": {
+        "teamA": "Troyes",
+        "teamB": "Stade Rennais",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1652/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1658/image",
+        "eventName": "Ligue 1",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "startTime": "03/01/2027 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_868bee7e604d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Toulouse Vs Angers",
+      "eventInfo": {
+        "teamA": "Toulouse",
+        "teamB": "Angers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/1681/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/1684/image",
+        "eventName": "Ligue 1",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+        "startTime": "03/01/2027 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_af440abe2312"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Espanyol Vs FC Barcelona",
+      "eventInfo": {
+        "teamA": "Espanyol",
+        "teamB": "FC Barcelona",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2814/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+        "eventName": "LaLiga",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+        "startTime": "03/01/2027 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7c12ec2d37fa"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Granada Vs Almería",
+      "eventInfo": {
+        "teamA": "Granada",
+        "teamB": "Almería",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/33779/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2858/image",
+        "eventName": "LaLiga 2",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "startTime": "03/01/2027 02:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_53b71984d29d"
     },
     {
       "status": "UPCOMING",
@@ -1062,6 +1568,30 @@
       ],
       "isHot": false,
       "id": "evt_e711e4fd83fa"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Inter Vs Sassuolo",
+      "eventInfo": {
+        "teamA": "Inter",
+        "teamB": "Sassuolo",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2793/image",
+        "eventName": "Serie A",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+        "startTime": "03/01/2027 05:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63742/load-playlist",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://gooz.aapmains.net/new-stream-embed/63742?ad=111"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_fc04aa0b6f1e"
     },
     {
       "status": "UPCOMING",
