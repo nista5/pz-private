@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:50:38 PM 31-12-2026",
+  "last_update_time": "05:00:56 PM 31-12-2026",
   "total_matches": 108,
-  "live_match": 2,
-  "upcoming_match": 98,
+  "live_match": 3,
+  "upcoming_match": 97,
   "ended_match": 8,
   "matches": [
     {
@@ -92,7 +92,7 @@
       "id": "evt_7a7c0aba19b2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Felgueiras Vs CF Estrela Amadora",
       "eventInfo": {
