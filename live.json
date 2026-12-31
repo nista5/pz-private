@@ -1,41 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:50:47 AM 31-12-2026",
+  "last_update_time": "07:00:48 AM 31-12-2026",
   "total_matches": 79,
-  "live_match": 8,
-  "upcoming_match": 58,
-  "ended_match": 13,
+  "live_match": 9,
+  "upcoming_match": 56,
+  "ended_match": 14,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Norway U20 Vs Latvia U20",
-      "eventInfo": {
-        "teamA": "Norway U20",
-        "teamB": "Latvia U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/43406/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/39516/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "31/12/2026 01:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "channel_name": "TSN SPORTS 5 AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_eca1bd50e27b"
-    },
     {
       "status": "LIVE",
       "Category": "Hockey",
@@ -248,7 +218,7 @@
       "id": "evt_35d14dc99ce8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "WWE",
       "event_name": "DYNAMITE Vs DYNAMITE ",
       "eventInfo": {
@@ -290,7 +260,7 @@
       "id": "evt_88218d331e39"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Chicago Bulls Vs Boston Celtics",
       "eventInfo": {
@@ -2146,6 +2116,36 @@
       ],
       "isHot": false,
       "id": "evt_5cae0ac58a85"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Hockey",
+      "event_name": "Norway U20 Vs Latvia U20",
+      "eventInfo": {
+        "teamA": "Norway U20",
+        "teamB": "Latvia U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43406/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/39516/image",
+        "eventName": "World Junior Ice Hockey Championships",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+        "startTime": "31/12/2026 01:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "channel_name": "TSN SPORTS 5 AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_eca1bd50e27b"
     },
     {
       "status": "ENDED",
