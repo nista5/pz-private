@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:40:38 PM 31-12-2026",
+  "last_update_time": "01:50:38 PM 31-12-2026",
   "total_matches": 67,
   "live_match": 1,
   "upcoming_match": 48,
@@ -1827,9 +1827,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.59/hls/QAQAQAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://live-en.aisports.cc/moviebox/65774651200491328_1_2125664094760981552/playlist.m3u8?sign=f5df983d3e0680d43a50e2306a67aa1a&t=1798682557"
         },
         {
           "channel_name": "HD SERVER",
@@ -1867,9 +1865,7 @@
         },
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.50/hls/QAQAQAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://live-en.aisports.cc/moviebox/6983303678841573184_1_8507071252698485808/playlist.m3u8?sign=bd971c8064329445e8518716a46e833f&t=1798682562"
         },
         {
           "channel_name": "HD SERVER",
@@ -1921,9 +1917,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.55/hls/QAQAQAAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://live-en.aisports.cc/moviebox/3524539165021032256_1_8572118360597713968/playlist.m3u8?sign=b8e29680bf367eb0bd4c9d9aea846d60&t=1798682560"
         },
         {
           "channel_name": "HD SERVER",
@@ -1951,9 +1945,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.50/hls/QAQAQAAAAQQ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://live-en.aisports.cc/moviebox/4100999917324455744_1_15402213895980288/playlist.m3u8?sign=2176a53f92910d6a1a2dddc26a71db0d&t=1798682561"
         },
         {
           "channel_name": "HD SERVER",
@@ -1981,9 +1973,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.55/hls/JJJJ.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://live-en.aisports.cc/moviebox/7559764431144996672_1_2294223625345553456/playlist.m3u8?sign=50c5aa7e3ccf2cfd29d86cc1b3e3214d&t=1798682560"
         },
         {
           "channel_name": "HD SERVER",
@@ -2011,9 +2001,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.59/hls/QAQAQAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-ff969b2d7bc3bf1c6280.m3u8?cdn=1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://sportsbite.org"
         },
         {
           "channel_name": "HD SERVER",
