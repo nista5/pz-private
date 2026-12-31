@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:01:05 AM 31-12-2026",
+  "last_update_time": "06:10:37 AM 31-12-2026",
   "total_matches": 79,
   "live_match": 5,
   "upcoming_match": 61,
@@ -239,9 +239,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/espn4/index.m3u8?token=12fa9cf46b9182f34f22651e80aaf0be34caef99-03-1798704033-1798650033",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-e901bae250c62822186a.m3u8?cdn=1",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=espn4"
+          "referer": "https://sportsbite.org"
         }
       ],
       "isHot": false,
@@ -419,7 +419,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.55/hls/QAQAQAAAAQ.m3u8",
+          "stream_url": "http://193.47.62.59/hls/QAQAQAA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         },
