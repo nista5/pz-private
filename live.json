@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:10:39 AM 01-01-2027",
+  "last_update_time": "04:20:38 AM 01-01-2027",
   "total_matches": 104,
   "live_match": 8,
   "upcoming_match": 80,
@@ -316,6 +316,11 @@
         "startTime": "01/01/2027 02:45:00 AM"
       },
       "streams": [
+        {
+          "channel_name": "TSN ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
+          "drm_key": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b"
+        },
         {
           "channel_name": "ESPN SPORTS HD",
           "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
