@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:20:38 PM 31-12-2026",
-  "total_matches": 67,
+  "last_update_time": "02:30:42 PM 31-12-2026",
+  "total_matches": 74,
   "live_match": 3,
-  "upcoming_match": 46,
+  "upcoming_match": 53,
   "ended_match": 18,
   "matches": [
     {
@@ -757,6 +757,174 @@
       ],
       "isHot": false,
       "id": "evt_ba148c073961"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Brighton & Hove Albion Vs Manchester United",
+      "eventInfo": {
+        "teamA": "Brighton & Hove Albion",
+        "teamB": "Manchester United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/30/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "02/01/2027 06:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney4/mono.m3u8?token=3855f591c950f42a7ae5dc2531a8337a7188a90f-d8-1798692304-1798674304",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney4"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8a00576345e6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Liverpool FC Vs Coventry City",
+      "eventInfo": {
+        "teamA": "Liverpool FC",
+        "teamB": "Coventry City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/11/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "02/01/2027 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=b97b8ee1a924b087753a4af1b89e8eae5a84b789-a2-1798692304-1798674304",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney1"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_bfd7d850ceb3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Nottingham Forest Vs Fulham",
+      "eventInfo": {
+        "teamA": "Nottingham Forest",
+        "teamB": "Fulham",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/14/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "02/01/2027 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney5/mono.m3u8?token=31a33438497bffd9d2e365eaa933fdfd5e8cc926-a9-1798692304-1798674304",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney5"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_dd07f3da0196"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Arsenal Vs Ipswich Town",
+      "eventInfo": {
+        "teamA": "Arsenal",
+        "teamB": "Ipswich Town",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/32/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "02/01/2027 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney3/mono.m3u8?token=3d4f88e180b7821349161ddf67ac8c468a4bfb08-f5-1798692304-1798674304",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney3"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_cbdb42378ed8"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Brentford Vs Crystal Palace",
+      "eventInfo": {
+        "teamA": "Brentford",
+        "teamB": "Crystal Palace",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/50/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "02/01/2027 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=b97b8ee1a924b087753a4af1b89e8eae5a84b789-a2-1798692304-1798674304",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney1"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_453d2cdb94e6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Sunderland Vs Hull City",
+      "eventInfo": {
+        "teamA": "Sunderland",
+        "teamB": "Hull City",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/41/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/96/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "02/01/2027 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney4/mono.m3u8?token=3855f591c950f42a7ae5dc2531a8337a7188a90f-d8-1798692304-1798674304",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney4"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9b5b894c5ffb"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Bournemouth Vs Aston Villa",
+      "eventInfo": {
+        "teamA": "Bournemouth",
+        "teamB": "Aston Villa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/40/image",
+        "eventName": "Premier League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "startTime": "02/01/2027 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://99.envivos85x.beer:443/disney2/mono.m3u8?token=55f56642d0bd585bad285603e553c67ffd357d07-5d-1798692304-1798674304",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney2"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9542774f5622"
     },
     {
       "status": "UPCOMING",
