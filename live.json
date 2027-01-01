@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:20:36 AM 01-01-2027",
+  "last_update_time": "06:30:50 AM 01-01-2027",
   "total_matches": 104,
-  "live_match": 4,
-  "upcoming_match": 77,
+  "live_match": 5,
+  "upcoming_match": 76,
   "ended_match": 23,
   "matches": [
     {
@@ -138,7 +138,7 @@
       "id": "evt_67d5240580a3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Missouri Tigers Vs Baylor Bears",
       "eventInfo": {
