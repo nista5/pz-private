@@ -1,55 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:20:35 AM 01-01-2027",
+  "last_update_time": "08:30:45 AM 01-01-2027",
   "total_matches": 104,
-  "live_match": 11,
+  "live_match": 10,
   "upcoming_match": 69,
-  "ended_match": 24,
+  "ended_match": 25,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Finland U20 Vs Slovakia U20",
-      "eventInfo": {
-        "teamA": "Finland U20",
-        "teamB": "Slovakia U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/6391/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7961/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "01/01/2027 02:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "channel_name": "TSN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "PlayZTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63779\\/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63779/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/5UUU.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_fc0507cffbcd"
-    },
     {
       "status": "LIVE",
       "Category": "Hockey",
@@ -3132,6 +3088,50 @@
       ],
       "isHot": false,
       "id": "evt_7f3111d14186"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Hockey",
+      "event_name": "Finland U20 Vs Slovakia U20",
+      "eventInfo": {
+        "teamA": "Finland U20",
+        "teamB": "Slovakia U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6391/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7961/image",
+        "eventName": "World Junior Ice Hockey Championships",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+        "startTime": "01/01/2027 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "channel_name": "TSN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "PlayZTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63779\\/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63779/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/5UUU.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_fc0507cffbcd"
     },
     {
       "status": "ENDED",
