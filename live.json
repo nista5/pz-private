@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:20:36 AM 01-01-2027",
+  "last_update_time": "07:30:47 AM 01-01-2027",
   "total_matches": 104,
-  "live_match": 9,
-  "upcoming_match": 72,
+  "live_match": 10,
+  "upcoming_match": 71,
   "ended_match": 23,
   "matches": [
     {
@@ -274,7 +274,7 @@
       "id": "evt_e59c0d6670af"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "USA U20 Vs Sweden U20",
       "eventInfo": {
