@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:01:13 AM 01-01-2027",
+  "last_update_time": "06:10:39 AM 01-01-2027",
   "total_matches": 104,
   "live_match": 5,
   "upcoming_match": 77,
@@ -1672,7 +1672,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-2b99ed31495cd7a7d8f7.m3u8?cdn=1",
+          "stream_url": "https://sportsbite.org/selfhost/cdn/s-32b5f77ecd5033655548.m3u8?cdn=1",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://sportsbite.org"
         }
