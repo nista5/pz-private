@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:50:38 AM 01-01-2027",
+  "last_update_time": "08:00:51 AM 01-01-2027",
   "total_matches": 104,
-  "live_match": 10,
-  "upcoming_match": 71,
-  "ended_match": 23,
+  "live_match": 11,
+  "upcoming_match": 69,
+  "ended_match": 24,
   "matches": [
     {
       "status": "LIVE",
@@ -49,30 +49,6 @@
       ],
       "isHot": false,
       "id": "evt_fc0507cffbcd"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Sacramento Kings Vs Brooklyn Nets",
-      "eventInfo": {
-        "teamA": "Sacramento Kings",
-        "teamB": "Brooklyn Nets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/01/2027 05:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.41/hls/OPPP.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a2ffaabc9975"
     },
     {
       "status": "LIVE",
@@ -297,7 +273,7 @@
       "id": "evt_e3056146d9f7"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Phoenix Suns Vs New York Knicks",
       "eventInfo": {
@@ -321,7 +297,7 @@
       "id": "evt_0c26ea8e3da7"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Dallas Stars Vs New York Rangers",
       "eventInfo": {
@@ -3243,6 +3219,30 @@
       ],
       "isHot": false,
       "id": "evt_87451128f8ea"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Sacramento Kings Vs Brooklyn Nets",
+      "eventInfo": {
+        "teamA": "Sacramento Kings",
+        "teamB": "Brooklyn Nets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "http://193.47.62.41/hls/OPPP.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a2ffaabc9975"
     }
   ]
 }
