@@ -1,34 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "11:00:44 AM 01-01-2027",
-  "total_matches": 82,
-  "live_match": 4,
+  "last_update_time": "11:10:33 AM 01-01-2027",
+  "total_matches": 81,
+  "live_match": 3,
   "upcoming_match": 68,
   "ended_match": 10,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "USA U20 Vs Sweden U20",
-      "eventInfo": {
-        "teamA": "USA U20",
-        "teamB": "Sweden U20",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39515/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/39512/image",
-        "eventName": "World Junior Ice Hockey Championships",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-        "startTime": "01/01/2027 07:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e3056146d9f7"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
