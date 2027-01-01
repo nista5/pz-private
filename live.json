@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "03:00:51 AM 02-01-2027",
+  "last_update_time": "03:10:38 AM 02-01-2027",
   "total_matches": 78,
   "live_match": 7,
   "upcoming_match": 62,
@@ -218,15 +218,20 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63843/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
         },
         {
           "channel_name": "SPORTCAST - AQ",
           "stream_url": "https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
       ],
@@ -252,6 +257,22 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63840/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63839/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "https://live-ng.kinescopecdn.net/4111081b-e31d-4d7f-aa14-7f3a6638a52f/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
