@@ -1,41 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:40:53 PM 01-01-2027",
+  "last_update_time": "07:50:33 PM 01-01-2027",
   "total_matches": 90,
-  "live_match": 6,
+  "live_match": 5,
   "upcoming_match": 78,
-  "ended_match": 6,
+  "ended_match": 7,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Cricket",
-      "event_name": "D3 Trophy T20 Vs D3 Trophy T20",
-      "eventInfo": {
-        "teamA": "D3 Trophy T20",
-        "teamB": "D3 Trophy T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "eventName": "D3 Trophy T20 2026",
-        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-        "startTime": "01/01/2027 01:45:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "T SPORTS FHD",
-          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS HD",
-          "stream_url": "https://gateway33.vaughnsoft.net/vl/samm44.m3u8"
-        },
-        {
-          "channel_name": "T SPORTS - AQ",
-          "stream_url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_b7b48c35550b"
-    },
     {
       "status": "LIVE",
       "Category": "Tennis",
@@ -2533,6 +2503,36 @@
       ],
       "isHot": false,
       "id": "evt_49471ff80b97"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Cricket",
+      "event_name": "D3 Trophy T20 Vs D3 Trophy T20",
+      "eventInfo": {
+        "teamA": "D3 Trophy T20",
+        "teamB": "D3 Trophy T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "eventName": "D3 Trophy T20 2026",
+        "event_logo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
+        "startTime": "01/01/2027 01:45:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "T SPORTS FHD",
+          "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS HD",
+          "stream_url": "https://gateway33.vaughnsoft.net/vl/samm44.m3u8"
+        },
+        {
+          "channel_name": "T SPORTS - AQ",
+          "stream_url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b7b48c35550b"
     }
   ]
 }
