@@ -1,103 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:40:31 AM 01-01-2027",
+  "last_update_time": "10:50:30 AM 01-01-2027",
   "total_matches": 82,
   "live_match": 5,
-  "upcoming_match": 70,
-  "ended_match": 7,
+  "upcoming_match": 69,
+  "ended_match": 8,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Cincinnati Bengals Vs Baltimore Ravens",
-      "eventInfo": {
-        "teamA": "Cincinnati Bengals",
-        "teamB": "Baltimore Ravens",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
-        "eventName": "NFL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "startTime": "01/01/2027 07:15:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PRIME VIDEO FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tdnuutc8hb/out/v1/961c117d39684450a653dcc6dedff7a6/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f270e94fca33e75dd1a0dc10415c75ea:2c79e7d0b3123247c95ee5cba8ee2ae1"
-        },
-        {
-          "channel_name": "PRIME VISION FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ixpd88y7ml/out/v1/183f8eb0aca5413a83f8bb1926755aa3/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f637ce0bb15555395a2481cf9974e2b7:f28910b68298ae708d5479fe23ca814c"
-        },
-        {
-          "channel_name": "TNF EN ESPANOL",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xzwy2q7w4z/out/v1/979e3c3434cc4fe8bc8b5d07ad18798b/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "c24fac888ae296eed094866ac43f017c:0c94bc348ae3b02a4cf2244880596549"
-        },
-        {
-          "channel_name": "TSN SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "channel_name": "PRIME VIDEO ALT",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sjcuzp55nf/out/v1/2d31fb8e0bee439f849bfc009edc711f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "1080fb9875d8ba34631bf6d8940cb2c7:d9a661fcb888b5aafafc56cbe6db30e9"
-        },
-        {
-          "channel_name": "SKY TOP EVENT",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "channel_name": "TSN 4 SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "channel_name": "PlayZ TV NFL HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63810/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63797/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63798/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 3 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63799/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "http://193.47.62.55/hls/NNNNX.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.55/hls/NNNN.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_e59c0d6670af"
-    },
     {
       "status": "LIVE",
       "Category": "Hockey",
@@ -241,7 +149,7 @@
       "id": "evt_4d4c7e3dbcac"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Kashima Antlers Vs Gamba Osaka",
       "eventInfo": {
@@ -2404,6 +2312,98 @@
       ],
       "isHot": false,
       "id": "evt_7a7c0aba19b2"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Cincinnati Bengals Vs Baltimore Ravens",
+      "eventInfo": {
+        "teamA": "Cincinnati Bengals",
+        "teamB": "Baltimore Ravens",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
+        "eventName": "NFL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "startTime": "01/01/2027 07:15:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PRIME VIDEO FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tdnuutc8hb/out/v1/961c117d39684450a653dcc6dedff7a6/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "f270e94fca33e75dd1a0dc10415c75ea:2c79e7d0b3123247c95ee5cba8ee2ae1"
+        },
+        {
+          "channel_name": "PRIME VISION FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ixpd88y7ml/out/v1/183f8eb0aca5413a83f8bb1926755aa3/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "f637ce0bb15555395a2481cf9974e2b7:f28910b68298ae708d5479fe23ca814c"
+        },
+        {
+          "channel_name": "TNF EN ESPANOL",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xzwy2q7w4z/out/v1/979e3c3434cc4fe8bc8b5d07ad18798b/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "c24fac888ae296eed094866ac43f017c:0c94bc348ae3b02a4cf2244880596549"
+        },
+        {
+          "channel_name": "TSN SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "channel_name": "PRIME VIDEO ALT",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sjcuzp55nf/out/v1/2d31fb8e0bee439f849bfc009edc711f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "1080fb9875d8ba34631bf6d8940cb2c7:d9a661fcb888b5aafafc56cbe6db30e9"
+        },
+        {
+          "channel_name": "SKY TOP EVENT",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "channel_name": "TSN 4 SPORTS FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "channel_name": "PlayZ TV NFL HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63810/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 1 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63797/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 2 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63798/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "SERVER 3 HD",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63799/load-playlist-multi?&.m3u8",
+          "referer": "https://gooz.aapmains.net"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "http://193.47.62.55/hls/NNNNX.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "LOW QUALITY",
+          "stream_url": "http://193.47.62.55/hls/NNNN.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e59c0d6670af"
     }
   ]
 }
