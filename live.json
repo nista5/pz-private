@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:50:34 PM 01-01-2027",
+  "last_update_time": "05:00:44 PM 01-01-2027",
   "total_matches": 81,
   "live_match": 2,
   "upcoming_match": 65,
@@ -61,6 +61,11 @@
           "drm_key": "8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc"
         },
         {
+          "channel_name": "FANCODE AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
           "channel_name": "TAPMAD - AQ",
           "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         },
@@ -72,12 +77,6 @@
           "channel_name": "KAYO PPV AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
           "drm_key": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e"
-        },
-        {
-          "channel_name": "FANCODE AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-          "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
         },
         {
           "channel_name": "SKY SPORT ",
