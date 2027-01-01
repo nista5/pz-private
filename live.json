@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:50:33 AM 02-01-2027",
+  "last_update_time": "03:00:51 AM 02-01-2027",
   "total_matches": 78,
-  "live_match": 4,
-  "upcoming_match": 65,
+  "live_match": 7,
+  "upcoming_match": 62,
   "ended_match": 9,
   "matches": [
     {
@@ -204,7 +204,7 @@
       "id": "evt_ca41ceafc6c1"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "San Jose Sharks Vs Philadelphia Flyers",
       "eventInfo": {
@@ -234,7 +234,7 @@
       "id": "evt_3393f3524d19"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Anaheim Ducks Vs New Jersey Devils",
       "eventInfo": {
@@ -258,7 +258,7 @@
       "id": "evt_899fe7bd9b32"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Georgia Bulldogs Vs Brigham Young Cougars",
       "eventInfo": {
