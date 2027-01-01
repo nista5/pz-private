@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:01:05 AM 02-01-2027",
-  "total_matches": 74,
+  "last_update_time": "12:10:37 AM 02-01-2027",
+  "total_matches": 79,
   "live_match": 3,
-  "upcoming_match": 62,
+  "upcoming_match": 67,
   "ended_match": 9,
   "matches": [
     {
@@ -1038,6 +1038,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Norway U20 Vs Germany U20",
+      "eventInfo": {
+        "teamA": "Norway U20",
+        "teamB": "Germany U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/43406/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43405/image",
+        "eventName": "World Junior Ice Hockey Championships",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+        "startTime": "02/01/2027 10:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8fa601fecc1c"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "AS Roma Vs Frosinone",
       "eventInfo": {
@@ -1123,6 +1145,28 @@
       ],
       "isHot": false,
       "id": "evt_63abef43e817"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Finland U20 Vs Switzerland U20",
+      "eventInfo": {
+        "teamA": "Finland U20",
+        "teamB": "Switzerland U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/6391/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7689/image",
+        "eventName": "World Junior Ice Hockey Championships",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+        "startTime": "03/01/2027 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_184e92cb80b4"
     },
     {
       "status": "UPCOMING",
@@ -1258,6 +1302,50 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Czechia U20 Vs Sweden U20",
+      "eventInfo": {
+        "teamA": "Czechia U20",
+        "teamB": "Sweden U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39514/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/39512/image",
+        "eventName": "World Junior Ice Hockey Championships",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+        "startTime": "03/01/2027 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_270ae4a0d511"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "USA U20 Vs Latvia U20",
+      "eventInfo": {
+        "teamA": "USA U20",
+        "teamB": "Latvia U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39515/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/39516/image",
+        "eventName": "World Junior Ice Hockey Championships",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+        "startTime": "03/01/2027 05:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_2c06c57a9c4d"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "WWE",
       "event_name": "COLLISION Vs COLLISION ",
       "eventInfo": {
@@ -1298,6 +1386,28 @@
       ],
       "isHot": false,
       "id": "evt_433c2eeb67f3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Canada U20 Vs Slovakia U20",
+      "eventInfo": {
+        "teamA": "Canada U20",
+        "teamB": "Slovakia U20",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/39511/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7961/image",
+        "eventName": "World Junior Ice Hockey Championships",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+        "startTime": "03/01/2027 07:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7c3c5ea596a3"
     },
     {
       "status": "UPCOMING",
