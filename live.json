@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:30:41 PM 01-01-2027",
+  "last_update_time": "06:40:54 PM 01-01-2027",
   "total_matches": 90,
   "live_match": 3,
   "upcoming_match": 81,
@@ -84,6 +84,11 @@
         "startTime": "01/01/2027 06:30:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jxueylggri/out/v1/e78b971a4dba4e03a889e21b9ab22031/cenc.mpd",
+          "drm_key": "5fbe6d825359885b0302297857006e83:91810b0e60486e45c2aef429cf4d240b"
+        },
         {
           "channel_name": "BEIN SPORTS AQ ",
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
