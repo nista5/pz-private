@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:10:39 AM 01-01-2027",
+  "last_update_time": "06:20:36 AM 01-01-2027",
   "total_matches": 104,
-  "live_match": 5,
+  "live_match": 4,
   "upcoming_match": 77,
-  "ended_match": 22,
+  "ended_match": 23,
   "matches": [
     {
       "status": "LIVE",
@@ -49,40 +49,6 @@
       ],
       "isHot": false,
       "id": "evt_fc0507cffbcd"
-    },
-    {
-      "status": "LIVE",
-      "Category": "American football",
-      "event_name": "Ole Miss Rebels Vs USC Trojans",
-      "eventInfo": {
-        "teamA": "Ole Miss Rebels",
-        "teamB": "USC Trojans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4385/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4290/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "01/01/2027 02:45:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "TSN ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
-          "drm_key": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b"
-        },
-        {
-          "channel_name": "ESPN SPORTS HD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "drm_key": "64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11"
-        },
-        {
-          "channel_name": "ESPN DEPORTES HD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_a1e6ac0e9d72"
     },
     {
       "status": "LIVE",
@@ -3190,6 +3156,40 @@
       ],
       "isHot": false,
       "id": "evt_7f3111d14186"
+    },
+    {
+      "status": "ENDED",
+      "Category": "American football",
+      "event_name": "Ole Miss Rebels Vs USC Trojans",
+      "eventInfo": {
+        "teamA": "Ole Miss Rebels",
+        "teamB": "USC Trojans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4385/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4290/image",
+        "eventName": "NCAA Division FBS",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+        "startTime": "01/01/2027 02:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "TSN ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
+          "drm_key": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b"
+        },
+        {
+          "channel_name": "ESPN SPORTS HD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11"
+        },
+        {
+          "channel_name": "ESPN DEPORTES HD",
+          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_a1e6ac0e9d72"
     },
     {
       "status": "ENDED",
