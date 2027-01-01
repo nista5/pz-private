@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:01:05 PM 01-01-2027",
+  "last_update_time": "09:10:32 PM 01-01-2027",
   "total_matches": 88,
-  "live_match": 14,
+  "live_match": 13,
   "upcoming_match": 65,
-  "ended_match": 9,
+  "ended_match": 10,
   "matches": [
     {
       "status": "LIVE",
@@ -44,36 +44,6 @@
       ],
       "isHot": false,
       "id": "evt_a4ca268fe845"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Abha Vs Al-Fateh",
-      "eventInfo": {
-        "teamA": "Abha",
-        "teamB": "Al-Fateh",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/168090/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/56023/image",
-        "eventName": "Saudi Pro League",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "startTime": "01/01/2027 06:50:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.55/hls/BSSSAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel21.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_48f5b4a67174"
     },
     {
       "status": "LIVE",
@@ -321,6 +291,17 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qrjbgp6nte/out/v1/1cad81791664437e915f50abf901d8eb/cenc.mpd",
+          "drm_key": "fd2e91bc92b95e8711b9ffa2b88c5138:7d9579f83dc2d1b69baf9222e82ed6f0"
+        },
+        {
+          "channel_name": "beIN ENGLISH - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
           "channel_name": "HD STREAM ",
           "stream_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563803_gqzm.m3u8?auth_key=1798817791-0-0-aa43ad49252a20eb7cd1b7989f5979b2&token=35ea724021cc6910&device=4&platform=rrty",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
@@ -502,6 +483,24 @@
           "channel_name": "PARAMOUNT+ - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/egupqp9jy1/out/v1/56ea4b98c95a4ca2be4c5653171e57f0/cenc.mpd",
           "drm_key": "97091001785e75a4ce2ad891e19060bf:704cadddcf981e8df3c4191957928da0"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=03576efcc885d2cf435995d86be96430&wsABSTime=1798850283",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.50/hls/IBBBAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563800_gqzm.m3u8?auth_key=1798818796-0-0-1a5b5585ce436866438055ccc0b6f87c&token=3890d16fdc9a6099&device=4&platform=rrty",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -603,7 +602,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=c6d50d0ab12ff7facf87e30dc0e34f70ed13a33a-e8-1798832705-1798814705",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney1"
         }
       ],
       "isHot": false,
@@ -647,7 +648,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://99.envivos85x.beer:443/disney2/mono.m3u8?token=034e23435b560c15e935f8f1d46dc4961e6b3f6b-79-1798832705-1798814705",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://stream85x.sbs/global1.php?channel=disney2"
         }
       ],
       "isHot": false,
@@ -735,7 +738,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/espn4/mono.m3u8?token=0050a66f4c40a67da28755803228217190d4770c-a2-1798860612-1798806612",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=espn4"
         }
       ],
       "isHot": false,
@@ -757,7 +762,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/nba1/mono.m3u8?token=7a9ff400d3f9bee81e798cd1d0dc64d8e361b95a-7a-1798860607-1798806607",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba1"
         }
       ],
       "isHot": false,
@@ -801,7 +808,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba3/mono.m3u8?token=4d56e023c8de2adee581781a2cd6f244dd315411-36-1798813807-1798759807",
+          "stream_url": "https://khala.futvivosk.com/global/nba3/mono.m3u8?token=38449265ba444fbd9121473d0664762998786044-78-1798860609-1798806609",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "https://streamxhd1.com/live1.php?stream=nba3"
         }
@@ -825,9 +832,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba4/mono.m3u8?token=3aed41876cf861b13b285b34922c12743ad4098d-8d-1798813808-1798759808",
+          "stream_url": "https://khala.futvivosk.com/global/nba2/mono.m3u8?token=b3bee7c2bf00516800cd50804d1de0e323705974-1b-1798860608-1798806608",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba4"
+          "referer": "https://streamxhd1.com/live1.php?stream=nba2"
         }
       ],
       "isHot": false,
@@ -895,9 +902,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba2/mono.m3u8?token=37030ca465c95156d0ed1cad7c8cd735bef7a6fb-37-1798813806-1798759806",
+          "stream_url": "https://khala.futvivosk.com/global/nba4/mono.m3u8?token=0081cd7424483dd94b329acb358d1bfc3079a9ce-1b-1798860610-1798806610",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba2"
+          "referer": "https://streamxhd1.com/live1.php?stream=nba4"
         }
       ],
       "isHot": false,
@@ -919,7 +926,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/espn4/mono.m3u8?token=8c979d490e41296490a54188241dd379fa540c0b-dd-1798860613-1798806613",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=espn4"
         }
       ],
       "isHot": false,
@@ -941,7 +950,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/nba5/mono.m3u8?token=6231b4459ac2ec23d1e3fd503b83c44ebc9afdce-0d-1798860610-1798806610",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba5"
         }
       ],
       "isHot": false,
@@ -963,7 +974,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "https://khala.futvivosk.com/global/nba6/mono.m3u8?token=a50847bf56887c560104670d026d229e5c21f7a6-33-1798860611-1798806611",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba6"
         }
       ],
       "isHot": false,
@@ -1533,9 +1546,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://sportsbite.org/selfhost/cdn/s-7f530d757ea9747bf349.m3u8?cdn=1",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://sportsbite.org"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -1714,9 +1725,7 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://khala.futvivosk.com/global/nba4/mono.m3u8?token=3aed41876cf861b13b285b34922c12743ad4098d-8d-1798813808-1798759808",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://streamxhd1.com/live1.php?stream=nba4"
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
         }
       ],
       "isHot": false,
@@ -2631,6 +2640,36 @@
       ],
       "isHot": false,
       "id": "evt_10b612617173"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Abha Vs Al-Fateh",
+      "eventInfo": {
+        "teamA": "Abha",
+        "teamB": "Al-Fateh",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/168090/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/56023/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "01/01/2027 06:50:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/BSSSAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel21.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_48f5b4a67174"
     }
   ]
 }
