@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:50:31 PM 01-01-2027",
-  "total_matches": 88,
+  "last_update_time": "10:00:47 PM 01-01-2027",
+  "total_matches": 87,
   "live_match": 13,
-  "upcoming_match": 65,
+  "upcoming_match": 64,
   "ended_match": 10,
   "matches": [
     {
@@ -566,28 +566,6 @@
     },
     {
       "status": "UPCOMING",
-      "Category": "American football",
-      "event_name": "Notre Dame Fighting Irish Vs Iowa Hawkeyes",
-      "eventInfo": {
-        "teamA": "Notre Dame Fighting Irish",
-        "teamB": "Iowa Hawkeyes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4372/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
-        "eventName": "NCAA Division FBS",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-        "startTime": "01/01/2027 11:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6b7059c9f0da"
-    },
-    {
-      "status": "UPCOMING",
       "Category": "Football",
       "event_name": "Burnley Vs Sheffield United",
       "eventInfo": {
@@ -601,10 +579,16 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=c6d50d0ab12ff7facf87e30dc0e34f70ed13a33a-e8-1798832705-1798814705",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney1"
+          "channel_name": "beIN ENGLISH - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "CBS SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
         }
       ],
       "isHot": false,
@@ -647,10 +631,9 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://99.envivos85x.beer:443/disney2/mono.m3u8?token=034e23435b560c15e935f8f1d46dc4961e6b3f6b-79-1798832705-1798814705",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "https://stream85x.sbs/global1.php?channel=disney2"
+          "channel_name": "SKY SPORTS EPL",
+          "stream_url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0"
         }
       ],
       "isHot": false,
