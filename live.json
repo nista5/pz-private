@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:50:33 PM 01-01-2027",
+  "last_update_time": "08:00:45 PM 01-01-2027",
   "total_matches": 90,
-  "live_match": 5,
-  "upcoming_match": 78,
+  "live_match": 6,
+  "upcoming_match": 77,
   "ended_match": 7,
   "matches": [
     {
@@ -202,7 +202,7 @@
       "id": "evt_5cd564b21cc2"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Neom SC Vs Al-Ahli",
       "eventInfo": {
