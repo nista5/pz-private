@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:20:31 PM 01-01-2027",
+  "last_update_time": "06:30:41 PM 01-01-2027",
   "total_matches": 90,
-  "live_match": 2,
-  "upcoming_match": 82,
+  "live_match": 3,
+  "upcoming_match": 81,
   "ended_match": 6,
   "matches": [
     {
@@ -71,7 +71,7 @@
       "id": "evt_d7308e88fcbf"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Millwall Vs Wolverhampton",
       "eventInfo": {
