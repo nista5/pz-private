@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "04:10:52 PM 01-01-2027",
+  "last_update_time": "04:20:33 PM 01-01-2027",
   "total_matches": 81,
-  "live_match": 3,
+  "live_match": 2,
   "upcoming_match": 65,
-  "ended_match": 13,
+  "ended_match": 14,
   "matches": [
     {
       "status": "LIVE",
@@ -35,29 +35,6 @@
       ],
       "isHot": false,
       "id": "evt_b7b48c35550b"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Western Sydney Wanderers Vs Macarthur FC",
-      "eventInfo": {
-        "teamA": "Western Sydney Wanderers",
-        "teamB": "Macarthur FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/72926/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
-        "eventName": "A-League Men",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "startTime": "01/01/2027 02:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "TNT SPORTS - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_6e47218de62e"
     },
     {
       "status": "LIVE",
@@ -2430,6 +2407,29 @@
       ],
       "isHot": false,
       "id": "evt_ec6be894f50d"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Football",
+      "event_name": "Western Sydney Wanderers Vs Macarthur FC",
+      "eventInfo": {
+        "teamA": "Western Sydney Wanderers",
+        "teamB": "Macarthur FC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/72926/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
+        "eventName": "A-League Men",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+        "startTime": "01/01/2027 02:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6e47218de62e"
     }
   ]
 }
