@@ -1,45 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "02:50:32 PM 01-01-2027",
+  "last_update_time": "03:00:54 PM 01-01-2027",
   "total_matches": 81,
-  "live_match": 4,
+  "live_match": 3,
   "upcoming_match": 65,
-  "ended_match": 12,
+  "ended_match": 13,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Tennis",
-      "event_name": "United Cup Vs United Cup",
-      "eventInfo": {
-        "teamA": "United Cup",
-        "teamB": "United Cup",
-        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
-        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
-        "eventName": "United Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
-        "startTime": "01/01/2027 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY TOP EVENT AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "channel_name": "SKY TENNIS AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
-        },
-        {
-          "channel_name": "SONYLIV ENG - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798822858~acl=/*~id=78950476129451525671641463011262~hmac=3d38ceed96780d64e2e26644d8478588f1a00e37158d0fffa82a771ff786f865"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_db9fc0b51341"
-    },
     {
       "status": "LIVE",
       "Category": "Cricket",
@@ -2360,6 +2326,40 @@
       ],
       "isHot": false,
       "id": "evt_cac9c0c4555f"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Tennis",
+      "event_name": "United Cup Vs United Cup",
+      "eventInfo": {
+        "teamA": "United Cup",
+        "teamB": "United Cup",
+        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
+        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
+        "eventName": "United Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
+        "startTime": "01/01/2027 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SKY TOP EVENT AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "channel_name": "SKY TENNIS AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
+        },
+        {
+          "channel_name": "SONYLIV ENG - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798822858~acl=/*~id=78950476129451525671641463011262~hmac=3d38ceed96780d64e2e26644d8478588f1a00e37158d0fffa82a771ff786f865"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_db9fc0b51341"
     },
     {
       "status": "ENDED",
