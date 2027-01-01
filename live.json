@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:40:54 PM 01-01-2027",
+  "last_update_time": "06:50:32 PM 01-01-2027",
   "total_matches": 90,
-  "live_match": 3,
-  "upcoming_match": 81,
+  "live_match": 5,
+  "upcoming_match": 79,
   "ended_match": 6,
   "matches": [
     {
@@ -134,7 +134,7 @@
       "id": "evt_10b612617173"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Darts",
       "event_name": "Darts Vs Darts",
       "eventInfo": {
@@ -168,7 +168,7 @@
       "id": "evt_a4ca268fe845"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Abha Vs Al-Fateh",
       "eventInfo": {
