@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "05:50:49 AM 01-01-2027",
+  "last_update_time": "06:01:13 AM 01-01-2027",
   "total_matches": 104,
-  "live_match": 6,
+  "live_match": 5,
   "upcoming_match": 77,
-  "ended_match": 21,
+  "ended_match": 22,
   "matches": [
     {
       "status": "LIVE",
@@ -83,59 +83,6 @@
       ],
       "isHot": false,
       "id": "evt_a1e6ac0e9d72"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Minnesota Timberwolves Vs Denver Nuggets",
-      "eventInfo": {
-        "teamA": "Minnesota Timberwolves",
-        "teamB": "Denver Nuggets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "01/01/2027 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "NBALP1| PRIME VIDEO",
-          "stream_url": "https://digitalstream.nba.com/s/q/iq__3n9KDsBYG1sW9fT6ATNENbRiajGW/rep/playout/default/hls-clear/playlist.m3u8"
-        },
-        {
-          "channel_name": "NBALP1| Nuggets (English)",
-          "stream_url": "https://digitalstream.nba.com/s/q/iq__3tQj7Rc988anBZuDiqohppevuCSE/rep/playout/default/hls-clear/playlist.m3u8"
-        },
-        {
-          "channel_name": "NBALP1| Timberwolves",
-          "stream_url": "https://digitalstream.nba.com/s/q/iq__YbTMdJxuAVDfa9QZou1i2qbyTLE/rep/playout/default/hls-clear/playlist.m3u8"
-        },
-        {
-          "channel_name": "PlayZTV Live",
-          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63787\\/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "SPORTCAST - AQ",
-          "stream_url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel25.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/SBBBAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_87451128f8ea"
     },
     {
       "status": "LIVE",
@@ -3243,6 +3190,59 @@
       ],
       "isHot": false,
       "id": "evt_7f3111d14186"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Minnesota Timberwolves Vs Denver Nuggets",
+      "eventInfo": {
+        "teamA": "Minnesota Timberwolves",
+        "teamB": "Denver Nuggets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "01/01/2027 03:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "NBALP1| PRIME VIDEO",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__3n9KDsBYG1sW9fT6ATNENbRiajGW/rep/playout/default/hls-clear/playlist.m3u8"
+        },
+        {
+          "channel_name": "NBALP1| Nuggets (English)",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__3tQj7Rc988anBZuDiqohppevuCSE/rep/playout/default/hls-clear/playlist.m3u8"
+        },
+        {
+          "channel_name": "NBALP1| Timberwolves",
+          "stream_url": "https://digitalstream.nba.com/s/q/iq__YbTMdJxuAVDfa9QZou1i2qbyTLE/rep/playout/default/hls-clear/playlist.m3u8"
+        },
+        {
+          "channel_name": "PlayZTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63787\\/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "SPORTCAST - AQ",
+          "stream_url": "https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel25.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/SBBBAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_87451128f8ea"
     }
   ]
 }
