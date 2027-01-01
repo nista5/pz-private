@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "01:40:54 PM 01-01-2027",
+  "last_update_time": "01:50:31 PM 01-01-2027",
   "total_matches": 82,
-  "live_match": 2,
-  "upcoming_match": 68,
+  "live_match": 3,
+  "upcoming_match": 67,
   "ended_match": 12,
   "matches": [
     {
@@ -105,7 +105,7 @@
       "id": "evt_c181849d7e86"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Cricket",
       "event_name": "D3 Trophy T20 Vs D3 Trophy T20",
       "eventInfo": {
