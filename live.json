@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:30:37 AM 01-01-2027",
-  "total_matches": 81,
+  "last_update_time": "10:40:31 AM 01-01-2027",
+  "total_matches": 82,
   "live_match": 5,
-  "upcoming_match": 69,
+  "upcoming_match": 70,
   "ended_match": 7,
   "matches": [
     {
@@ -230,10 +230,39 @@
           "channel_name": "TNT SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "FANCODE - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
         }
       ],
       "isHot": false,
       "id": "evt_4d4c7e3dbcac"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Kashima Antlers Vs Gamba Osaka",
+      "eventInfo": {
+        "teamA": "Kashima Antlers",
+        "teamB": "Gamba Osaka",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3134/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3138/image",
+        "eventName": "Emperor Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",
+        "startTime": "01/01/2027 10:45:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "http://193.47.62.50/hls/SSSSAAQ.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ec6be894f50d"
     },
     {
       "status": "UPCOMING",
@@ -352,7 +381,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "stream_url": "http://193.47.62.50/hls/SSSSAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
