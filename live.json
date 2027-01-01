@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:01:09 PM 01-01-2027",
+  "last_update_time": "12:10:32 PM 01-01-2027",
   "total_matches": 82,
   "live_match": 4,
   "upcoming_match": 68,
@@ -155,7 +155,7 @@
         },
         {
           "channel_name": "WILLOW S2 - AQ",
-          "stream_url": "https://a201aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
+          "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd",
           "drm_key": "9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831"
         },
         {
