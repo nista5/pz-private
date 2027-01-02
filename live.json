@@ -1,53 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:50:35 AM 02-01-2027",
+  "last_update_time": "07:00:51 AM 02-01-2027",
   "total_matches": 75,
-  "live_match": 4,
-  "upcoming_match": 58,
-  "ended_match": 13,
+  "live_match": 6,
+  "upcoming_match": 55,
+  "ended_match": 14,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Basketball",
-      "event_name": "Washington Wizards Vs San Antonio Spurs",
-      "eventInfo": {
-        "teamA": "Washington Wizards",
-        "teamB": "San Antonio Spurs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "eventName": "NBA",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "startTime": "02/01/2027 04:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SPORTCAST - AQ",
-          "stream_url": "https://live-ng.kinescopecdn.net/24e56fab-b65f-4712-9c10-9999560f99e7/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798829833-0-0-c8d19dd899be3a20ab3b1d21b643e2ef",
-          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.41/hls/VIIIAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_66db113acb45"
-    },
     {
       "status": "LIVE",
       "Category": "Hockey",
@@ -190,7 +148,7 @@
       "id": "evt_4a0026c44075"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "WWE",
       "event_name": "SmackDown Vs SmackDown",
       "eventInfo": {
@@ -236,7 +194,7 @@
       "id": "evt_0f1177b1b859"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Milwaukee Bucks Vs Philadelphia 76ers",
       "eventInfo": {
@@ -288,7 +246,7 @@
       "id": "evt_c336f661da22"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Wake Forest Demon Deacons Vs Texas Longhorns",
       "eventInfo": {
@@ -2441,6 +2399,48 @@
       ],
       "isHot": false,
       "id": "evt_42ce2edbd6aa"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Basketball",
+      "event_name": "Washington Wizards Vs San Antonio Spurs",
+      "eventInfo": {
+        "teamA": "Washington Wizards",
+        "teamB": "San Antonio Spurs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "02/01/2027 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SPORTCAST - AQ",
+          "stream_url": "https://live-ng.kinescopecdn.net/24e56fab-b65f-4712-9c10-9999560f99e7/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798829833-0-0-c8d19dd899be3a20ab3b1d21b643e2ef",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.41/hls/VIIIAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_66db113acb45"
     }
   ]
 }
