@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "07:50:37 PM 02-01-2027",
+  "last_update_time": "08:00:49 PM 02-01-2027",
   "total_matches": 95,
-  "live_match": 5,
-  "upcoming_match": 80,
+  "live_match": 7,
+  "upcoming_match": 78,
   "ended_match": 10,
   "matches": [
     {
@@ -264,7 +264,7 @@
       "id": "evt_500d45a1b76b"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Fiorentina Vs Lazio",
       "eventInfo": {
@@ -277,6 +277,26 @@
         "startTime": "02/01/2027 08:00:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qigqyzuzvc/out/v1/645286332b10491eb7aa67f44513401f/cenc.mpd",
+          "drm_key": "fb54b833400020932e49f2f9c3556bf5:13a39bab91efff809e344045362046c0"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rf8snex3nk/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "drm_key": "87252f4644c78e30298eb093af222439:300c23682b4782578a5674193db332be"
+        },
+        {
+          "channel_name": "BeIN Sports - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "DAZN ITALIA - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ow4ak0zj3u/out/v1/e912454c361d46d6a775661dcc932bf5/cenc.mpd",
+          "drm_key": "b9aa6252f5240ad99fc960106fdd87c2:55a5c6fc14f3563d4ab6986340855447"
+        },
         {
           "channel_name": "SPORT 1 CZ - AQ",
           "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
@@ -298,7 +318,7 @@
       "id": "evt_72c34f73526a"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Torino Vs Venezia",
       "eventInfo": {
@@ -312,14 +332,33 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0lp4tdltll/out/v1/e02653775404441a9b350e1e979f463a/cenc.mpd",
+          "drm_key": "a033667f9ec9dccdb8105f54ed758e76:646bacd76b85944c2905b7cf86487e6c"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ipltvbwskn/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "drm_key": "479e7103d0a8629ba0bf1d9d8b3c59f5:066173f713520655ec29cc7fb09958bb"
+        },
+        {
+          "channel_name": "DAZN ITALIA - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd",
+          "drm_key": "0698e130502b18e4622e5fb781756ee8:c75066664d70fd50efe7e34379eef6ce"
+        },
+        {
           "channel_name": "PlayZTV Live",
           "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63871\\/load-playlist-multi",
           "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
         },
         {
-          "channel_name": "SD STREAM",
+          "channel_name": "HD SERVER",
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549186_gqzm.m3u8?auth_key=1798901076-0-0-7d6f1c667164170956a7387982fdb9ed&token=e66ccf9407e02cb3&device=4&platform=rrty"
+        },
+        {
+          "channel_name": "LOW SERVER",
           "stream_url": "http://193.47.62.55/hls/KK111AAAAAQQA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
       ],
