@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "12:20:29 PM 02-01-2027",
-  "total_matches": 68,
+  "last_update_time": "12:30:46 PM 02-01-2027",
+  "total_matches": 95,
   "live_match": 1,
-  "upcoming_match": 58,
+  "upcoming_match": 85,
   "ended_match": 9,
   "matches": [
     {
@@ -206,6 +206,28 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Al Faisaly Vs Al-Riyadh",
+      "eventInfo": {
+        "teamA": "Al Faisaly",
+        "teamB": "Al-Riyadh",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56035/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168088/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "02/01/2027 07:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_500d45a1b76b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "Fiorentina Vs Lazio",
       "eventInfo": {
         "teamA": "Fiorentina",
@@ -250,6 +272,28 @@
       ],
       "isHot": false,
       "id": "evt_44599cef03af"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
+      "event_name": "Diriyah Vs Al-Shabab",
+      "eventInfo": {
+        "teamA": "Diriyah",
+        "teamB": "Al-Shabab",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/853574/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34313/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "02/01/2027 08:55:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4330824ab661"
     },
     {
       "status": "UPCOMING",
@@ -464,6 +508,30 @@
     {
       "status": "UPCOMING",
       "Category": "Football",
+      "event_name": "Al-Qadsiah Vs Al-Khaleej",
+      "eventInfo": {
+        "teamA": "Al-Qadsiah",
+        "teamB": "Al-Khaleej",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/56027/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/167228/image",
+        "eventName": "Saudi Pro League",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "startTime": "02/01/2027 10:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/fox_deportes_usa/mono.m3u8?token=cc187a4b04a9576c4c37ba802f43d4b03fb0f645-c9-1798900268-1798846268",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ca73aa180c12"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Football",
       "event_name": "AS Roma Vs Frosinone",
       "eventInfo": {
         "teamA": "AS Roma",
@@ -598,6 +666,54 @@
       ],
       "isHot": false,
       "id": "evt_184e92cb80b4"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Charlotte Hornets Vs Cleveland Cavaliers",
+      "eventInfo": {
+        "teamA": "Charlotte Hornets",
+        "teamB": "Cleveland Cavaliers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "03/01/2027 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba1/mono.m3u8?token=f7b0ca483b533ff7b7d78f7c246dbd0ec7245c24-9d-1798900212-1798846212",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba1"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ecf4c60f584b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Florida Panthers Vs Montréal Canadiens",
+      "eventInfo": {
+        "teamA": "Florida Panthers",
+        "teamB": "Montréal Canadiens",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3687/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3690/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 12:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d563a5f9d0b5"
     },
     {
       "status": "UPCOMING",
@@ -783,6 +899,28 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Detroit Red Wings Vs Edmonton Oilers",
+      "eventInfo": {
+        "teamA": "Detroit Red Wings",
+        "teamB": "Edmonton Oilers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3685/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3686/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 02:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_e290b774a82f"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "American football",
       "event_name": "Louisiana Tech Bulldogs Vs Memphis Tigers",
       "eventInfo": {
@@ -851,6 +989,30 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Denver Nuggets Vs New York Knicks",
+      "eventInfo": {
+        "teamA": "Denver Nuggets",
+        "teamB": "New York Knicks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "03/01/2027 04:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba2/mono.m3u8?token=b9a9bd0808f8617b40e8b8942eb831e3da39d71c-e1-1798900213-1798846213",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba2"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_09187c3cabb8"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Hockey",
       "event_name": "USA U20 Vs Latvia U20",
       "eventInfo": {
@@ -870,6 +1032,240 @@
       ],
       "isHot": false,
       "id": "evt_2c06c57a9c4d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Indiana Pacers Vs Minnesota Timberwolves",
+      "eventInfo": {
+        "teamA": "Indiana Pacers",
+        "teamB": "Minnesota Timberwolves",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3419/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3426/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "03/01/2027 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba3/mono.m3u8?token=3b7dd5602e5162f60061e11f2730170f7dd34a94-32-1798900214-1798846214",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba3"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c77f6093df51"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "New Orleans Pelicans Vs Miami Heat",
+      "eventInfo": {
+        "teamA": "New Orleans Pelicans",
+        "teamB": "Miami Heat",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/5539/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3435/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "03/01/2027 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba4/mono.m3u8?token=7c19ebf10ae764484a789e5bc51f419501c7702a-9f-1798900215-1798846215",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba4"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_f440eb52ca71"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Tampa Bay Lightning Vs Buffalo Sabres",
+      "eventInfo": {
+        "teamA": "Tampa Bay Lightning",
+        "teamB": "Buffalo Sabres",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3694/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3678/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1ab001708e84"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Carolina Hurricanes Vs Nashville Predators",
+      "eventInfo": {
+        "teamA": "Carolina Hurricanes",
+        "teamB": "Nashville Predators",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3680/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3705/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7fbf5069ea8e"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Columbus Blue Jackets Vs Boston Bruins",
+      "eventInfo": {
+        "teamA": "Columbus Blue Jackets",
+        "teamB": "Boston Bruins",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3683/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3677/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_eda740e0206e"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Minnesota Wild Vs St. Louis Blues",
+      "eventInfo": {
+        "teamA": "Minnesota Wild",
+        "teamB": "St. Louis Blues",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3689/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3695/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_390e427d3643"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Washington Capitals Vs Ottawa Senators",
+      "eventInfo": {
+        "teamA": "Washington Capitals",
+        "teamB": "Ottawa Senators",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3691/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3700/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_7ba7d3697bf8"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "San Jose Sharks Vs Toronto Maple Leafs",
+      "eventInfo": {
+        "teamA": "San Jose Sharks",
+        "teamB": "Toronto Maple Leafs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3696/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_53f36dfcd55c"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Winnipeg Jets Vs Calgary Flames",
+      "eventInfo": {
+        "teamA": "Winnipeg Jets",
+        "teamB": "Calgary Flames",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3676/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3679/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 06:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_c0424738a54b"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Atlanta Hawks Vs Dallas Mavericks",
+      "eventInfo": {
+        "teamA": "Atlanta Hawks",
+        "teamB": "Dallas Mavericks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "03/01/2027 06:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba5/mono.m3u8?token=713d2d9155b37dda833511bfc9c3fd0407707061-06-1798900216-1798846216",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba5"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1c98b249ae59"
     },
     {
       "status": "UPCOMING",
@@ -962,6 +1358,78 @@
     },
     {
       "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Chicago Bulls Vs Los Angeles Lakers",
+      "eventInfo": {
+        "teamA": "Chicago Bulls",
+        "teamB": "Los Angeles Lakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "03/01/2027 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba6/mono.m3u8?token=51b4f005fe9b4ace462c94c88fca80ce8959aab4-25-1798900216-1798846216",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba6"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_cb4314aabd8d"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Oklahoma City Thunder Vs Utah Jazz",
+      "eventInfo": {
+        "teamA": "Oklahoma City Thunder",
+        "teamB": "Utah Jazz",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3418/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "03/01/2027 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba7/mono.m3u8?token=0822809427602a1db75d7961edae7bb110278faa-10-1798900217-1798846217",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_b8ced85fe96f"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Dallas Stars Vs Chicago Blackhawks",
+      "eventInfo": {
+        "teamA": "Dallas Stars",
+        "teamB": "Chicago Blackhawks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3684/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3681/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 07:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_9885e34aa3e6"
+    },
+    {
+      "status": "UPCOMING",
       "Category": "Hockey",
       "event_name": "Canada U20 Vs Slovakia U20",
       "eventInfo": {
@@ -981,6 +1449,168 @@
       ],
       "isHot": false,
       "id": "evt_7c3c5ea596a3"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Golden State Warriors Vs Brooklyn Nets",
+      "eventInfo": {
+        "teamA": "Golden State Warriors",
+        "teamB": "Brooklyn Nets",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3428/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "03/01/2027 07:30:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba8/mono.m3u8?token=2b50f93f3cf310df8e6eed8a90bae65e6987784c-17-1798900218-1798846218",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6d4771ae0974"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Phoenix Suns Vs Sacramento Kings",
+      "eventInfo": {
+        "teamA": "Phoenix Suns",
+        "teamB": "Sacramento Kings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "03/01/2027 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba9/mono.m3u8?token=c1788636399e48690e7e060fb20a7c92316f3bdd-85-1798900219-1798846219",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba9"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_d85c930087bc"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Los Angeles Kings Vs New Jersey Devils",
+      "eventInfo": {
+        "teamA": "Los Angeles Kings",
+        "teamB": "New Jersey Devils",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3688/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3704/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://12.ftlly.com:443/disney6/mono.m3u8?token=1af4861fc802a8594cb1075c85360bbbd582982f-6f-1798865106-1798847106",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://tvf90.com/1.php?stream=disney6"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_12991755bab6"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Basketball",
+      "event_name": "Portland Trail Blazers Vs Boston Celtics",
+      "eventInfo": {
+        "teamA": "Portland Trail Blazers",
+        "teamB": "Boston Celtics",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "eventName": "NBA",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "startTime": "03/01/2027 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://khala.futvivosk.com/global/nba10/mono.m3u8?token=3ab6334a5c6a2b3d7059d8f4d438adabfbf4a246-0b-1798900220-1798846220",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamxhd1.com/live1.php?stream=nba10"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_ee9020831f68"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Utah Mammoth Vs Vancouver Canucks",
+      "eventInfo": {
+        "teamA": "Utah Mammoth",
+        "teamB": "Vancouver Canucks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/530472/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3692/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_31259dd8ecbd"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Seattle Kraken Vs New York Islanders",
+      "eventInfo": {
+        "teamA": "Seattle Kraken",
+        "teamB": "New York Islanders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/381707/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3703/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_4209d1883354"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Hockey",
+      "event_name": "Vegas Golden Knights Vs Colorado Avalanche",
+      "eventInfo": {
+        "teamA": "Vegas Golden Knights",
+        "teamB": "Colorado Avalanche",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/257523/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3682/image",
+        "eventName": "NHL",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+        "startTime": "03/01/2027 09:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "PlayZ TV Live",
+          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_0b5a50f36072"
     },
     {
       "status": "UPCOMING",
