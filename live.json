@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:40:34 PM 02-01-2027",
-  "total_matches": 94,
+  "last_update_time": "10:50:37 PM 02-01-2027",
+  "total_matches": 95,
   "live_match": 12,
-  "upcoming_match": 70,
+  "upcoming_match": 71,
   "ended_match": 12,
   "matches": [
     {
@@ -529,6 +529,11 @@
       },
       "streams": [
         {
+          "channel_name": "SPORT 1 CZ AQ ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
           "channel_name": "PlayZ TV Live",
           "stream_url": "http://193.47.62.59/hls/JV555.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
@@ -691,6 +696,50 @@
       ],
       "isHot": false,
       "id": "evt_d498bed0d919"
+    },
+    {
+      "status": "UPCOMING",
+      "Category": "Rugby",
+      "event_name": "Leicester Tigers Vs Exeter Chiefs",
+      "eventInfo": {
+        "teamA": "Leicester Tigers",
+        "teamB": "Exeter Chiefs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4193/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/43335/image",
+        "eventName": "Prem Rugby",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
+        "startTime": "02/01/2027 11:30:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "TNT SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "channel_name": "FLO SPORTS AQ ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+          "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
+        },
+        {
+          "channel_name": "NOVA SPORT CZ AQ ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/HUUUAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "STAN SPORTS AQ (AUS) ",
+          "stream_url": "https://fastlylive.stan.video/out/v1/live/live-7472580B/CENCxALL/timeline.mpd",
+          "drm_key": "61bfe4de64ac3486a9bbec2d5cc07c37:f49c50669f419c2b3d5f0f26c338add7"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_6087d725832d"
     },
     {
       "status": "UPCOMING",
