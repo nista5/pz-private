@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:50:36 PM 02-01-2027",
+  "last_update_time": "10:00:50 PM 02-01-2027",
   "total_matches": 91,
-  "live_match": 11,
-  "upcoming_match": 70,
+  "live_match": 13,
+  "upcoming_match": 68,
   "ended_match": 10,
   "matches": [
     {
@@ -545,7 +545,7 @@
       "id": "evt_2c7858487130"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Stade Brestois Vs Olympique de Marseille",
       "eventInfo": {
@@ -584,7 +584,7 @@
       "id": "evt_82fb69a30c29"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Hockey",
       "event_name": "Norway U20 Vs Germany U20",
       "eventInfo": {
@@ -717,9 +717,9 @@
       "streams": [
         {
           "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.55/hls/KK111AA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
+          "stream_url": "https://khala.futvivosk.com:443/disney13/mono.m3u8?token=fb81422a7d576fc3867a510167ef3f28d80ac683-e9-1798911907-1798893907",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "https://streamtp99a.sbs/global1.php?stream=disney13"
         }
       ],
       "isHot": false,
