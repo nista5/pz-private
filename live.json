@@ -1,51 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:50:54 PM 02-01-2027",
+  "last_update_time": "09:00:43 PM 02-01-2027",
   "total_matches": 95,
-  "live_match": 6,
-  "upcoming_match": 78,
-  "ended_match": 11,
+  "live_match": 11,
+  "upcoming_match": 72,
+  "ended_match": 12,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Tennis",
-      "event_name": "United Cup Vs United Cup",
-      "eventInfo": {
-        "teamA": "United Cup",
-        "teamB": "United Cup",
-        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
-        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
-        "eventName": "United Cup",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
-        "startTime": "02/01/2027 08:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SKY TENNIS AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
-        },
-        {
-          "channel_name": "SKY TOP EVENT AQ",
-          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "channel_name": "SONYLIV ENG - AQ",
-          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a"
-        },
-        {
-          "channel_name": "SD STREAM",
-          "stream_url": "http://193.47.62.50/hls/BUUUAAAAFF.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_8d09c58e338c"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -309,7 +269,7 @@
       "id": "evt_44599cef03af"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Diriyah Vs Al-Shabab",
       "eventInfo": {
@@ -322,6 +282,11 @@
         "startTime": "02/01/2027 08:55:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "Sportdigital FUSSBALL",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "drm_key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
         {
           "channel_name": "HD SERVER",
           "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel17.m3u8",
@@ -339,7 +304,7 @@
       "id": "evt_4330824ab661"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Liverpool FC Vs Coventry City",
       "eventInfo": {
@@ -353,16 +318,37 @@
       },
       "streams": [
         {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
+          "drm_key": "aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490"
+        },
+        {
+          "channel_name": "SKY SPORT MIX - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+        },
+        {
           "channel_name": "PlayZTV Live",
           "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63873\\/load-playlist-multi",
           "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558765_gqzm.m3u8?auth_key=1798903460-0-0-1e6a8262a5e2d4e25fda44946fe866aa&token=90236f1d28f789b3&device=4&platform=rrty"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.44/hls/GFFFAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
       "id": "evt_bfd7d850ceb3"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Nottingham Forest Vs Fulham",
       "eventInfo": {
@@ -376,16 +362,31 @@
       },
       "streams": [
         {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+          "drm_key": "30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c"
+        },
+        {
           "channel_name": "PlayZTV Live",
           "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63874\\/load-playlist-multi",
           "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558770_gqzm.m3u8?auth_key=1798903462-0-0-3c93c3185e3b8fb58ae35a46d1798e1c&token=8c1c3ae94fa20cca&device=4&platform=rrty"
+        },
+        {
+          "channel_name": "LOW SERVER",
+          "stream_url": "http://193.47.62.50/hls/GFFFAAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
       "id": "evt_dd07f3da0196"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Arsenal Vs Ipswich Town",
       "eventInfo": {
@@ -399,6 +400,23 @@
       },
       "streams": [
         {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd",
+          "drm_key": "d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e"
+        },
+        {
+          "channel_name": "SKY SPORTS (DE/EN)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad"
+        },
+        {
+          "channel_name": "CAZE TV FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
+        },
+        {
           "channel_name": "PlayZTV Live",
           "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63875\\/load-playlist-multi",
           "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
@@ -406,6 +424,10 @@
         {
           "channel_name": "HD SERVER",
           "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558755_gqzm.m3u8?auth_key=1798903458-0-0-ad03bd23f8ad2d1a986255180efc98cd&token=d234acf7b679e634&device=4&platform=rrty"
+        },
+        {
+          "channel_name": "BeIN Arabic HD ",
+          "stream_url": "https://cdn.ylpkooralive.online/live1/master.m3u8"
         },
         {
           "channel_name": "LOW SERVER",
@@ -418,7 +440,7 @@
       "id": "evt_cbdb42378ed8"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Brentford Vs Crystal Palace",
       "eventInfo": {
@@ -431,6 +453,16 @@
         "startTime": "02/01/2027 09:00:00 PM"
       },
       "streams": [
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+          "drm_key": "8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1"
+        },
+        {
+          "channel_name": "PlayZTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63876\\/load-playlist-multi",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
         {
           "channel_name": "HD SERVER",
           "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558757_gqzm.m3u8?auth_key=1798903460-0-0-ea73d7626dcd17be8ce4dc474f8660f4&token=2936de920601ed38&device=4&platform=rrty"
@@ -446,7 +478,7 @@
       "id": "evt_453d2cdb94e6"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Sunderland Vs Hull City",
       "eventInfo": {
@@ -460,13 +492,23 @@
       },
       "streams": [
         {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd",
+          "drm_key": "7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877"
+        },
+        {
+          "channel_name": "PlayZTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63872\\/load-playlist-multi",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
           "channel_name": "HD SERVER",
           "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798903457-0-0-7922527e099f40e1f910ec49f7c01d42&token=2ca5ed3a82c98177&device=4&platform=rrty"
         },
         {
-          "channel_name": "LOW SERVER",
-          "stream_url": "http://193.47.62.44/hls/GFFFAAAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "channel_name": "SD STREAM",
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798904849-0-0-f6d4190e2c54bab447cd0e266e0852ca&token=f30ea543ca63b4ad&device=4&platform=rrty",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
       ],
@@ -2758,6 +2800,46 @@
       ],
       "isHot": false,
       "id": "evt_0f1177b1b859"
+    },
+    {
+      "status": "ENDED",
+      "Category": "Tennis",
+      "event_name": "United Cup Vs United Cup",
+      "eventInfo": {
+        "teamA": "United Cup",
+        "teamB": "United Cup",
+        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
+        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
+        "eventName": "United Cup",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
+        "startTime": "02/01/2027 08:00:00 AM"
+      },
+      "streams": [
+        {
+          "channel_name": "SKY TENNIS AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
+        },
+        {
+          "channel_name": "SKY TOP EVENT AQ",
+          "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "channel_name": "SONYLIV ENG - AQ",
+          "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.50/hls/BUUUAAAAFF.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_8d09c58e338c"
     },
     {
       "status": "ENDED",
