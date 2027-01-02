@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "10:50:37 PM 02-01-2027",
+  "last_update_time": "11:00:44 PM 02-01-2027",
   "total_matches": 95,
-  "live_match": 12,
-  "upcoming_match": 71,
+  "live_match": 14,
+  "upcoming_match": 69,
   "ended_match": 12,
   "matches": [
     {
@@ -515,7 +515,7 @@
       "id": "evt_ca73aa180c12"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "AS Roma Vs Frosinone",
       "eventInfo": {
@@ -529,12 +529,52 @@
       },
       "streams": [
         {
+          "channel_name": "PARAMOUNT+ (EN/IT)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nrnb9sktms/out/v1/7084bc1f76fc47abbe13643ec873a563/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "8e418c48d9a760cda39180b559cd30d9:cc186dc922b1f5db80f74d42a69d3ac1"
+        },
+        {
+          "channel_name": "beIN ENGLISH FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "channel_name": "FUBO SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cpag9pgdng/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd",
+          "drm_key": "981b0790d9e2a84d374942493768ae3b:799e8e6d03233a19a8e18fbd7d988d10"
+        },
+        {
+          "channel_name": "DAZN ITALIA FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/gyxgxlgyma/out/v1/2f06a1260a77439892dd806b4eda8f77/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "5705a037af212d7256ff6a724bad9859:71dbe849d969bda0d85246c4cc6c6031"
+        },
+        {
+          "channel_name": "CBS NETWORK",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+        },
+        {
           "channel_name": "SPORT 1 CZ AQ ",
           "stream_url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
           "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
         },
         {
-          "channel_name": "PlayZ TV Live",
+          "channel_name": "PlayZTV Live",
+          "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63883\\/load-playlist-multi",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "HD QUALITY",
+          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549246_gqzm.m3u8?auth_key=1798911972-0-0-20118c9107989f16c116605d88623f23&token=7c77d4f483408a4d&device=4&platform=rrty",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "SD STREAM",
           "stream_url": "http://193.47.62.59/hls/JV555.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
@@ -544,7 +584,7 @@
       "id": "evt_22fee09d6c02"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Wisconsin Badgers Vs Oklahoma Sooners",
       "eventInfo": {
