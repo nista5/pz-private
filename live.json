@@ -1,10 +1,10 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:31:06 PM 02-01-2027",
-  "total_matches": 92,
-  "live_match": 10,
+  "last_update_time": "09:40:33 PM 02-01-2027",
+  "total_matches": 91,
+  "live_match": 11,
   "upcoming_match": 70,
-  "ended_match": 12,
+  "ended_match": 10,
   "matches": [
     {
       "status": "LIVE",
@@ -172,6 +172,30 @@
       ],
       "isHot": false,
       "id": "evt_4330824ab661"
+    },
+    {
+      "status": "LIVE",
+      "Category": "Football",
+      "event_name": "EPL Goals Rush Vs EPL Goals Rush",
+      "eventInfo": {
+        "teamA": "EPL Goals Rush",
+        "teamB": "EPL Goals Rush",
+        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
+        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
+        "eventName": "EPL | Premier League Goals Rush",
+        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
+        "startTime": "02/01/2027 09:00:00 PM"
+      },
+      "streams": [
+        {
+          "channel_name": "PEACOCK TV FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ftvddt0qqu/out/v1/d1657560fb7c4ce5bce5332580f079a1/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "9c2521dfdf4449a93e0f0f471571f37a:c15235aeef5b055d6e4cab816d9e2c43"
+        }
+      ],
+      "isHot": false,
+      "id": "evt_1a16d99230de"
     },
     {
       "status": "LIVE",
@@ -477,6 +501,16 @@
           "stream_url": "http://193.47.62.55/hls/QLLLAAA.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://t-prod-bd.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.55/hls/QLLLAAA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -520,8 +554,25 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "beIN SPORTS - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "channel_name": "beIN SPANISH - AQ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+        },
+        {
+          "channel_name": "NOVA SPORTS - AQ",
+          "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "channel_name": "TAPMAD - AQ",
+          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
         }
       ],
       "isHot": false,
@@ -542,8 +593,10 @@
       },
       "streams": [
         {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "https://playztv.pages.dev/sss/index.m3u8"
+          "channel_name": "TSN SPORTS ",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
         }
       ],
       "isHot": false,
@@ -2386,35 +2439,6 @@
     },
     {
       "status": "ENDED",
-      "Category": "Football",
-      "event_name": "Golazo Show Vs Golazo Show",
-      "eventInfo": {
-        "teamA": "Golazo Show",
-        "teamB": "Golazo Show",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf0OgZU9w1HJQZAizR01jaXii00guX9UNv-QR5cveBhQ&s=10",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf0OgZU9w1HJQZAizR01jaXii00guX9UNv-QR5cveBhQ&s=10",
-        "eventName": "The - Golazo Show",
-        "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf0OgZU9w1HJQZAizR01jaXii00guX9UNv-QR5cveBhQ&s=10",
-        "startTime": "26/11/2026 11:40:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "PARAMOUNT+",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dfwewesw54/out/v1/522359f03dd5411fa96d4fb84375f0df/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "629217a2952c541bed541053bebb6e79:78329d9e16fd79edd93ff9f7f9c758e8"
-        },
-        {
-          "channel_name": "CBS SPORTS GOLAZO AQ ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_2db2c48d827a"
-    },
-    {
-      "status": "ENDED",
       "Category": "Tennis",
       "event_name": "ATP Vs ATP ",
       "eventInfo": {
@@ -2591,30 +2615,6 @@
       ],
       "isHot": false,
       "id": "evt_b7b02aea17e5"
-    },
-    {
-      "status": "ENDED",
-      "Category": "Football",
-      "event_name": "EPL Goals Rush Vs EPL Goals Rush",
-      "eventInfo": {
-        "teamA": "EPL Goals Rush",
-        "teamB": "EPL Goals Rush",
-        "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
-        "eventName": "EPL | Premier League Goals Rush",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image",
-        "startTime": "31/12/2026 01:30:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PEACOCK TV FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hpl4q6wufw/out/v1/0f673e4696e24526b8d4f3a0e6360545/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "drm_key": "5e34695f41a6040faa9edb40ead65356:a03bc010ff7ba98809e9c082e54ea057"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_49471ff80b97"
     },
     {
       "status": "ENDED",
