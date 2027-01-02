@@ -1,9 +1,9 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:20:34 AM 02-01-2027",
+  "last_update_time": "08:30:45 AM 02-01-2027",
   "total_matches": 75,
-  "live_match": 8,
-  "upcoming_match": 53,
+  "live_match": 9,
+  "upcoming_match": 52,
   "ended_match": 14,
   "matches": [
     {
@@ -383,7 +383,7 @@
       "id": "evt_8d09c58e338c"
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Basketball",
       "event_name": "Utah Jazz Vs Boston Celtics",
       "eventInfo": {
