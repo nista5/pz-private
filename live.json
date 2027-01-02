@@ -1,131 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "06:30:44 AM 02-01-2027",
-  "total_matches": 78,
-  "live_match": 7,
+  "last_update_time": "06:40:31 AM 02-01-2027",
+  "total_matches": 75,
+  "live_match": 4,
   "upcoming_match": 58,
   "ended_match": 13,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Chicago Blackhawks Vs Boston Bruins",
-      "eventInfo": {
-        "teamA": "Chicago Blackhawks",
-        "teamB": "Boston Bruins",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3681/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3677/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "02/01/2027 02:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PlayZTV Live",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63836/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SPORTCAST - AQ",
-          "stream_url": "https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "HD SERVER",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63835/load-playlist",
-          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63835/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_ca41ceafc6c1"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "San Jose Sharks Vs Philadelphia Flyers",
-      "eventInfo": {
-        "teamA": "San Jose Sharks",
-        "teamB": "Philadelphia Flyers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3696/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3699/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "02/01/2027 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63843/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SPORTCAST - AQ",
-          "stream_url": "https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_3393f3524d19"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Hockey",
-      "event_name": "Anaheim Ducks Vs New Jersey Devils",
-      "eventInfo": {
-        "teamA": "Anaheim Ducks",
-        "teamB": "New Jersey Devils",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3675/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3704/image",
-        "eventName": "NHL",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "startTime": "02/01/2027 03:00:00 AM"
-      },
-      "streams": [
-        {
-          "channel_name": "PREMIER SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
-        },
-        {
-          "channel_name": "SERVER 1 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63840/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "SERVER 2 HD",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63839/load-playlist-multi?&.m3u8",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "https://live-ng.kinescopecdn.net/4111081b-e31d-4d7f-aa14-7f3a6638a52f/master.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_899fe7bd9b32"
-    },
     {
       "status": "LIVE",
       "Category": "Basketball",
@@ -193,6 +73,17 @@
           "stream_url": "https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63852/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -226,9 +117,26 @@
         },
         {
           "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63857/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "HD SERVER",
           "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel31.flv",
           "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.59/hls/NOOOA.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "https://live-ng.kinescopecdn.net/b76744ad-cbf1-4780-b0d8-7c7c0ec34393/master.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
         }
       ],
       "isHot": false,
@@ -249,8 +157,31 @@
       },
       "streams": [
         {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://chatgpt.hereisman.net/playlist/63856/load-playlist",
+          "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+        },
+        {
+          "channel_name": "HD SERVER",
+          "stream_url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798849087-0-0-ff2d4d48113e1991018ef32f4c582840",
+          "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false"
+        },
+        {
           "channel_name": "PlayZ TV Live",
           "stream_url": "http://193.47.62.50/hls/NOOO.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "http://193.47.62.50/hls/NOOO.m3u8",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+          "referer": "http://www.fawanews.sc/"
+        },
+        {
+          "channel_name": "SD STREAM",
+          "stream_url": "https://live-ng.kinescopecdn.net/40a0b468-312c-42b7-bf90-cb465241300a/master.m3u8",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
           "referer": "http://www.fawanews.sc/"
         }
