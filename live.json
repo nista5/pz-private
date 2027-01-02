@@ -1,111 +1,11 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "09:00:43 PM 02-01-2027",
-  "total_matches": 95,
-  "live_match": 11,
+  "last_update_time": "09:10:47 PM 02-01-2027",
+  "total_matches": 93,
+  "live_match": 9,
   "upcoming_match": 72,
   "ended_match": 12,
   "matches": [
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Rayo Vallecano Vs Atlético Madrid",
-      "eventInfo": {
-        "teamA": "Rayo Vallecano",
-        "teamB": "Atlético Madrid",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2818/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
-        "eventName": "LaLiga",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "startTime": "02/01/2027 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "DAZN [Multi Audio]",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mwcybldte/out/v1/18b4a6dd47b944e6952464925988b083/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "42abe3670cb60a0360df0701e990ff55:3c0c1d28a3e78d1339832a51b03bc3a5"
-        },
-        {
-          "channel_name": "BeIN Sports - AQ",
-          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "drm_key": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
-        },
-        {
-          "channel_name": "D SPORTS FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        },
-        {
-          "channel_name": "CAZE TV FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "ac7abaa9c9481aacfbdac64fc3ec3312:c0c504a2ed2e70b879a650b8770a38c6"
-        },
-        {
-          "channel_name": "beIN LaLiga FHD",
-          "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "drm_key": "14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305"
-        },
-        {
-          "channel_name": "ESPN DEPORTES HD",
-          "stream_url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "drm_key": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
-        },
-        {
-          "channel_name": "TAPMAD - AQ",
-          "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
-        },
-        {
-          "channel_name": "ESPN DEPORTES ALT",
-          "stream_url": "https://chatgpt.hereisman.net/playlist/63869/load-playlist-multi?",
-          "referer": "https://gooz.aapmains.net"
-        },
-        {
-          "channel_name": "HD QUALITY",
-          "stream_url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798897591-0-0-5b6cf793f44204c0a628ad41b664a8cf&token=16b0cb0bcdd6bda8&device=4&platform=rrty"
-        },
-        {
-          "channel_name": "LOW QUALITY",
-          "stream_url": "http://193.47.62.55/hls/KK111AAAA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_f33f9a855cdc"
-    },
-    {
-      "status": "LIVE",
-      "Category": "Football",
-      "event_name": "Eibar Vs Real Sociedad B",
-      "eventInfo": {
-        "teamA": "Eibar",
-        "teamB": "Real Sociedad B",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/24360/image",
-        "eventName": "LaLiga 2",
-        "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "startTime": "02/01/2027 07:00:00 PM"
-      },
-      "streams": [
-        {
-          "channel_name": "LALIGA HYPEMOTION ES - AQ ",
-          "stream_url": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
-          "drm_key": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
-        },
-        {
-          "channel_name": "PlayZ TV Live",
-          "stream_url": "http://193.47.62.55/hls/KK111AA.m3u8",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
-          "referer": "http://www.fawanews.sc/"
-        }
-      ],
-      "isHot": false,
-      "id": "evt_bb300e08c902"
-    },
     {
       "status": "LIVE",
       "Category": "Football",
@@ -329,6 +229,10 @@
           "drm_key": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
         },
         {
+          "channel_name": "STAN SPORTS FHD",
+          "stream_url": "https://dovomin.cyou/web713?x=.m3u8"
+        },
+        {
           "channel_name": "PlayZTV Live",
           "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63873\\/load-playlist-multi",
           "referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
@@ -362,9 +266,19 @@
       },
       "streams": [
         {
+          "channel_name": "PEACOCK TV FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/0y0gcual3d/out/v1/9404a8ca515c4dd5ad553752d7f85ce5/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "55f27371cd60b4d9b9fe9850985d0923:094c9e26ad2f98c84f3821dc6cd67ac8"
+        },
+        {
           "channel_name": "FUBO SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
           "drm_key": "30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c"
+        },
+        {
+          "channel_name": "STAN SPORTS FHD",
+          "stream_url": "https://dovomin.cyou/web715?x=.m3u8"
         },
         {
           "channel_name": "PlayZTV Live",
@@ -400,6 +314,12 @@
       },
       "streams": [
         {
+          "channel_name": "PEACOCK TV FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xqziwhewkt/out/v1/eac4e8d887314281ba148d8bf639177e/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "f2a3d3c4790ddee71d28ac6e87c40d02:9fe8ba6434ed9fe0f9934f119f5b1379"
+        },
+        {
           "channel_name": "FUBO SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd",
           "drm_key": "d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e"
@@ -415,6 +335,10 @@
           "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "drm_key": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
+        },
+        {
+          "channel_name": "STAN SPORTS FHD",
+          "stream_url": "https://dovomin.cyou/web714?x=.m3u8"
         },
         {
           "channel_name": "PlayZTV Live",
@@ -492,9 +416,21 @@
       },
       "streams": [
         {
+          "channel_name": "PEACOCK TV FHD",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/pg8g5ixme4/out/v1/36e6c9e073b84a2db08ea2c1b53da74a/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "97bffbb261f8d4a9ed191005c306d892:f87c71a2f1d8ed4e31e459299ff78598"
+        },
+        {
           "channel_name": "FUBO SPORTS - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd",
           "drm_key": "7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877"
+        },
+        {
+          "channel_name": "SKY SPORTS (DE/EN)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/vzmyqyliqi/out/v1/243fedd4f8bb4797991034abf5755c9d/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "95ad0feb004b41b6d953d6c10e1699ad:bbc8d4a2bd4f99f39ff1e5138854c2e6"
         },
         {
           "channel_name": "PlayZTV Live",
@@ -538,6 +474,10 @@
           "channel_name": "TSN SPORTS +",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
           "drm_key": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b"
+        },
+        {
+          "channel_name": "STAN SPORTS FHD",
+          "stream_url": "https://dovomin.cyou/web719?x=.m3u8"
         }
       ],
       "isHot": false,
