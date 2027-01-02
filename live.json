@@ -1,6 +1,6 @@
 {
   "name": "Live and Upcoming Sports Data",
-  "last_update_time": "08:00:49 PM 02-01-2027",
+  "last_update_time": "08:10:32 PM 02-01-2027",
   "total_matches": 95,
   "live_match": 7,
   "upcoming_match": 78,
@@ -278,6 +278,12 @@
       },
       "streams": [
         {
+          "channel_name": "DAZN SPORTS (EN/IT)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ffgsjok5gc/out/v1/e728d7101d664a3e933670df56342d4c/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "6788cfa1b57f970a0f8f4fffaf2b6e70:49c83cdfb5a293d85edc347ea77e3f4b"
+        },
+        {
           "channel_name": "PARAMOUNT+ - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qigqyzuzvc/out/v1/645286332b10491eb7aa67f44513401f/cenc.mpd",
           "drm_key": "fb54b833400020932e49f2f9c3556bf5:13a39bab91efff809e344045362046c0"
@@ -293,9 +299,21 @@
           "drm_key": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
         },
         {
+          "channel_name": "PEACOCK TV (ES)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8ch9zhcuzf/out/v1/fe77d42998584df2901fa43548fa4459/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "450fa1f8856062a80fe917e006d8e458:3c4b313a0c5f3861b54914cce7bdac3a"
+        },
+        {
           "channel_name": "DAZN ITALIA - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ow4ak0zj3u/out/v1/e912454c361d46d6a775661dcc932bf5/cenc.mpd",
           "drm_key": "b9aa6252f5240ad99fc960106fdd87c2:55a5c6fc14f3563d4ab6986340855447"
+        },
+        {
+          "channel_name": "CBS NETWORK",
+          "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+          "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
         },
         {
           "channel_name": "SPORT 1 CZ - AQ",
@@ -332,6 +350,12 @@
       },
       "streams": [
         {
+          "channel_name": "DAZN SPORTS (EN/IT)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/o8h3fhswy7/out/v1/c1ee91c21a2647bb80aa4632df265b65/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "8e917da6e1ac990020ed1198c79afd6b:927cc62bb7cc5668f3b4242ac79d71cb"
+        },
+        {
           "channel_name": "PARAMOUNT+ - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0lp4tdltll/out/v1/e02653775404441a9b350e1e979f463a/cenc.mpd",
           "drm_key": "a033667f9ec9dccdb8105f54ed758e76:646bacd76b85944c2905b7cf86487e6c"
@@ -345,6 +369,12 @@
           "channel_name": "DAZN ITALIA - AQ",
           "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd",
           "drm_key": "0698e130502b18e4622e5fb781756ee8:c75066664d70fd50efe7e34379eef6ce"
+        },
+        {
+          "channel_name": "PEACOCK TV (ES)",
+          "stream_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tmeijfvwqx/out/v1/472803c0b6f44b1c93fd954625fc71d7/cenc.mpd",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+          "drm_key": "3949b7938cc459756cfd96dbf0333769:ccfb4fceadeec260770ea84c9fd82f95"
         },
         {
           "channel_name": "PlayZTV Live",
